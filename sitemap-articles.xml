@@ -1,14 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://sanjanaias.vercel.app/article/mark-carney-looks-forward-to-pm-modi-s-visit-dodge-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:44.427Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/india-canada-relations-can-new-agreements-put-past-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.594Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/nitish-era-can-never-end-sanjay-jha-after-taking-o-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:21.502Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://sanjanaias.vercel.app/article/modi-four-nation-tour-updates-trump-says-u-s-india-2026-12-14</loc>
     <lastmod>2026-12-14T10:33:01.798Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/free-trade-agreement-about-to-be-signed-eu-and-ind-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.292Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -61,8 +73,14 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/cec-ec-appointments-come-under-supreme-court-lens--2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:42.034Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/g20-summit-live-industry-bodies-cheer-substantial--2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.536Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/while-ipcc-scientists-wait-nations-spend-years-squ-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.658Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -121,24 +139,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/suspended-aap-mp-kang-seeks-lok-sabha-speaker-s-in-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:42.182Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/ladakh-mp-mohamed-haneefa-ignored-our-calls-before-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:42.200Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/india-targets-annual-defence-production-of-32-35-b-2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:45.052Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sanjanaias.vercel.app/article/getting-very-close-with-india-donald-trump-on-trad-2026-12-14</loc>
     <lastmod>2026-12-14T10:33:01.906Z</lastmod>
     <changefreq>monthly</changefreq>
@@ -175,6 +175,18 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sanjanaias.vercel.app/article/ap-chambers-hails-india-s-trade-agreements-with-u--2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.198Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/pm-modi-mortgaged-national-interests-for-photo-op--2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.205Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sanjanaias.vercel.app/article/climate-conclave-should-mark-beginning-of-journey--2026-12-09</loc>
     <lastmod>2026-12-10T11:09:16.819Z</lastmod>
     <changefreq>monthly</changefreq>
@@ -195,6 +207,30 @@
   <url>
     <loc>https://sanjanaias.vercel.app/article/seeing-cop31-through-a-metaphor-2026-12-09</loc>
     <lastmod>2026-12-10T11:09:14.657Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/trump-says-it-takes-two-to-tango-to-end-war-in-ukr-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:18.580Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/diplomacy-and-trump-branding-collide-at-g20-summit-2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:18.719Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/three-including-bangladeshi-national-held-for-alle-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.572Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/back-on-track-on-india-canada-bilateral-ties-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.644Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -325,18 +361,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/talks-on-ftas-with-u-s-and-canada-making-significa-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:42.028Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/thai-prime-minister-faces-no-confidence-vote-in-pa-2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:42.477Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sanjanaias.vercel.app/article/israel-cabinet-unanimously-approves-state-inquiry--2026-12-14</loc>
     <lastmod>2026-12-14T10:33:01.977Z</lastmod>
     <changefreq>monthly</changefreq>
@@ -355,8 +379,14 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/telangana-govt-to-identify-additional-drought-hit--2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:45.105Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/karnataka-government-ready-to-make-amendments-to-b-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.179Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/u-k-pm-burnham-pledges-ai-safety-to-be-g20-urgent--2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:19.729Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -421,14 +451,14 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/lalu-rabri-reject-z-security-upgrade-congress-says-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:41.949Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/serbia-un-official-calls-for-investigation-after-d-2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:15.569Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/madirapan-song-row-supreme-court-refuses-to-step-i-2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:44.440Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/satellite-images-reveal-scale-of-serbia-blast-dama-2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:18.737Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -541,32 +571,14 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/lebanon-two-years-after-conflict-return-is-not-rec-2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:37.899Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/cop-31-flopped-what-can-ethiopia-the-next-host-do--2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:42.450Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/banking-on-nep-2020-telangana-government-rolls-out-2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:44.981Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/telangana-readies-10-000-crore-plan-to-tackle-el-n-2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:45.060Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sanjanaias.vercel.app/article/ganga-water-treaty-is-flawed-needs-to-be-updated-b-2026-12-10</loc>
     <lastmod>2026-12-10T11:09:14.565Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/tummala-urges-niti-aayog-to-advice-centre-on-linki-2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:21.901Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -597,6 +609,30 @@
   <url>
     <loc>https://sanjanaias.vercel.app/article/bjp-alleges-karnataka-congress-of-trying-to-remove-2026-12-11</loc>
     <lastmod>2026-12-11T11:57:06.097Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/vit-ap-university-launches-green-energy-conservati-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.127Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/dpsus-must-move-beyond-production-to-innovation-ad-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.225Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/trump-hosts-g20-amid-tensions-over-russia-2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:19.802Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/strong-bond-of-friendship-meloni-shares-selfie-wit-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:21.418Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -787,8 +823,8 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/telangana-unveils-sustainable-green-data-centre-po-2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:45.017Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/evening-news-wrap-tribal-protesters-storm-chhattis-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:21.426Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -835,6 +871,24 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sanjanaias.vercel.app/article/major-step-towards-realising-full-potential-of-ind-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.586Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/trump-vietnamese-president-lam-sign-trade-agreemen-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.715Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/a-closer-look-at-the-india-canada-cepa-2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:19.780Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sanjanaias.vercel.app/article/delimitation-is-now-law-what-happens-next-the-hind-2026-12-14</loc>
     <lastmod>2026-12-14T10:33:01.815Z</lastmod>
     <changefreq>monthly</changefreq>
@@ -855,6 +909,30 @@
   <url>
     <loc>https://sanjanaias.vercel.app/article/centre-working-to-ensure-mine-operated-entirely-by-2026-12-08</loc>
     <lastmod>2026-12-09T07:32:28.804Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/telangana-announces-online-registration-for-tenant-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.133Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/govt-wants-ryots-to-enrol-in-farmer-registry-for-a-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.246Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/cm-invites-president-murmu-to-khelo-india-valedict-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:21.660Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/brs-accuses-congress-govt-of-acting-hand-in-glove--2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:21.682Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -979,32 +1057,14 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/minister-launches-digital-service-delivery-of-urba-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:41.960Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/ghana-s-controversial-anti-lgbt-bill-heads-to-pres-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:18.685Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/influence-of-india-s-soft-power-growing-around-the-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:42.016Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/auto-drivers-praised-for-returning-bags-with-cash--2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:42.171Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/improving-soil-fertility-can-raise-farmers-income--2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:44.895Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/six-youths-from-macherla-killed-in-car-crash-near--2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:45.037Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/putin-tells-g20-that-russia-is-open-to-peace-with--2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:19.751Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1027,14 +1087,38 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/navy-ready-to-counter-any-chinese-threat-in-indian-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:42.051Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/india-u-s-announce-substantial-conclusion-of-inter-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.601Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/supreme-court-no-need-for-nod-to-prosecute-for-cop-2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:44.434Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/vietnam-says-trade-talks-with-u-s-concluded-joint--2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.708Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/donald-trump-says-u-s-to-sign-trade-deal-with-indi-2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:19.766Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/colombia-seeks-to-extradite-suspects-to-u-s-over-a-2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:19.773Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/navy-chief-japan-s-admiral-saito-explore-avenues-t-2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:19.826Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/women-cannot-be-considered-abala-rss-chief-mohan-b-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:21.485Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1177,18 +1261,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/india-canada-trade-deal-uncertain-days-ahead-of-mo-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:41.975Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/telangana-s-pochampally-ikat-textiles-to-use-eri-s-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:42.069Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sanjanaias.vercel.app/article/what-next-after-lapse-of-ganga-water-treaty-explai-2026-12-12</loc>
     <lastmod>2026-12-12T12:13:28.707Z</lastmod>
     <changefreq>monthly</changefreq>
@@ -1227,6 +1299,18 @@
   <url>
     <loc>https://sanjanaias.vercel.app/article/canada-calls-india-trusted-partner-ahead-of-modi-s-2026-12-10</loc>
     <lastmod>2026-12-10T11:09:14.278Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/rjd-mp-misa-bharti-says-she-replied-to-cross-votin-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.171Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/china-s-xi-says-eu-s-trade-diversification-push-sh-2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:19.816Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1297,14 +1381,8 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/live-myanmar-crisis-in-the-spotlight-2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:37.892Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/bjd-welcomes-passage-of-women-quota-bill-but-no-al-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:42.057Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/call-for-strict-steps-to-prevent-fraudulent-land-d-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.372Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1363,6 +1441,24 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sanjanaias.vercel.app/article/eu-lawmakers-push-for-broader-weakening-of-emissio-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.558Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/iran-issues-orders-aimed-at-breaking-the-us-naval--2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:19.758Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/telangana-to-make-gender-equality-accessibility-an-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:21.764Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sanjanaias.vercel.app/article/women-make-up-21-of-iaf-s-latest-252-cadets-3-comm-2026-12-12</loc>
     <lastmod>2026-12-14T10:33:01.544Z</lastmod>
     <changefreq>monthly</changefreq>
@@ -1417,14 +1513,92 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/pentagon-prepares-to-pull-troops-from-europe-and-h-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:41.427Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/hope-and-anguish-as-indian-miners-remain-trapped-s-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:18.607Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/telangana-to-host-next-global-investment-summit-in-2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:45.002Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/top-court-asks-for-air-india-crash-report-to-be-su-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:18.667Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/massive-search-operation-after-mine-explosion-in-w-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:18.711Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/how-india-became-the-world-s-protest-capital-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:18.755Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/bengaluru-gears-up-for-international-fixture-at-ch-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.082Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/tamil-nadu-cm-vijay-inaugurates-100th-music-festiv-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.088Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/new-domestic-lpg-connection-release-resumes-at-a-h-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.272Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/from-operation-blue-star-to-cepa-the-changing-cour-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.579Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/venezuela-releases-some-prisoners-after-rodriguez--2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.664Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/colombia-severs-diplomatic-ties-with-cuba-and-nica-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.694Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/u-s-president-trump-says-vladimir-putin-agreed-to--2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:19.794Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/india-eu-to-sign-mother-of-all-deals-in-brussels-t-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:21.394Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/telangana-gears-up-to-present-strong-case-for-stat-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:21.713Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/nearly-68-000-students-visit-khelo-india-venues-in-2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:21.835Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sanjanaias.vercel.app/article/all-india-crafts-mela-at-shilparamam-from-dec-15-2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:21.974Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2053,92 +2227,26 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/when-harmony-crosses-borders-2026-12-06</loc>
-    <lastmod>2026-12-08T08:03:37.932Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/billionaire-warren-buffett-leaves-millions-for-lon-2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:18.702Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/white-house-uses-300m-in-settlement-funds-for-trum-2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:41.503Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/bihar-congress-passes-unanimous-resolution-to-end--2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.146Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/u-p-polls-bjp-ally-nishad-party-seeks-37-seats-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:41.994Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/deepam-row-case-registered-over-calls-for-defying--2026-12-15</loc>
+    <lastmod>2026-12-15T16:30:19.278Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sanjanaias.vercel.app/article/india-canada-discuss-opportunities-in-lng-lpg-crud-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:42.022Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/canada-rupture-and-reset-in-ties-with-india-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:42.046Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/actor-imran-khan-should-be-directed-to-leave-india-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:42.092Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/visual-artist-monica-dhaka-s-photo-series-reframes-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:42.207Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/trump-plans-to-use-money-from-tiktok-settlement-to-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:42.329Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/tanker-carrying-23-indians-hit-by-projectile-off-k-2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:42.364Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/gadi-eisenkot-what-to-know-about-yashar-party-lead-2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:42.419Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/iran-responsible-for-killing-of-indian-seafarers-i-2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:42.438Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/part-of-anti-india-gang-bjp-seeks-imran-khan-s-ous-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:44.379Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/us-envoy-waltz-flags-safety-of-indian-seafarers-in-2026-12-08</loc>
-    <lastmod>2026-12-08T08:03:44.407Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/khelo-india-youth-games-torch-rally-reaches-karimn-2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:44.889Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/rajnath-singh-describes-hyderabad-as-india-s-missi-2026-12-07</loc>
-    <lastmod>2026-12-08T08:03:45.031Z</lastmod>
+    <loc>https://sanjanaias.vercel.app/article/political-violence-surges-16-in-2026-exposes-1-4-b-2026-12-14</loc>
+    <lastmod>2026-12-15T16:30:19.787Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2289,114 +2397,6 @@
   <url>
     <loc>https://sanjanaias.vercel.app/article/kochi-metropolitan-transport-authority-revived-exp-2026-12-11</loc>
     <lastmod>2026-12-11T11:57:05.937Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/bjp-people-are-chors-stole-from-ram-temple-and-now-2026-12-11</loc>
-    <lastmod>2026-12-11T11:57:05.947Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/karnataka-council-opposition-leader-chalavadi-nara-2026-12-11</loc>
-    <lastmod>2026-12-11T11:57:06.036Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/twisha-sharma-death-case-supreme-court-grants-bail-2026-12-11</loc>
-    <lastmod>2026-12-11T11:57:06.046Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/himachal-pradesh-hc-asks-state-to-submit-plan-to-c-2026-12-11</loc>
-    <lastmod>2026-12-11T11:57:06.057Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/keralam-high-court-seeks-state-s-response-to-plea--2026-12-11</loc>
-    <lastmod>2026-12-11T11:57:06.115Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/are-two-bills-passed-by-karnataka-legislature-aime-2026-12-11</loc>
-    <lastmod>2026-12-11T11:57:06.144Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/australian-tribunal-rules-the-kerala-story-screeni-2026-12-11</loc>
-    <lastmod>2026-12-11T11:57:06.276Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/twisha-sharma-suicide-case-supreme-court-grants-ba-2026-12-11</loc>
-    <lastmod>2026-12-11T11:57:10.015Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/karnataka-council-passes-3-bills-amid-bjp-s-overni-2026-12-11</loc>
-    <lastmod>2026-12-11T11:57:10.029Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/courts-not-a-playground-for-political-battles-supr-2026-12-10</loc>
-    <lastmod>2026-12-11T11:57:10.202Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/tamil-nadu-public-libraries-book-purchase-scam-dgp-2026-12-10</loc>
-    <lastmod>2026-12-10T11:09:14.272Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/madras-high-court-refuses-to-quash-fir-against-you-2026-12-10</loc>
-    <lastmod>2026-12-10T11:09:14.300Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/supreme-court-permits-preparations-for-uroos-but-d-2026-12-10</loc>
-    <lastmod>2026-12-10T11:09:14.305Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/supreme-court-flags-delhi-safety-gaps-99-8-of-park-2026-12-10</loc>
-    <lastmod>2026-12-10T11:09:14.321Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/thirupparankundram-dargah-hearing-highlights-supre-2026-12-10</loc>
-    <lastmod>2026-12-10T11:09:14.352Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/telangana-high-court-imposes-1-lakh-costs-on-pil-p-2026-12-10</loc>
-    <lastmod>2026-12-10T11:09:14.426Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/navanethem-navi-pillay-5-facts-about-2026-nobel-pe-2026-12-10</loc>
-    <lastmod>2026-12-10T11:09:14.537Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sanjanaias.vercel.app/article/west-bengal-assembly-passes-resolution-to-rename-s-2026-12-10</loc>
-    <lastmod>2026-12-10T11:09:16.204Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
