@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-19T01:56:50.829Z",
+  "updated": "2026-12-20T01:43:59.818Z",
   "health": {
-    "checked": "2026-12-19T01:56:50.829Z",
+    "checked": "2026-12-20T01:43:59.818Z",
     "sources": [
       {
         "id": "un-news",
         "name": "UN News",
         "status": "ok",
         "items": 30,
-        "added": 25,
-        "checked": "2026-12-19T01:56:50.829Z"
+        "added": 26,
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "un-geneva",
         "name": "UN Geneva",
         "status": "not-configured",
-        "checked": "2026-12-19T01:56:50.829Z"
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "who",
         "name": "WHO",
         "status": "not-configured",
-        "checked": "2026-12-19T01:56:50.829Z"
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "world-bank",
         "name": "World Bank",
         "status": "not-configured",
-        "checked": "2026-12-19T01:56:50.829Z"
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "imf",
         "name": "IMF",
         "status": "not-configured",
-        "checked": "2026-12-19T01:56:50.829Z"
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "pib",
         "name": "PIB",
         "status": "no-new-articles",
-        "checked": "2026-12-19T01:56:50.829Z"
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "rbi",
@@ -47,35 +47,35 @@
         "status": "ok",
         "items": 10,
         "added": 0,
-        "checked": "2026-12-19T01:56:50.829Z"
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "bbc-world",
         "name": "BBC News — World",
         "status": "ok",
         "items": 22,
-        "added": 19,
-        "checked": "2026-12-19T01:56:50.829Z"
+        "added": 20,
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "guardian-world",
         "name": "The Guardian — World",
         "status": "not-configured",
-        "checked": "2026-12-19T01:56:50.829Z"
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "ie-world",
         "name": "Indian Express — World",
         "status": "not-configured",
-        "checked": "2026-12-19T01:56:50.829Z"
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "ie-india",
         "name": "Indian Express — India",
         "status": "ok",
         "items": 50,
-        "added": 50,
-        "checked": "2026-12-19T01:56:50.829Z"
+        "added": 45,
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "ie-hyderabad",
@@ -83,7 +83,7 @@
         "status": "ok",
         "items": 1,
         "added": 1,
-        "checked": "2026-12-19T01:56:50.829Z"
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "hindu-national",
@@ -91,36 +91,36 @@
         "status": "ok",
         "items": 50,
         "added": 50,
-        "checked": "2026-12-19T01:56:50.829Z"
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "hindu-international",
         "name": "The Hindu — International",
         "status": "ok",
         "items": 50,
-        "added": 45,
-        "checked": "2026-12-19T01:56:50.829Z"
+        "added": 37,
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "prs-india",
         "name": "PRS India",
         "status": "failed",
         "error": "HTTP 404",
-        "checked": "2026-12-19T01:56:50.829Z"
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "mea",
         "name": "MEA India",
         "status": "no-new-articles",
-        "checked": "2026-12-19T01:56:50.829Z"
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "toi-india",
         "name": "Times of India — India",
         "status": "ok",
-        "items": 19,
-        "added": 19,
-        "checked": "2026-12-19T01:56:50.829Z"
+        "items": 20,
+        "added": 20,
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "hindu-telangana",
@@ -128,19 +128,19 @@
         "status": "ok",
         "items": 50,
         "added": 45,
-        "checked": "2026-12-19T01:56:50.829Z"
+        "checked": "2026-12-20T01:43:59.818Z"
       },
       {
         "id": "siasat",
         "name": "The Siasat Daily — Telangana",
         "status": "failed",
         "error": "HTTP 429",
-        "checked": "2026-12-19T01:56:50.829Z"
+        "checked": "2026-12-20T01:43:59.818Z"
       }
     ],
     "succeeded": 11,
     "failed": 2,
-    "newTopics": 254
+    "newTopics": 244
   },
   "topics": [
     {
@@ -196,6 +196,63 @@
         "challenges": "",
         "solutions": "",
         "upsc": "Auto-tagged to GS II, GS III.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "telangana-hc-order-rejects-vijaya-reddy-s-contenti-2026-12-19",
+      "title": "Telangana HC order rejects Vijaya Reddy’s contention, clears path for Khairatabad by-poll",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Polity",
+      "tags": [
+        "Polity"
+      ],
+      "gsPapers": [
+        "GS II"
+      ],
+      "summary": "In the backdrop of Telangana High Court pronounced on Saturday, the Election Commission of India has to take a call on conducting by-election in Khairatabad",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/5se2ac/article71834880.ece/alternates/LANDSCAPE_1200/High-Court-impoGHBGTN9LN.3.jpg.jpg",
+      "imageCredit": "The Hindu — Telangana",
+      "readTime": 3,
+      "published": "2026-12-19T11:13:36.000Z",
+      "updated": "2026-12-20T01:44:05.820Z",
+      "importance": 82,
+      "importanceReason": "Maps to GS II. Signals constitutional legal. Signals long term.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Telangana HC order rejects Vijaya Reddy’s contention, clears path for Khairatabad by-poll",
+          "publisher": "The Hindu — Telangana",
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-hc-order-rejects-vijaya-reddys-contention-clears-path-to-conduct-by-poll-in-khairatabad/article71834837.ece",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "In the backdrop of Telangana High Court pronounced on Saturday, the Election Commission of India has to take a call on conducting by-election in Khairatabad",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T11:13:36.000Z",
+            "text": "Reported by The Hindu — Telangana"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS II.",
         "prelimsNotes": [],
         "mainsNotes": []
       },
@@ -495,6 +552,66 @@
       "mainsQuestions": []
     },
     {
+      "id": "india-france-in-talks-for-emmanuel-macron-visit-in-2026-12-19",
+      "title": "India & France in talks for Emmanuel Macron visit in February",
+      "region": "india",
+      "regions": [
+        "india",
+        "world"
+      ],
+      "category": "International Relations",
+      "tags": [
+        "International Relations",
+        "Security"
+      ],
+      "gsPapers": [
+        "GS II",
+        "GS III"
+      ],
+      "summary": "French President Emmanuel Macron may visit India in February 2027, though officials say plans remain unconfirmed. The trip would be his fifth and could be his last before France’s presidential election. During his latest visit for the AI Impact Summit, Macron met Prime Minister…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-136884872,imgsize-39570.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2026-12-19T20:12:20.000Z",
+      "updated": "2026-12-20T01:44:05.594Z",
+      "importance": 75,
+      "importanceReason": "Maps to GS II, GS III. Signals constitutional legal. Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "India & France in talks for Emmanuel Macron visit in February",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/india-france-in-talks-for-emmanuel-macron-visit-in-february/articleshow/136884723.cms",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "French President Emmanuel Macron may visit India in February 2027, though officials say plans remain unconfirmed. The trip would be his fifth and could be his last before France’s presidential election. During his latest visit for the AI Impact Summit, Macron met Prime Minister Narendra Modi, agreed to deepen bilateral ties and launched the India-France Year of Innovation 2026. A future visit may focus on defence and joint production.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T20:12:20.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS II, GS III.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
       "id": "nepal-india-hold-bilateral-talks-to-strengthen-def-2026-12-17",
       "title": "Nepal, India hold bilateral talks to strengthen defence and security cooperation",
       "region": "india",
@@ -548,120 +665,6 @@
         "challenges": "",
         "solutions": "",
         "upsc": "Auto-tagged to GS II, GS III.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "delimitation-bill-fewer-women-mps-spoke-during-par-2026-12-12",
-      "title": "Delimitation Bill: Fewer women MPs spoke during parliamentary debate",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "Polity",
-      "tags": [
-        "Polity"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "We looked at recordings from Sansad TV, the official YouTube channel to view Parliament proceedings, to analyse speech times. Here are key takeaways",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/aw7ick/article71799544.ece/alternates/LANDSCAPE_1200/women_MP_hero.png",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-12T09:19:35.000Z",
-      "updated": "2026-12-12T12:13:28.561Z",
-      "importance": 70,
-      "importanceReason": "Maps to GS II. Signals constitutional legal. Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Delimitation Bill: Fewer women MPs spoke during parliamentary debate",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/data/few-women-mps-speak-as-parliament-debates-delimitation-womens-reservation-bill-analyis-speeches/article71764984.ece",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "We looked at recordings from Sansad TV, the official YouTube channel to view Parliament proceedings, to analyse speech times. Here are key takeaways",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T09:19:35.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "party-making-a-fool-of-me-akhilesh-s-mla-backs-del-2026-12-12",
-      "title": "'Party making a fool of me': Akhilesh's MLA backs delimitation Bill in UP assembly",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "Polity",
-      "tags": [
-        "Polity"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "An internal rift surfaced in the Samajwadi Party as MLA Swami Omvesh backed a Bill tying delimitation to women's reservation, saying colleagues had misled him and shut him out of Assembly debate. Yogi Adityanath welcomed the support, turning it into a rebuke of Akhilesh Yadav,…",
-      "whyItMatters": "",
-      "image": "https://static.toiimg.com/photo/msid-136679180,imgsize-49240.cms",
-      "imageCredit": "Times of India — India",
-      "readTime": 3,
-      "published": "2026-12-12T11:25:39.000Z",
-      "updated": "2026-12-12T12:13:30.342Z",
-      "importance": 70,
-      "importanceReason": "Maps to GS II. Signals constitutional legal. Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "'Party making a fool of me': Akhilesh's MLA backs delimitation Bill in UP assembly",
-          "publisher": "Times of India — India",
-          "url": "https://timesofindia.indiatimes.com/india/party-making-a-fool-of-me-akhileshs-mla-backs-delimitation-bill-in-up-assembly/articleshow/136678831.cms",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "An internal rift surfaced in the Samajwadi Party as MLA Swami Omvesh backed a Bill tying delimitation to women's reservation, saying colleagues had misled him and shut him out of Assembly debate. Yogi Adityanath welcomed the support, turning it into a rebuke of Akhilesh Yadav, who opposed the Bill in Parliament. Two Samajwadi MPs missed the vote, while Yogi framed the measure as a step toward women's political participation.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T11:25:39.000Z",
-            "text": "Reported by Times of India — India"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
         "prelimsNotes": [],
         "mainsNotes": []
       },
@@ -1126,47 +1129,47 @@
       "mainsQuestions": []
     },
     {
-      "id": "escaped-tiger-healthy-enough-to-administer-another-2026-12-12",
-      "title": "Escaped tiger healthy enough to administer another dose of tranquilliser, says Minister | LIVE",
+      "id": "pm-modi-taps-avengers-doomsday-buzz-to-pitch-govt--2026-12-19",
+      "title": "PM Modi taps Avengers Doomsday buzz to pitch govt report card",
       "region": "india",
       "regions": [
         "india"
       ],
-      "category": "Environment",
+      "category": "Agriculture",
       "tags": [
-        "Environment"
+        "Agriculture"
       ],
       "gsPapers": [
         "GS III"
       ],
-      "summary": "Principal Chief Conservator of Forests-cum-Chief Wildlife Warden clarified to the Madras High Court that the permission to “hunt” the tiger did not mean to necessarily shoot it dead",
+      "summary": "Prime Minister Narendra Modi invoked the Avengers on Saturday to frame his government’s record as a response to persistent national challenges. A social media carousel highlighted Naxalism, terrorism, extreme poverty and access to cooking fuel, alongside changes in Jammu and…",
       "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23065f46%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EINDIA%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
+      "image": "https://static.toiimg.com/photo/msid-136885006,imgsize-67782.cms",
+      "imageCredit": "Times of India — India",
       "readTime": 3,
-      "published": "2026-12-12T10:13:18.000Z",
-      "updated": "2026-12-12T12:13:28.518Z",
-      "importance": 64,
+      "published": "2026-12-19T20:34:25.000Z",
+      "updated": "2026-12-20T01:44:05.555Z",
+      "importance": 61,
       "importanceReason": "Maps to GS III. Signals constitutional legal. Signals environment social.",
       "curated": false,
       "sources": [
         {
-          "title": "Escaped tiger healthy enough to administer another dose of tranquilliser, says Minister | LIVE",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/cities/chennai/vandalur-tiger-escape-live-updates-arignar-anna-zoological-park-vandalur-chennai-december-11-2026/article71802670.ece",
+          "title": "PM Modi taps Avengers Doomsday buzz to pitch govt report card",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/pm-modi-taps-avengers-doomsday-buzz-to-pitch-govt-report-card/articleshow/136884973.cms",
           "type": "reporting",
-          "date": "2026-12-12"
+          "date": "2026-12-19"
         }
       ],
       "sections": {
-        "event": "Principal Chief Conservator of Forests-cum-Chief Wildlife Warden clarified to the Madras High Court that the permission to “hunt” the tiger did not mean to necessarily shoot it dead",
+        "event": "Prime Minister Narendra Modi invoked the Avengers on Saturday to frame his government’s record as a response to persistent national challenges. A social media carousel highlighted Naxalism, terrorism, extreme poverty and access to cooking fuel, alongside changes in Jammu and Kashmir after Article 370’s abrogation. Other panels featured farmer support, poverty reduction, women’s representation, the Ram temple in Ayodhya and a law reserving one-third of legislative seats for women.",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-12T10:13:18.000Z",
-            "text": "Reported by The Hindu — National"
+            "date": "2026-12-19T20:34:25.000Z",
+            "text": "Reported by Times of India — India"
           }
         ],
         "data": [],
@@ -1687,179 +1690,6 @@
         "data": [],
         "geography": "",
         "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "how-canada-s-carney-and-india-s-modi-are-mending-r-2026-12-11",
-      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "International Relations",
-      "tags": [
-        "International Relations"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-11T23:37:14.000Z",
-      "updated": "2026-12-12T12:13:28.148Z",
-      "importance": 59,
-      "importanceReason": "Maps to GS II. Signals economic consequence. Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "How Canada's Carney and India's Modi are mending ruptured ties",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-11"
-        }
-      ],
-      "sections": {
-        "event": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-11T23:37:14.000Z",
-            "text": "Reported by BBC News — World"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "pm-modi-four-nation-tour-live-india-canada-eye-tra-2026-12-12",
-      "title": "PM Modi four-nation tour LIVE: India, Canada eye trade deal as Modi begins Ottawa leg",
-      "region": "india",
-      "regions": [
-        "india",
-        "world"
-      ],
-      "category": "International Relations",
-      "tags": [
-        "International Relations"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "PM Mark Carney was not present, but PM Modi credited his \"visionary leadership\" for the new energy and momentum in bilateral ties",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23065f46%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EINDIA%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-12T12:06:15.000Z",
-      "updated": "2026-12-12T12:13:28.417Z",
-      "importance": 59,
-      "importanceReason": "Maps to GS II. Signals economic consequence. Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "PM Modi four-nation tour LIVE: India, Canada eye trade deal as Modi begins Ottawa leg",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "PM Mark Carney was not present, but PM Modi credited his \"visionary leadership\" for the new energy and momentum in bilateral ties",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T12:06:15.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "border-crossings-with-afghanistan-will-remain-clos-2026-12-11",
-      "title": "Border crossings with Afghanistan will remain closed until security improves: Pakistan",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "Polity",
-      "tags": [
-        "Polity",
-        "International Relations"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "Addressing the Senate, Parliamentary Affairs Minister Tariq Fazal Chaudhry also acknowledged that the closure of the border had badly affected bilateral trade, a media report said",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/wtmfyi/article71804504.ece/alternates/LANDSCAPE_1200/A3m_R1_E.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-11T14:55:27.000Z",
-      "updated": "2026-12-12T12:13:28.758Z",
-      "importance": 59,
-      "importanceReason": "Maps to GS II. Signals economic consequence. Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Border crossings with Afghanistan will remain closed until security improves: Pakistan",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/border-crossings-with-afghanistan-will-remain-closed-until-security-improves-pakistan/article71804299.ece",
-          "type": "reporting",
-          "date": "2026-12-11"
-        }
-      ],
-      "sections": {
-        "event": "Addressing the Senate, Parliamentary Affairs Minister Tariq Fazal Chaudhry also acknowledged that the closure of the border had badly affected bilateral trade, a media report said",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-11T14:55:27.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
         "telangana": "",
         "challenges": "",
         "solutions": "",
@@ -2526,6 +2356,63 @@
         "timeline": [
           {
             "date": "2026-12-17T20:57:04.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS III.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "pakistan-s-claim-of-unarmed-civilian-being-shot-on-2026-12-19",
+      "title": "Pakistan's claim of ‘unarmed civilian’ being shot on border false: BSF",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Security",
+      "tags": [
+        "Security"
+      ],
+      "gsPapers": [
+        "GS III"
+      ],
+      "summary": "A dispute over a fatal border encounter near Ferozepur intensified after the BSF challenged Pakistan’s account of events on December 17. The force said the man was armed and carrying ammunition and drugs when he crossed into India and fired first. It described its response as…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-136887317,imgsize-461344.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2026-12-19T22:48:21.000Z",
+      "updated": "2026-12-20T01:44:05.542Z",
+      "importance": 50,
+      "importanceReason": "Maps to GS III. Signals exam recurrence. Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Pakistan's claim of ‘unarmed civilian’ being shot on border false: BSF",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/pakistans-claim-of-unarmed-civilian-being-shot-on-border-false-bsf/articleshow/136887314.cms",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "A dispute over a fatal border encounter near Ferozepur intensified after the BSF challenged Pakistan’s account of events on December 17. The force said the man was armed and carrying ammunition and drugs when he crossed into India and fired first. It described its response as self-defence, adding that Pakistan Rangers declined to identify him during two later meetings. It also called the Foreign Office condemnation false.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T22:48:21.000Z",
             "text": "Reported by Times of India — India"
           }
         ],
@@ -3799,177 +3686,6 @@
       "mainsQuestions": []
     },
     {
-      "id": "bangladesh-hopeful-of-hostage-release-as-talks-wit-2026-12-12",
-      "title": "Bangladesh hopeful of hostage release as talks with insurgents make progress",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "Security",
-      "tags": [
-        "Security"
-      ],
-      "gsPapers": [
-        "GS III"
-      ],
-      "summary": "Prime Minister's Defence Adviser Brigadier General AKM Shamsul Islam (retd.) said the separatist Kuki-Chin National Front had shown a positive attitude towards releasing the three hostages, who were alive and well",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/1nvjo9/article71807650.ece/alternates/LANDSCAPE_1200/iStock-1148239845.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-12T11:40:27.000Z",
-      "updated": "2026-12-12T12:13:28.660Z",
-      "importance": 50,
-      "importanceReason": "Maps to GS III. Signals exam recurrence. Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Bangladesh hopeful of hostage release as talks with insurgents make progress",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/bangladesh-hopeful-of-hostage-release-as-talks-with-insurgents-make-progress/article71807639.ece",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "Prime Minister's Defence Adviser Brigadier General AKM Shamsul Islam (retd.) said the separatist Kuki-Chin National Front had shown a positive attitude towards releasing the three hostages, who were alive and well",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T11:40:27.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS III.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "pm-modi-arrives-in-canada-to-further-strengthen-bi-2026-12-12",
-      "title": "PM Modi arrives in Canada to further strengthen bilateral partnership across multiple areas",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "International Relations",
-      "tags": [
-        "International Relations"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "\"The visit will provide an opportunity to further strengthen the India- Canada Strategic Partnership and advance cooperation across key areas of mutual interest,\" Ministry of External Affairs Spokesperson Randhir Jaiswal said on X.",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/9epiuh/article71805931.ece/alternates/LANDSCAPE_1200/Canada_India_Modi_833_4.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-12T00:30:06.000Z",
-      "updated": "2026-12-12T12:13:28.730Z",
-      "importance": 50,
-      "importanceReason": "Maps to GS II. Signals exam recurrence. Signals india impact.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "PM Modi arrives in Canada to further strengthen bilateral partnership across multiple areas",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/national/pm-mod-in-canada-bilateral-partnership-across-multiple-areas/article71805930.ece",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "\"The visit will provide an opportunity to further strengthen the India- Canada Strategic Partnership and advance cooperation across key areas of mutual interest,\" Ministry of External Affairs Spokesperson Randhir Jaiswal said on X.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T00:30:06.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "india-kenya-review-defence-cooperation-explore-ind-2026-12-11",
-      "title": "India, Kenya review defence cooperation, explore industrial partnerships",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "Security",
-      "tags": [
-        "Security"
-      ],
-      "gsPapers": [
-        "GS III"
-      ],
-      "summary": "The discussions were held during the 5th meeting of the India–Kenya Joint Defence Cooperation Committee (JDCC) in New Delhi on December 10-11, said Ministry of Defence",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/12w9oq/article71805027.ece/alternates/LANDSCAPE_1200/20261211424L.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-11T18:02:20.000Z",
-      "updated": "2026-12-12T12:13:28.742Z",
-      "importance": 50,
-      "importanceReason": "Maps to GS III. Signals exam recurrence. Signals india impact.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "India, Kenya review defence cooperation, explore industrial partnerships",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/national/india-kenya-review-defence-cooperation-explore-industrial-partnerships/article71804877.ece",
-          "type": "reporting",
-          "date": "2026-12-11"
-        }
-      ],
-      "sections": {
-        "event": "The discussions were held during the 5th meeting of the India–Kenya Joint Defence Cooperation Committee (JDCC) in New Delhi on December 10-11, said Ministry of Defence",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-11T18:02:20.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS III.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
       "id": "israel-cabinet-unanimously-approves-state-inquiry--2026-12-14",
       "title": "Israel cabinet unanimously approves state inquiry into October 7 failures",
       "region": "world",
@@ -4017,63 +3733,6 @@
         "geography": "",
         "india": "",
         "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "agri-dept-plans-to-place-new-crop-insurance-policy-2026-12-11",
-      "title": "Agri. Dept. plans to place new crop insurance policy provisions before Cabinet soon",
-      "region": "telangana",
-      "regions": [
-        "telangana"
-      ],
-      "category": "Governance",
-      "tags": [
-        "Governance"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "Agri. Dept. plans to place new crop insurance policy provisions before Cabinet soon",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%237c2d12%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3ETELANGANA%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-11T16:57:39.000Z",
-      "updated": "2026-12-12T12:13:30.756Z",
-      "importance": 48,
-      "importanceReason": "Maps to GS II. Signals long term. Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Agri. Dept. plans to place new crop insurance policy provisions before Cabinet soon",
-          "publisher": "The Hindu — Telangana",
-          "url": "https://www.thehindu.com/news/national/telangana/agri-dept-plans-to-place-new-crop-insurance-policy-provisions-before-cabinet-soon/article71804220.ece",
-          "type": "reporting",
-          "date": "2026-12-11"
-        }
-      ],
-      "sections": {
-        "event": "Agri. Dept. plans to place new crop insurance policy provisions before Cabinet soon",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-11T16:57:39.000Z",
-            "text": "Reported by The Hindu — Telangana"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "Telangana-specific item.",
         "challenges": "",
         "solutions": "",
         "upsc": "Auto-tagged to GS II.",
@@ -4536,113 +4195,58 @@
       "mainsQuestions": []
     },
     {
-      "id": "nagaland-assembly-ratifies-132nd-amendment-bill-by-2026-12-12",
-      "title": "Nagaland Assembly ratifies 132nd Amendment Bill by voice vote",
-      "region": "india",
+      "id": "doral-declaration-no-consensus-2026-12-19",
+      "title": "Doral Declaration | No consensus",
+      "region": "world",
       "regions": [
-        "india"
+        "world"
       ],
-      "category": "Polity",
+      "category": "International Relations",
       "tags": [
-        "Polity"
+        "International Relations",
+        "Environment"
       ],
       "gsPapers": [
-        "GS II"
+        "GS II",
+        "GS III"
       ],
-      "summary": "Chief Minister Neiphiu Rio moved the resolution seeking ratification on the second day of the emergency session of the 14th Nagaland Legislative Assembly",
+      "summary": "The Miami G20 summit’s final document calls for regulatory modernisation and innovation but omits references to climate change and major global conflicts",
       "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/lcz1d6/article71807589.ece/alternates/LANDSCAPE_1200/NL-ASSEMBLY-LD-GG5FP3PK0.3.jpg.jpg",
-      "imageCredit": "The Hindu — National",
+      "image": "https://th-i.thgim.com/public/incoming/6nuaov/article71836108.ece/alternates/LANDSCAPE_1200/PTI12_16_2026_000015B.jpg",
+      "imageCredit": "The Hindu — International",
       "readTime": 3,
-      "published": "2026-12-12T11:14:49.000Z",
-      "updated": "2026-12-12T12:13:28.466Z",
-      "importance": 47,
-      "importanceReason": "Maps to GS II. Signals constitutional legal. Signals exam recurrence.",
+      "published": "2026-12-19T17:15:49.000Z",
+      "updated": "2026-12-20T01:44:02.865Z",
+      "importance": 45,
+      "importanceReason": "Maps to GS II, GS III. Signals environment social. Signals exam recurrence.",
       "curated": false,
       "sources": [
         {
-          "title": "Nagaland Assembly ratifies 132nd Amendment Bill by voice vote",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/nagaland/nagaland-assembly-ratifies-132nd-amendment-bill-by-voice-vote/article71807500.ece",
+          "title": "Doral Declaration | No consensus",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/doral-declaration-no-consensus/article71836113.ece",
           "type": "reporting",
-          "date": "2026-12-12"
+          "date": "2026-12-19"
         }
       ],
       "sections": {
-        "event": "Chief Minister Neiphiu Rio moved the resolution seeking ratification on the second day of the emergency session of the 14th Nagaland Legislative Assembly",
+        "event": "The Miami G20 summit’s final document calls for regulatory modernisation and innovation but omits references to climate change and major global conflicts",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-12T11:14:49.000Z",
-            "text": "Reported by The Hindu — National"
+            "date": "2026-12-19T17:15:49.000Z",
+            "text": "Reported by The Hindu — International"
           }
         ],
         "data": [],
         "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
+        "india": "",
         "telangana": "",
         "challenges": "",
         "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "kalady-university-files-caveat-in-supreme-court-ag-2026-12-12",
-      "title": "Kalady University files caveat in Supreme Court against suspended SFI students’ plea",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "Polity",
-      "tags": [
-        "Polity"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "The students filed the SLP challenging a Division Bench verdict of the Kerala High Court that quashed a Single Judge order setting aside an inquiry report submitted by the university against the petitioners",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/3cs9ge/article71807460.ece/alternates/LANDSCAPE_1200/Sanskrit-varsitG0KGRFV63.3.jpg.jpg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-12T10:20:35.000Z",
-      "updated": "2026-12-12T12:13:28.510Z",
-      "importance": 47,
-      "importanceReason": "Maps to GS II. Signals constitutional legal. Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Kalady University files caveat in Supreme Court against suspended SFI students’ plea",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/kerala/kalady-university-files-caveat-in-supreme-court-against-suspended-sfi-students-plea/article71807403.ece",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "The students filed the SLP challenging a Division Bench verdict of the Kerala High Court that quashed a Single Judge order setting aside an inquiry report submitted by the university against the petitioners",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T10:20:35.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
+        "upsc": "Auto-tagged to GS II, GS III.",
         "prelimsNotes": [],
         "mainsNotes": []
       },
@@ -5621,109 +5225,52 @@
       "mainsQuestions": []
     },
     {
-      "id": "it-s-a-catastrophe-moment-blast-rips-through-serbi-2026-12-12",
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-      "region": "world",
+      "id": "just-a-brief-pause-rohit-pawar-hospitalised-after--2026-12-19",
+      "title": "‘Just a brief pause’: Rohit Pawar hospitalised after Nagpur farmers’ protest",
+      "region": "india",
       "regions": [
-        "world"
+        "india"
       ],
-      "category": "Economy",
+      "category": "Agriculture",
       "tags": [
-        "Economy"
+        "Agriculture"
       ],
       "gsPapers": [
         "GS III"
       ],
-      "summary": "A number of people are dead and hundreds injured, local officials say.",
+      "summary": "He was agitating in Nagpur during the Winter Session of the Maharashtra Legislature, urging immediate financial and policy action for drought-affected farmers, agricultural labourers and rural women.",
       "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
+      "image": "https://th-i.thgim.com/public/incoming/bgh400/article71836325.ece/alternates/LANDSCAPE_1200/20261218103L.jpg",
+      "imageCredit": "The Hindu — National",
       "readTime": 3,
-      "published": "2026-12-12T11:33:13.000Z",
-      "updated": "2026-12-12T12:13:28.018Z",
-      "importance": 45,
-      "importanceReason": "Maps to GS III. Signals economic consequence. Signals exam recurrence.",
+      "published": "2026-12-19T19:07:27.000Z",
+      "updated": "2026-12-20T01:44:02.572Z",
+      "importance": 44,
+      "importanceReason": "Maps to GS III. Signals environment social. Signals long term.",
       "curated": false,
       "sources": [
         {
-          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+          "title": "‘Just a brief pause’: Rohit Pawar hospitalised after Nagpur farmers’ protest",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/maharashtra/just-a-brief-pause-rohit-pawar-hospitalised-after-sustained-agitation-for-farmers/article71835544.ece",
           "type": "reporting",
-          "date": "2026-12-12"
+          "date": "2026-12-19"
         }
       ],
       "sections": {
-        "event": "A number of people are dead and hundreds injured, local officials say.",
+        "event": "He was agitating in Nagpur during the Winter Session of the Maharashtra Legislature, urging immediate financial and policy action for drought-affected farmers, agricultural labourers and rural women.",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-12T11:33:13.000Z",
-            "text": "Reported by BBC News — World"
+            "date": "2026-12-19T19:07:27.000Z",
+            "text": "Reported by The Hindu — National"
           }
         ],
         "data": [],
         "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS III.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "nearly-700-injured-several-killed-in-huge-blast-at-2026-12-12",
-      "title": "Nearly 700 injured, several killed in huge blast at Serbian explosives factory",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "Economy",
-      "tags": [
-        "Economy"
-      ],
-      "gsPapers": [
-        "GS III"
-      ],
-      "summary": "Police said in a statement that there are many injuries, some possibly fatal",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/kpiqur/article71807119.ece/alternates/LANDSCAPE_1200/2026-12-12T065520Z_2081586311_RC266PAQR5BC_RTRMADP_3_SERBIA-BLAST.JPG",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-12T09:39:09.000Z",
-      "updated": "2026-12-12T12:13:28.667Z",
-      "importance": 45,
-      "importanceReason": "Maps to GS III. Signals economic consequence. Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Nearly 700 injured, several killed in huge blast at Serbian explosives factory",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations/article71807113.ece",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "Police said in a statement that there are many injuries, some possibly fatal",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T09:39:09.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
+        "india": "Flagged as India-relevant by the classifier.",
         "telangana": "",
         "challenges": "",
         "solutions": "",
@@ -5899,6 +5446,120 @@
         "challenges": "",
         "solutions": "",
         "upsc": "Auto-tagged to GS II.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "deficient-monsoon-inadequate-soil-moisture-deplete-2026-12-19",
+      "title": "Deficient monsoon, inadequate soil moisture, depleted water reserves hit Rabi sowing; wheat acreage down 11%",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Agriculture",
+      "tags": [
+        "Agriculture"
+      ],
+      "gsPapers": [
+        "GS III"
+      ],
+      "summary": "Sowing of Rabi crops in India reached 536 lakh hectares by December 11, 9 percent less than a year earlier. Wheat acreage fell over 11 percent, with pulses and coarse cereals also recording setbacks. Deficient rainfall and lower reservoir storage constrained soil moisture.…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-136883952,imgsize-398306.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2026-12-19T18:40:16.000Z",
+      "updated": "2026-12-20T01:44:05.619Z",
+      "importance": 41,
+      "importanceReason": "Maps to GS III. Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Deficient monsoon, inadequate soil moisture, depleted water reserves hit Rabi sowing; wheat acreage down 11%",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/deficient-monsoon-inadequate-soil-moisture-depleted-water-reserves-hit-rabi-sowing-wheat-acreage-down-11/articleshow/136883876.cms",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "Sowing of Rabi crops in India reached 536 lakh hectares by December 11, 9 percent less than a year earlier. Wheat acreage fell over 11 percent, with pulses and coarse cereals also recording setbacks. Deficient rainfall and lower reservoir storage constrained soil moisture. Oilseed coverage increased 5.6 percent, supported by rapeseed and mustard, though Maharashtra and Telangana saw sharp drops. Sowing is ongoing, and some acreage figures remain unavailable.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T18:40:16.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS III.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "intruder-opened-fire-india-rejects-pakistan-s-clai-2026-12-19",
+      "title": "‘Intruder opened fire’: India rejects Pakistan’s claim over ‘civilian killing’ at border",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Agriculture",
+      "tags": [
+        "Agriculture"
+      ],
+      "gsPapers": [
+        "GS III"
+      ],
+      "summary": "BSF rejected Pakistan’s allegations, saying an armed intruder crossed the border and fired at a patrol in Ferozepur. Troops returned fire on December 17, killing the man, while the force said he carried weapons, ammunition and drugs. Pakistan identified him as farmer Aslam, said…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-136882701,imgsize-181384.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2026-12-19T17:37:04.000Z",
+      "updated": "2026-12-20T01:44:05.638Z",
+      "importance": 41,
+      "importanceReason": "Maps to GS III. Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "‘Intruder opened fire’: India rejects Pakistan’s claim over ‘civilian killing’ at border",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/intruder-opened-fire-india-rejects-pakistans-claim-over-civilian-killing-at-border/articleshow/136882605.cms",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "BSF rejected Pakistan’s allegations, saying an armed intruder crossed the border and fired at a patrol in Ferozepur. Troops returned fire on December 17, killing the man, while the force said he carried weapons, ammunition and drugs. Pakistan identified him as farmer Aslam, said Indian forces fired without provocation, and denied he crossed the boundary armed.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T17:37:04.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS III.",
         "prelimsNotes": [],
         "mainsNotes": []
       },
@@ -6179,6 +5840,63 @@
       "mainsQuestions": []
     },
     {
+      "id": "at-key-meet-ahead-of-polls-bjp-slams-congress-for--2026-12-19",
+      "title": "At key meet ahead of polls, BJP slams Congress for blaming EC for its defeats",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Governance",
+      "tags": [
+        "Governance"
+      ],
+      "gsPapers": [
+        "GS II"
+      ],
+      "summary": "At the BJP’s national executive meeting in Delhi, Nitin Nabin urged the government to meet future generations’ hopes and called for dialogue with young people about startups, research, technology and sports. He criticized Congress for targeting constitutional institutions and…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-136884909,imgsize-97188.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2026-12-19T20:17:50.000Z",
+      "updated": "2026-12-20T01:44:05.568Z",
+      "importance": 38,
+      "importanceReason": "Maps to GS II. Signals constitutional legal.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "At key meet ahead of polls, BJP slams Congress for blaming EC for its defeats",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/at-key-meet-ahead-of-polls-bjp-slams-congress-for-blaming-ec-for-its-defeats/articleshow/136884729.cms",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "At the BJP’s national executive meeting in Delhi, Nitin Nabin urged the government to meet future generations’ hopes and called for dialogue with young people about startups, research, technology and sports. He criticized Congress for targeting constitutional institutions and portraying election losses as defeats for democracy. Narendra Modi asked party workers to explain how government schemes benefit households and businesses. Modi was due to speak Sunday.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T20:17:50.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS II.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
       "id": "delhi-high-court-directs-removal-of-encroachments--2026-12-17",
       "title": "Delhi High Court directs removal of encroachments from Zone ‘O’ along Yamuna river",
       "region": "india",
@@ -6229,6 +5947,234 @@
         "challenges": "",
         "solutions": "",
         "upsc": "Auto-tagged to GS I.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "wildlife-board-panel-asks-tiger-authority-to-frame-2026-12-19",
+      "title": "Wildlife board panel asks tiger authority to frame telecom infra rules for tiger cores",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Environment",
+      "tags": [
+        "Environment"
+      ],
+      "gsPapers": [
+        "GS III"
+      ],
+      "summary": "Wildlife board panel asks tiger authority to frame telecom infra rules for tiger cores",
+      "whyItMatters": "",
+      "image": "https://images.indianexpress.com/2026/12/Vandalur-Tiger-2_20261212072205.jpg",
+      "imageCredit": "Indian Express — India",
+      "readTime": 3,
+      "published": "2026-12-19T12:57:37.000Z",
+      "updated": "2026-12-20T01:44:02.223Z",
+      "importance": 36,
+      "importanceReason": "Maps to GS III. Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Wildlife board panel asks tiger authority to frame telecom infra rules for tiger cores",
+          "publisher": "Indian Express — India",
+          "url": "https://indianexpress.com/article/india/sc-nbwl-asks-ntca-frame-guidelines-4g-mobile-towers-tiger-reserves-11012938/",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "Wildlife board panel asks tiger authority to frame telecom infra rules for tiger cores",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T12:57:37.000Z",
+            "text": "Reported by Indian Express — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS III.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "poor-public-toilets-inadequate-charging-infrastruc-2026-12-19",
+      "title": "Poor public toilets, inadequate charging infrastructure pose challenges for Bengaluru’s women auto drivers",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Geography",
+      "tags": [
+        "Geography"
+      ],
+      "gsPapers": [
+        "GS I"
+      ],
+      "summary": "Several women auto drivers said they were often denied access to toilets inside malls and restaurants, while poorly maintained public facilities forced them to restrict water consumption or return home to use the toilet, disrupting their work.",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/p5ne84/article71814839.ece/alternates/LANDSCAPE_1200/ALL_8613.JPG",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-19T17:44:06.000Z",
+      "updated": "2026-12-20T01:44:02.722Z",
+      "importance": 36,
+      "importanceReason": "Maps to GS I. Signals environment social.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Poor public toilets, inadequate charging infrastructure pose challenges for Bengaluru’s women auto drivers",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/karnataka/poor-public-toilets-inadequate-charging-infrastructure-pose-challenges-for-bengalurus-women-auto-drivers/article71814342.ece",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "Several women auto drivers said they were often denied access to toilets inside malls and restaurants, while poorly maintained public facilities forced them to restrict water consumption or return home to use the toilet, disrupting their work.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T17:44:06.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS I.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "french-cities-ramp-up-defences-on-concern-new-unre-2026-12-19",
+      "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "Security",
+      "tags": [
+        "Security"
+      ],
+      "gsPapers": [
+        "GS III"
+      ],
+      "summary": "The country has ‌been on high alert ever since scenes of street violence on October 17 shocked the nation, sparking a debate ‌about police shortcomings and a lack of foresight",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/qhmnw2/article71835336.ece/alternates/LANDSCAPE_1200/2026-12-19T122043Z_1884988721_RC20BPA63YR6_RTRMADP_3_FRANCE-PROTEST.JPG",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2026-12-19T13:33:00.000Z",
+      "updated": "2026-12-20T01:44:02.911Z",
+      "importance": 36,
+      "importanceReason": "Maps to GS III. Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping/article71835267.ece",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "The country has ‌been on high alert ever since scenes of street violence on October 17 shocked the nation, sparking a debate ‌about police shortcomings and a lack of foresight",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T13:33:00.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS III.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "turkiye-wants-to-dispose-of-russian-s-400s-says-de-2026-12-19",
+      "title": "Turkiye wants to dispose of Russian S-400s, says Defence Minister",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "Security",
+      "tags": [
+        "Security"
+      ],
+      "gsPapers": [
+        "GS III"
+      ],
+      "summary": "Türkiye’s S-400 buy led to its 2019 removal from the U.S. F-35 program and 2020 sanctions, Washington saying the system risked U.S.-made aircraft",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/o62wsd/article71834025.ece/alternates/LANDSCAPE_1200/GwfMSkCWUAAn21P.jpeg",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2026-12-19T04:17:53.000Z",
+      "updated": "2026-12-20T01:44:02.978Z",
+      "importance": 36,
+      "importanceReason": "Maps to GS III. Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Turkiye wants to dispose of Russian S-400s, says Defence Minister",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/turkiye-wants-to-dispose-of-russian-s-400s-says-defence-minister/article71834002.ece",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "Türkiye’s S-400 buy led to its 2019 removal from the U.S. F-35 program and 2020 sanctions, Washington saying the system risked U.S.-made aircraft",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T04:17:53.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS III.",
         "prelimsNotes": [],
         "mainsNotes": []
       },
@@ -7658,103 +7604,42 @@
       "mainsQuestions": []
     },
     {
-      "id": "security-council-live-armed-violence-wreaking-havo-2026-12-11",
-      "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+      "id": "mark-carney-the-search-for-a-liberal-third-way-2026-12-19",
+      "title": "Mark Carney | The search for a liberal ‘third way’",
       "region": "world",
       "regions": [
         "world"
       ],
-      "category": "Security",
-      "tags": [
-        "Security"
-      ],
-      "gsPapers": [
-        "GS III"
-      ],
-      "summary": "The UN Security Council heard on Friday the latest updates on efforts to tackle the scourge of the Lord’s Resistance Army (LRA) and other armed groups that have been spreading terror and lawlessness in Central Africa.",
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The Canadian Prime Minister is seeking a third path in domestic and foreign policy, keeping clear of global rivalries, deepening cooperation among middle powers and balancing regulation with economic growth",
       "whyItMatters": "",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/11-12-2026-CAR-UNOCA.webp/image560x340cropped.jpg",
-      "imageCredit": "UN News",
-      "readTime": 3,
-      "published": "2026-12-11T12:00:00.000Z",
-      "updated": "2026-12-12T12:13:25.055Z",
-      "importance": 36,
-      "importanceReason": "Maps to GS III. Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
-          "publisher": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168985",
-          "type": "primary",
-          "date": "2026-12-11"
-        }
-      ],
-      "sections": {
-        "event": "The UN Security Council heard on Friday the latest updates on efforts to tackle the scourge of the Lord’s Resistance Army (LRA) and other armed groups that have been spreading terror and lawlessness in Central Africa.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-11T12:00:00.000Z",
-            "text": "Reported by UN News"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS III.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "saudi-led-coalition-intercepts-two-houthi-missiles-2026-12-12",
-      "title": "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "Security",
-      "tags": [
-        "Security"
-      ],
-      "gsPapers": [
-        "GS III"
-      ],
-      "summary": "Houthi leader Abdul Malik al-Houthi said 2,472 missiles and drones had been launched at Saudi Arabia, vowing to fight \"escalation with escalation\" and retaliate \"airport for airport, port for port\" against Saudi strikes.",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/ti6dmb/article71807156.ece/alternates/LANDSCAPE_1200/2026-12-09T091656Z_384096721_RC264PA2BK1D_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG",
+      "image": "https://th-i.thgim.com/public/news/national/v1rmd1/article71836095.ece/alternates/LANDSCAPE_1200/Mark_Carney_Art.jpg",
       "imageCredit": "The Hindu — International",
       "readTime": 3,
-      "published": "2026-12-12T08:48:36.000Z",
-      "updated": "2026-12-12T12:13:28.671Z",
-      "importance": 36,
-      "importanceReason": "Maps to GS III. Signals exam recurrence.",
+      "published": "2026-12-19T17:15:03.000Z",
+      "updated": "2026-12-20T01:44:02.870Z",
+      "importance": 35,
+      "importanceReason": "Signals long term. Signals national significance. Signals india impact.",
       "curated": false,
       "sources": [
         {
-          "title": "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh",
+          "title": "Mark Carney | The search for a liberal ‘third way’",
           "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/saudi-led-coalition-intercepts-two-houthi-missiles-drones-fired-at-riyadh/article71807154.ece",
+          "url": "https://www.thehindu.com/news/international/mark-carney-the-search-for-a-liberal-third-way/article71836102.ece",
           "type": "reporting",
-          "date": "2026-12-12"
+          "date": "2026-12-19"
         }
       ],
       "sections": {
-        "event": "Houthi leader Abdul Malik al-Houthi said 2,472 missiles and drones had been launched at Saudi Arabia, vowing to fight \"escalation with escalation\" and retaliate \"airport for airport, port for port\" against Saudi strikes.",
+        "event": "The Canadian Prime Minister is seeking a third path in domestic and foreign policy, keeping clear of global rivalries, deepening cooperation among middle powers and balancing regulation with economic growth",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-12T08:48:36.000Z",
+            "date": "2026-12-19T17:15:03.000Z",
             "text": "Reported by The Hindu — International"
           }
         ],
@@ -7764,179 +7649,7 @@
         "telangana": "",
         "challenges": "",
         "solutions": "",
-        "upsc": "Auto-tagged to GS III.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "israeli-strikes-kill-nine-in-gaza-say-emergency-wo-2026-12-12",
-      "title": "Israeli strikes kill nine in Gaza, say emergency workers",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "Security",
-      "tags": [
-        "Security"
-      ],
-      "gsPapers": [
-        "GS III"
-      ],
-      "summary": "Gaza's civil defence agency, which provides rescue services under Hamas authority, reported nine deaths in total across the territory on Friday, December 11, with all of them confirmed by hospitals",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/fbwsbn/article71806749.ece/alternates/LANDSCAPE_1200/Israel_Palestinians_Gaza_2231_.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-12T00:32:08.000Z",
-      "updated": "2026-12-12T12:13:28.726Z",
-      "importance": 36,
-      "importanceReason": "Maps to GS III. Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Israeli strikes kill nine in Gaza, say emergency workers",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/israeli-strikes-kill-nine-in-gaza-say-emergency-workers/article71805741.ece",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "Gaza's civil defence agency, which provides rescue services under Hamas authority, reported nine deaths in total across the territory on Friday, December 11, with all of them confirmed by hospitals",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T00:32:08.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS III.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "eam-jaishankar-meets-canadian-counterpart-in-toron-2026-12-12",
-      "title": "EAM Jaishankar meets Canadian counterpart in Toronto, discusses AI and bilateral cooperation",
-      "region": "india",
-      "regions": [
-        "india",
-        "world"
-      ],
-      "category": "International Relations",
-      "tags": [
-        "International Relations"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "EAM Jaishankar meets Canadian counterpart in Toronto, discusses AI and bilateral cooperation",
-      "whyItMatters": "",
-      "image": "https://static.toiimg.com/photo/msid-136672584,imgsize-45570.cms",
-      "imageCredit": "Times of India — India",
-      "readTime": 3,
-      "published": "2026-12-12T04:47:34.000Z",
-      "updated": "2026-12-12T12:13:30.414Z",
-      "importance": 36,
-      "importanceReason": "Maps to GS II. Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "EAM Jaishankar meets Canadian counterpart in Toronto, discusses AI and bilateral cooperation",
-          "publisher": "Times of India — India",
-          "url": "https://timesofindia.indiatimes.com/india/eam-jaishankar-meets-canadian-counterpart-in-toronto-discusses-ai-and-bilateral-cooperation/articleshow/136672259.cms",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "EAM Jaishankar meets Canadian counterpart in Toronto, discusses AI and bilateral cooperation",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T04:47:34.000Z",
-            "text": "Reported by Times of India — India"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "el-ni-o-pushes-telangana-farm-workers-toward-rural-2026-12-12",
-      "title": "El Niño pushes Telangana farm workers toward rural jobs scheme",
-      "region": "telangana",
-      "regions": [
-        "telangana"
-      ],
-      "category": "Governance",
-      "tags": [
-        "Governance"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "According to the State government’s data accessed by The Hindu, 6,36,995 wage-seekers were reporting for employment under VB-G RAM G as on December 10, placing Telangana third among States. Tamil Nadu topped the list with 11,21,223, followed by Andhra Pradesh with 6,85,990",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/gecaui/article71806884.ece/alternates/LANDSCAPE_1200/Telangana-AssemGDNFD04K7.4.jpg.jpg",
-      "imageCredit": "The Hindu — Telangana",
-      "readTime": 3,
-      "published": "2026-12-12T04:23:31.000Z",
-      "updated": "2026-12-12T12:13:30.731Z",
-      "importance": 36,
-      "importanceReason": "Maps to GS II. Signals economic consequence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "El Niño pushes Telangana farm workers toward rural jobs scheme",
-          "publisher": "The Hindu — Telangana",
-          "url": "https://www.thehindu.com/news/national/telangana/el-nino-drives-farm-workers-to-rural-employment-scheme-in-telangana/article71806825.ece",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "According to the State government’s data accessed by The Hindu, 6,36,995 wage-seekers were reporting for employment under VB-G RAM G as on December 10, placing Telangana third among States. Tamil Nadu topped the list with 11,21,223, followed by Andhra Pradesh with 6,85,990",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T04:23:31.000Z",
-            "text": "Reported by The Hindu — Telangana"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "Telangana-specific item.",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
+        "upsc": "Auto-tagged to no paper.",
         "prelimsNotes": [],
         "mainsNotes": []
       },
@@ -8319,8 +8032,8 @@
       "mainsQuestions": []
     },
     {
-      "id": "women-own-just-15-8-of-food-enterprises-in-india-s-2026-12-12",
-      "title": "Women own just 15.8% of food enterprises in India, says study",
+      "id": "bjp-lauds-modi-government-adopts-10-point-socio-ec-2026-12-19",
+      "title": "BJP lauds Modi government, adopts 10-point socio-economic resolution",
       "region": "india",
       "regions": [
         "india"
@@ -8328,87 +8041,34 @@
       "category": "General Studies",
       "tags": [],
       "gsPapers": [],
-      "summary": "Men own 97.5% of wholesale trade enterprises, while women’s share is just 2.5%. In retail trade, women account for 16.1% of enterprises and in food services, 12.9%. Their share in food manufacturing is 20.9%",
+      "summary": "National executive of ruling party highlights steps taken under Prime Minister Narendra Modi for raising 50 crore people out of poverty; it resolves to work for economic security, women empowerment, youth development, and shared growth",
       "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/vx6bvx/article71807254.ece/alternates/LANDSCAPE_1200/PTI12_15_2011_000089B.JPEG-0d262.jpg",
+      "image": "https://th-i.thgim.com/public/incoming/xogdsw/article71836292.ece/alternates/LANDSCAPE_1200/20261219656L.jpg",
       "imageCredit": "The Hindu — National",
       "readTime": 3,
-      "published": "2026-12-12T08:24:38.000Z",
-      "updated": "2026-12-12T12:13:28.608Z",
+      "published": "2026-12-19T18:20:46.000Z",
+      "updated": "2026-12-20T01:44:02.649Z",
       "importance": 32,
-      "importanceReason": "Signals economic consequence. Signals environment social. Signals india impact.",
+      "importanceReason": "Signals environment social. Signals exam recurrence. Signals national significance.",
       "curated": false,
       "sources": [
         {
-          "title": "Women own just 15.8% of food enterprises in India, says study",
+          "title": "BJP lauds Modi government, adopts 10-point socio-economic resolution",
           "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/business/Industry/women-own-just-158-of-food-enterprises-in-india-says-study/article71807166.ece",
+          "url": "https://www.thehindu.com/news/national/bjp-lauds-modi-government-adopts-10-point-socio-economic-resolution/article71836153.ece",
           "type": "reporting",
-          "date": "2026-12-12"
+          "date": "2026-12-19"
         }
       ],
       "sections": {
-        "event": "Men own 97.5% of wholesale trade enterprises, while women’s share is just 2.5%. In retail trade, women account for 16.1% of enterprises and in food services, 12.9%. Their share in food manufacturing is 20.9%",
+        "event": "National executive of ruling party highlights steps taken under Prime Minister Narendra Modi for raising 50 crore people out of poverty; it resolves to work for economic security, women empowerment, youth development, and shared growth",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-12T08:24:38.000Z",
+            "date": "2026-12-19T18:20:46.000Z",
             "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "expressing-gratitude-to-jinnah-for-partitioning-in-2026-12-12",
-      "title": "Expressing gratitude to Jinnah for partitioning India? Amit Shah tears into Congress",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "With Congress’s Uttar Pradesh campaign under way ahead of the 2027 assembly polls, Amit Shah seized on Rajendra Pal Gautam’s inclusion of Muhammad Ali Jinnah in a leaders’ list, tying Jinnah to Partition and urging voters to punish the party. Gautam issued two apologies, calling…",
-      "whyItMatters": "",
-      "image": "https://static.toiimg.com/photo/msid-136677868,imgsize-57012.cms",
-      "imageCredit": "Times of India — India",
-      "readTime": 3,
-      "published": "2026-12-12T10:12:25.000Z",
-      "updated": "2026-12-12T12:13:30.356Z",
-      "importance": 32,
-      "importanceReason": "Signals economic consequence. Signals environment social. Signals india impact.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Expressing gratitude to Jinnah for partitioning India? Amit Shah tears into Congress",
-          "publisher": "Times of India — India",
-          "url": "https://timesofindia.indiatimes.com/india/expressing-gratitude-to-jinnah-for-partitioning-india-amit-shah-tears-into-congress/articleshow/136677699.cms",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "With Congress’s Uttar Pradesh campaign under way ahead of the 2027 assembly polls, Amit Shah seized on Rajendra Pal Gautam’s inclusion of Muhammad Ali Jinnah in a leaders’ list, tying Jinnah to Partition and urging voters to punish the party. Gautam issued two apologies, calling the mention a slip before saying he intended Khan Abdul Ghaffar Khan. Congress declined to dwell on the row, emphasizing jobs, education, unemployment and justice.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T10:12:25.000Z",
-            "text": "Reported by Times of India — India"
           }
         ],
         "data": [],
@@ -8948,6 +8608,177 @@
         "challenges": "",
         "solutions": "",
         "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "absence-of-economic-drivers-pushes-real-estate-sec-2026-12-19",
+      "title": "Absence of economic drivers pushes real-estate sector in Vijayawada into stagnant mode",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Geography",
+      "tags": [
+        "Geography"
+      ],
+      "gsPapers": [
+        "GS I"
+      ],
+      "summary": "According to information from CREDAI, the sector reported 5 to 10 per cent growth this year compared with 2025, which is considered negligible; even brokers engaged in rental business have reported little to no activity this year",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/3zdh1/article71835800.ece/alternates/LANDSCAPE_1200/vjkvg-real%201.JPG",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-19T18:54:17.000Z",
+      "updated": "2026-12-20T01:44:02.594Z",
+      "importance": 27,
+      "importanceReason": "Maps to GS I.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Absence of economic drivers pushes real-estate sector in Vijayawada into stagnant mode",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/absence-of-economic-drivers-pushes-real-estate-sector-in-vijayawada-into-stagnant-mode/article71835077.ece",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "According to information from CREDAI, the sector reported 5 to 10 per cent growth this year compared with 2025, which is considered negligible; even brokers engaged in rental business have reported little to no activity this year",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T18:54:17.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS I.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "cybercriminals-siphon-off-92-cr-from-bank-of-mahar-2026-12-19",
+      "title": "Cybercriminals siphon off ₹92 cr from Bank of Maharashtra; BCCI, State scheme accounts hit",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Governance",
+      "tags": [
+        "Governance"
+      ],
+      "gsPapers": [
+        "GS II"
+      ],
+      "summary": "The fraudsters exploited vulnerabilities in the bank's portal to compromise its system",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/news/national/kerala/1zstkb/article71830387.ece/alternates/LANDSCAPE_1200/cyber%20attack%20-%20reuters.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-19T18:46:27.000Z",
+      "updated": "2026-12-20T01:44:02.606Z",
+      "importance": 27,
+      "importanceReason": "Maps to GS II.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Cybercriminals siphon off ₹92 cr from Bank of Maharashtra; BCCI, State scheme accounts hit",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/maharashtra/cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcci-state-scheme-accounts-hit/article71836276.ece",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "The fraudsters exploited vulnerabilities in the bank's portal to compromise its system",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T18:46:27.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS II.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "5-held-in-leh-for-himalayan-ibex-poaching-2026-12-19",
+      "title": "5 held in Leh for Himalayan ibex poaching",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Geography",
+      "tags": [
+        "Geography"
+      ],
+      "gsPapers": [
+        "GS I"
+      ],
+      "summary": "Police arrested five people in Leh over the alleged poaching of a protected Himalayan ibex in Nerak village Thursday night. After receiving a tip, officers stopped a vehicle carrying meat early Friday and questioned its driver and passenger. Their statements led police to a…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-136883658,imgsize-206498.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2026-12-19T18:22:57.000Z",
+      "updated": "2026-12-20T01:44:05.632Z",
+      "importance": 27,
+      "importanceReason": "Maps to GS I.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "5 held in Leh for Himalayan ibex poaching",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/5-held-in-leh-for-himalayan-ibex-poaching/articleshow/136883515.cms",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "Police arrested five people in Leh over the alleged poaching of a protected Himalayan ibex in Nerak village Thursday night. After receiving a tip, officers stopped a vehicle carrying meat early Friday and questioned its driver and passenger. Their statements led police to a Yulchung house, where the ibex’s head and limbs were found. The suspects alleged Mustafa supplied the weapon and vehicle and arranged the hunting party.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T18:22:57.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS I.",
         "prelimsNotes": [],
         "mainsNotes": []
       },
@@ -10195,46 +10026,42 @@
       "mainsQuestions": []
     },
     {
-      "id": "proposal-sent-to-centre-for-hiking-mid-day-meal-ma-2026-12-12",
-      "title": "Proposal sent to Centre for hiking mid-day meal material cost: Minister",
+      "id": "over-400-articles-submitted-as-part-of-ieee-india--2026-12-19",
+      "title": "Over 400 articles submitted as part of IEEE India Conference at Sai Ram Institute of Management",
       "region": "india",
       "regions": [
         "india"
       ],
-      "category": "Governance",
-      "tags": [
-        "Governance"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "Primary head teachers want the scheme to be removed from their responsibility and the meal preparation be done in a centralised kitchen",
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Over 400 articles submitted as part of IEEE India Conference at Sai Ram Institute of Management",
       "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/jn3q5z/article71807640.ece/alternates/LANDSCAPE_1200/IMG_IMG_13bg_eggs_2_1_D1_2_1_1DEFKU96.jpg",
+      "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/4dwkrq/article71836322.ece/alternates/LANDSCAPE_1200/PHOTO-2026-12-18-17-30-54.jpg",
       "imageCredit": "The Hindu — National",
       "readTime": 3,
-      "published": "2026-12-12T11:39:36.000Z",
-      "updated": "2026-12-12T12:13:28.447Z",
-      "importance": 27,
-      "importanceReason": "Maps to GS II.",
+      "published": "2026-12-19T18:57:20.000Z",
+      "updated": "2026-12-20T01:44:02.589Z",
+      "importance": 25,
+      "importanceReason": "Signals constitutional legal. Signals india impact.",
       "curated": false,
       "sources": [
         {
-          "title": "Proposal sent to Centre for hiking mid-day meal material cost: Minister",
+          "title": "Over 400 articles submitted as part of IEEE India Conference at Sai Ram Institute of Management",
           "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/kerala/proposal-sent-to-centre-for-hiking-mid-day-meal-material-cost-minister/article71807418.ece",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/over-400-articles-submitted-as-part-of-ieee-india-conference-at-sai-ram-institute-of-management/article71832273.ece",
           "type": "reporting",
-          "date": "2026-12-12"
+          "date": "2026-12-19"
         }
       ],
       "sections": {
-        "event": "Primary head teachers want the scheme to be removed from their responsibility and the meal preparation be done in a centralised kitchen",
+        "event": "Over 400 articles submitted as part of IEEE India Conference at Sai Ram Institute of Management",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-12T11:39:36.000Z",
+            "date": "2026-12-19T18:57:20.000Z",
             "text": "Reported by The Hindu — National"
           }
         ],
@@ -10244,7 +10071,7 @@
         "telangana": "",
         "challenges": "",
         "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
+        "upsc": "Auto-tagged to no paper.",
         "prelimsNotes": [],
         "mainsNotes": []
       },
@@ -10252,56 +10079,52 @@
       "mainsQuestions": []
     },
     {
-      "id": "tgsrtc-driver-suffers-heart-attack-while-at-the-wh-2026-12-11",
-      "title": "TGSRTC driver suffers heart attack while at the wheel, dies",
-      "region": "telangana",
+      "id": "cross-examination-of-subramanian-swamy-in-national-2026-12-19",
+      "title": "Cross-examination of Subramanian Swamy in National Herald case set for January 13",
+      "region": "india",
       "regions": [
-        "telangana"
+        "india"
       ],
-      "category": "Geography",
-      "tags": [
-        "Geography"
-      ],
-      "gsPapers": [
-        "GS I"
-      ],
-      "summary": "TGSRTC driver suffers heart attack while at the wheel, dies",
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The National Herald case is moving ahead after Subramanian Swamy withdrew his High Court plea, which had led to a stay in 2021. A Delhi magistrate rejected his request for an adjournment and ordered him to face cross-examination on January 13. Swamy claims the Gandhis and others…",
       "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%237c2d12%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3ETELANGANA%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
+      "image": "https://static.toiimg.com/photo/msid-136884922,imgsize-128250.cms",
+      "imageCredit": "Times of India — India",
       "readTime": 3,
-      "published": "2026-12-11T15:13:01.000Z",
-      "updated": "2026-12-12T12:13:30.798Z",
-      "importance": 27,
-      "importanceReason": "Maps to GS I.",
+      "published": "2026-12-19T20:21:17.000Z",
+      "updated": "2026-12-20T01:44:05.561Z",
+      "importance": 25,
+      "importanceReason": "Signals constitutional legal. Signals india impact.",
       "curated": false,
       "sources": [
         {
-          "title": "TGSRTC driver suffers heart attack while at the wheel, dies",
-          "publisher": "The Hindu — Telangana",
-          "url": "https://www.thehindu.com/news/national/telangana/tgsrtc-driver-suffers-heart-attack-while-at-the-wheel-dies/article71804620.ece",
+          "title": "Cross-examination of Subramanian Swamy in National Herald case set for January 13",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/cross-examination-of-subramanian-swamy-in-national-herald-case-set-for-january-13/articleshow/136884730.cms",
           "type": "reporting",
-          "date": "2026-12-11"
+          "date": "2026-12-19"
         }
       ],
       "sections": {
-        "event": "TGSRTC driver suffers heart attack while at the wheel, dies",
+        "event": "The National Herald case is moving ahead after Subramanian Swamy withdrew his High Court plea, which had led to a stay in 2021. A Delhi magistrate rejected his request for an adjournment and ordered him to face cross-examination on January 13. Swamy claims the Gandhis and others conspired to divert funds through Young Indian, which allegedly secured rights over Rs 90.3 crore in debt for Rs 50 lakh.",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-11T15:13:01.000Z",
-            "text": "Reported by The Hindu — Telangana"
+            "date": "2026-12-19T20:21:17.000Z",
+            "text": "Reported by Times of India — India"
           }
         ],
         "data": [],
         "geography": "",
         "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "Telangana-specific item.",
+        "telangana": "",
         "challenges": "",
         "solutions": "",
-        "upsc": "Auto-tagged to GS I.",
+        "upsc": "Auto-tagged to no paper.",
         "prelimsNotes": [],
         "mainsNotes": []
       },
@@ -10929,59 +10752,6 @@
           {
             "date": "2026-12-14T20:35:49.000Z",
             "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "senate-passes-funding-bill-to-avert-us-government--2026-12-12",
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-12T03:54:14.000Z",
-      "updated": "2026-12-12T12:13:28.053Z",
-      "importance": 25,
-      "importanceReason": "Signals constitutional legal. Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Senate passes funding bill to avert US government shutdown",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T03:54:14.000Z",
-            "text": "Reported by BBC News — World"
           }
         ],
         "data": [],
@@ -13225,271 +12995,6 @@
       "mainsQuestions": []
     },
     {
-      "id": "ncp-sp-workers-throng-sharad-pawar-s-mumbai-home-o-2026-12-12",
-      "title": "NCP (SP) workers throng Sharad Pawar's Mumbai home on his birthday",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Prime Minister Narendra Modi greeted Mr. Pawar and prayed for his long and healthy life",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/vyn95h/article71807431.ece/alternates/LANDSCAPE_1200/PTI12_12_2026_000083B.jpg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-12T10:03:42.000Z",
-      "updated": "2026-12-12T12:13:28.529Z",
-      "importance": 23,
-      "importanceReason": "Signals environment social. Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "NCP (SP) workers throng Sharad Pawar's Mumbai home on his birthday",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/maharashtra/ncp-sp-workers-throng-sharad-pawars-mumbai-home-on-his-birthday/article71807409.ece",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "Prime Minister Narendra Modi greeted Mr. Pawar and prayed for his long and healthy life",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T10:03:42.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "women-empowerment-is-foundation-to-nation-s-develo-2026-12-12",
-      "title": "Women empowerment is foundation to nation’s development: MP Shabari",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Dr Byreddy Shabari extended her heartfelt gratitude to Prime Minister Narendra Modi and Chief Minister N. Chandrababu Naidu for their efforts toward women’s empowerment",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23065f46%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EINDIA%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-12T08:32:43.000Z",
-      "updated": "2026-12-12T12:13:28.604Z",
-      "importance": 23,
-      "importanceReason": "Signals environment social. Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Women empowerment is foundation to nation’s development: MP Shabari",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/women-empowerment-is-foundation-to-nations-development-mp-shabari/article71807024.ece",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "Dr Byreddy Shabari extended her heartfelt gratitude to Prime Minister Narendra Modi and Chief Minister N. Chandrababu Naidu for their efforts toward women’s empowerment",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T08:32:43.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "colombia-s-tiger-president-faces-deadly-backlash-f-2026-12-12",
-      "title": "Colombia's 'Tiger' president faces deadly backlash from armed groups",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Criss-crossing the country decked in fatigues, packing a pistol and warning drug-running \"thugs\" that their time is up, Abelardo de la Espriella has made security the defining theme of his presidency",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/zhxdzz/article71807026.ece/alternates/LANDSCAPE_1200/Colombia_Police_1_3_1.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-12T06:17:27.000Z",
-      "updated": "2026-12-12T12:13:28.699Z",
-      "importance": 23,
-      "importanceReason": "Signals exam recurrence. Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Colombia's 'Tiger' president faces deadly backlash from armed groups",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/colombias-tiger-president-faces-deadly-backlash-from-armed-groups/article71806972.ece",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "Criss-crossing the country decked in fatigues, packing a pistol and warning drug-running \"thugs\" that their time is up, Abelardo de la Espriella has made security the defining theme of his presidency",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T06:17:27.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "watch-rahul-asks-if-pm-modi-has-done-anything-for--2026-12-12",
-      "title": "Watch: Rahul asks if PM Modi has done anything for women, crowd says ‘yes’; Rijiju takes ‘Vinod’ dig",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "A viral clip from Rahul Gandhi’s Mathura rally showed him challenging Prime Minister Narendra Modi’s record on women. When the crowd replied yes, Gandhi said he had not seen such work. Kiren Rijiju shared the video, ridiculed Gandhi with a Panchayat Vinod meme, and rejected vote…",
-      "whyItMatters": "",
-      "image": "https://static.toiimg.com/photo/msid-136672175,imgsize-1722576.cms",
-      "imageCredit": "Times of India — India",
-      "readTime": 3,
-      "published": "2026-12-12T04:23:11.000Z",
-      "updated": "2026-12-12T12:13:30.423Z",
-      "importance": 23,
-      "importanceReason": "Signals environment social. Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Watch: Rahul asks if PM Modi has done anything for women, crowd says ‘yes’; Rijiju takes ‘Vinod’ dig",
-          "publisher": "Times of India — India",
-          "url": "https://timesofindia.indiatimes.com/india/watch-rahul-asks-if-pm-modi-has-done-anything-for-women-crowd-says-yes-rijiju-takes-binod-dig/articleshow/136671885.cms",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "A viral clip from Rahul Gandhi’s Mathura rally showed him challenging Prime Minister Narendra Modi’s record on women. When the crowd replied yes, Gandhi said he had not seen such work. Kiren Rijiju shared the video, ridiculed Gandhi with a Panchayat Vinod meme, and rejected vote theft claims, citing the BJP’s 2014 victory and Congress-era election appointments. Gandhi campaigned for Uttar Pradesh’s assembly polls and visited Banke Bihari temple.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T04:23:11.000Z",
-            "text": "Reported by Times of India — India"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "32-teams-617-players-to-compete-in-all-india-polic-2026-12-11",
-      "title": "32 teams, 617 players to compete in All India Police T20 Cricket Tournament in Hyderabad",
-      "region": "telangana",
-      "regions": [
-        "telangana"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Governor Shiv Pratap Shukla inaugurates 11-day tournament, calls for greater participation of women police personnel; Telangana plans national police golf and tennis events",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/news/national/telangana/c43728/article71803665.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-11%20at%2015.27.48.jpeg",
-      "imageCredit": "The Hindu — Telangana",
-      "readTime": 3,
-      "published": "2026-12-11T15:30:25.000Z",
-      "updated": "2026-12-12T12:13:30.793Z",
-      "importance": 23,
-      "importanceReason": "Signals environment social. Signals india impact.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "32 teams, 617 players to compete in All India Police T20 Cricket Tournament in Hyderabad",
-          "publisher": "The Hindu — Telangana",
-          "url": "https://www.thehindu.com/news/national/telangana/32-teams-617-players-to-compete-in-all-india-police-t20-cricket-tournament-in-hyderabad/article71803669.ece",
-          "type": "reporting",
-          "date": "2026-12-11"
-        }
-      ],
-      "sections": {
-        "event": "Governor Shiv Pratap Shukla inaugurates 11-day tournament, calls for greater participation of women police personnel; Telangana plans national police golf and tennis events",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-11T15:30:25.000Z",
-            "text": "Reported by The Hindu — Telangana"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "Telangana-specific item.",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
       "id": "horizon-europe-framework-124-fta-plus-india-to-get-2026-12-18",
       "title": "Horizon Europe Framework &#124; FTA-plus: India to get EU fund for research, innovation from Jan",
       "region": "india",
@@ -13755,48 +13260,48 @@
       "mainsQuestions": []
     },
     {
-      "id": "what-next-after-lapse-of-ganga-water-treaty-explai-2026-12-12",
-      "title": "What next after lapse of Ganga Water Treaty? | Explained",
-      "region": "world",
+      "id": "25-years-on-equal-relief-to-2-women-claiming-to-be-2026-12-19",
+      "title": "25 years on, equal relief to 2 women claiming to be dead man’s wife",
+      "region": "india",
       "regions": [
-        "world"
+        "india"
       ],
       "category": "General Studies",
       "tags": [],
       "gsPapers": [],
-      "summary": "Though the agreement is no longer in force, water will not stop flowing to Bangladesh, but India will be free of its treaty commitments that it adhered to for the past three decades",
+      "summary": "Seeking to end a dispute that had lasted 25 years after Nagaraju’s death, the Supreme Court directed the university to split his pension, provident fund and gratuity equally between two women. Invoking Article 142, the bench resolved their claims without deciding who was his…",
       "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/pvo4lh/article71806854.ece/alternates/LANDSCAPE_1200/image%2015.jpeg",
-      "imageCredit": "The Hindu — International",
+      "image": "https://static.toiimg.com/photo/msid-136884828,imgsize-299642.cms",
+      "imageCredit": "Times of India — India",
       "readTime": 3,
-      "published": "2026-12-12T03:58:07.000Z",
-      "updated": "2026-12-12T12:13:28.707Z",
-      "importance": 21,
-      "importanceReason": "Signals long term. Signals india impact.",
+      "published": "2026-12-19T19:57:38.000Z",
+      "updated": "2026-12-20T01:44:05.606Z",
+      "importance": 20,
+      "importanceReason": "Signals constitutional legal. Signals environment social.",
       "curated": false,
       "sources": [
         {
-          "title": "What next after lapse of Ganga Water Treaty? | Explained",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece",
+          "title": "25 years on, equal relief to 2 women claiming to be dead man’s wife",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/25-years-on-equal-relief-to-2-women-claiming-to-be-dead-mans-wife/articleshow/136884725.cms",
           "type": "reporting",
-          "date": "2026-12-12"
+          "date": "2026-12-19"
         }
       ],
       "sections": {
-        "event": "Though the agreement is no longer in force, water will not stop flowing to Bangladesh, but India will be free of its treaty commitments that it adhered to for the past three decades",
+        "event": "Seeking to end a dispute that had lasted 25 years after Nagaraju’s death, the Supreme Court directed the university to split his pension, provident fund and gratuity equally between two women. Invoking Article 142, the bench resolved their claims without deciding who was his spouse. If the benefits remain unpaid, six per cent interest is due from his death until payment, the court said.",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-12T03:58:07.000Z",
-            "text": "Reported by The Hindu — International"
+            "date": "2026-12-19T19:57:38.000Z",
+            "text": "Reported by Times of India — India"
           }
         ],
         "data": [],
         "geography": "",
-        "india": "",
+        "india": "Flagged as India-relevant by the classifier.",
         "telangana": "",
         "challenges": "",
         "solutions": "",
@@ -14285,59 +13790,6 @@
       "mainsQuestions": []
     },
     {
-      "id": "trinamool-leader-abhishek-banerjee-s-convoy-attack-2026-12-12",
-      "title": "Trinamool leader Abhishek Banerjee’s convoy attacked at Joka",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Abhishek Banerjee was visiting Diamond Harbour as per the instructions of the Calcutta High Court to appear before the police in connection with FIRs registered against him for holding health camps Sebaashray at his constituency during the Trinamool Congress regime",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/iqwxfp/article71807178.ece/alternates/LANDSCAPE_1200/20261212071L.jpg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-12T10:04:27.000Z",
-      "updated": "2026-12-12T12:13:28.526Z",
-      "importance": 20,
-      "importanceReason": "Signals constitutional legal. Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Trinamool leader Abhishek Banerjee’s convoy attacked at Joka",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/cities/kolkata/tmcs-abhishek-alleges-attack-on-his-convoy-in-kolkatas-joka/article71807161.ece",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "Abhishek Banerjee was visiting Diamond Harbour as per the instructions of the Calcutta High Court to appear before the police in connection with FIRs registered against him for holding health camps Sebaashray at his constituency during the Trinamool Congress regime",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T10:04:27.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
       "id": "german-states-back-commission-to-assess-possible-b-2026-12-18",
       "title": "German states back commission to assess possible ban on far-right AfD",
       "region": "world",
@@ -14752,6 +14204,59 @@
         "geography": "",
         "india": "Flagged as India-relevant by the classifier.",
         "telangana": "Telangana-specific item.",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "lebanon-warns-of-vacuum-we-must-avoid-as-un-peacek-2026-12-18",
+      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "UN&nbsp;peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the&nbsp;Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+      "whyItMatters": "",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/13-05-2026-UNIFIL-Lebanon.jpg/image560x340cropped.jpg",
+      "imageCredit": "UN News",
+      "readTime": 3,
+      "published": "2026-12-18T12:00:00.000Z",
+      "updated": "2026-12-20T01:44:00.055Z",
+      "importance": 16,
+      "importanceReason": "Signals long term. Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+          "publisher": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+          "type": "primary",
+          "date": "2026-12-18"
+        }
+      ],
+      "sections": {
+        "event": "UN&nbsp;peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the&nbsp;Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-18T12:00:00.000Z",
+            "text": "Reported by UN News"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
         "challenges": "",
         "solutions": "",
         "upsc": "Auto-tagged to no paper.",
@@ -15487,6 +14992,907 @@
         "timeline": [
           {
             "date": "2026-12-12T13:11:27.000Z",
+            "text": "Reported by The Hindu — Telangana"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "Telangana-specific item.",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "india-rejects-pakistan-8217-s-claim-over-8216-civi-2026-12-19",
+      "title": "India rejects Pakistan&#8217;s claim over &#8216;civilian killing&#8217; at border: &#8216;Intruder opened fire first&#8217;",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "India rejects Pakistan&#8217;s claim over &#8216;civilian killing&#8217; at border: &#8216;Intruder opened fire first&#8217;",
+      "whyItMatters": "",
+      "image": "https://images.indianexpress.com/2026/12/BSF_6b493b.jpg",
+      "imageCredit": "Indian Express — India",
+      "readTime": 3,
+      "published": "2026-12-19T17:22:18.000Z",
+      "updated": "2026-12-20T01:44:02.185Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "India rejects Pakistan&#8217;s claim over &#8216;civilian killing&#8217; at border: &#8216;Intruder opened fire first&#8217;",
+          "publisher": "Indian Express — India",
+          "url": "https://indianexpress.com/article/india/bsf-rejects-pakistan-mofa-allegations-dec-17-border-incident-drugs-rangers-11013108/",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "India rejects Pakistan&#8217;s claim over &#8216;civilian killing&#8217; at border: &#8216;Intruder opened fire first&#8217;",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T17:22:18.000Z",
+            "text": "Reported by Indian Express — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "india-news-live-updates-19-december-2026-bengal-mi-2026-12-19",
+      "title": "India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out",
+      "whyItMatters": "",
+      "image": "https://images.indianexpress.com/2026/12/Untitled-Design-33-2.jpg",
+      "imageCredit": "Indian Express — India",
+      "readTime": 3,
+      "published": "2026-12-19T05:22:38.000Z",
+      "updated": "2026-12-20T01:44:02.262Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out",
+          "publisher": "Indian Express — India",
+          "url": "https://indianexpress.com/article/india/india-news-live-updates-19-december-2026-delhi-mumbai-lucknow-weather-up-punjab-election-cm-kamal-yojana-up-aadhaar-11012419/",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "India News Live Updates, 19 December 2026: Bengal mine blast toll at 42, eight bodies yet to be brought out",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T05:22:38.000Z",
+            "text": "Reported by Indian Express — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "8216-foreigners-can-8217-t-decide-who-governs-indi-2026-12-19",
+      "title": "&#8216;Foreigners can&#8217;t decide who governs India&#8217;: Amit Shah on voter roll revision",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "&#8216;Foreigners can&#8217;t decide who governs India&#8217;: Amit Shah on voter roll revision",
+      "whyItMatters": "",
+      "image": "https://images.indianexpress.com/2026/12/nodal-shah-4cols.jpeg",
+      "imageCredit": "Indian Express — India",
+      "readTime": 3,
+      "published": "2026-12-19T01:30:45.000Z",
+      "updated": "2026-12-20T01:44:02.274Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "&#8216;Foreigners can&#8217;t decide who governs India&#8217;: Amit Shah on voter roll revision",
+          "publisher": "Indian Express — India",
+          "url": "https://indianexpress.com/article/india/amit-shah-world-hindu-congress-detect-delete-deport-infiltrators-voter-rolls-11012036/",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "&#8216;Foreigners can&#8217;t decide who governs India&#8217;: Amit Shah on voter roll revision",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T01:30:45.000Z",
+            "text": "Reported by Indian Express — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "degree-with-a-side-of-dowry-2026-12-20",
+      "title": "Degree, with a side of dowry",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "India’s educated elite haven’t abandoned dowry; they’ve priced their sons higher. Demands range from gold to a respectable new vocabulary: funding businesses, clearing student loans, or covering home down payments",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/life-and-style/wcpg10/article71827159.ece/alternates/LANDSCAPE_1200/04_Dowry%20Case%20--%20resize.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-20T01:21:33.000Z",
+      "updated": "2026-12-20T01:44:02.506Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Degree, with a side of dowry",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/maharashtra/degree-with-a-side-of-dowry/article71823674.ece",
+          "type": "reporting",
+          "date": "2026-12-20"
+        }
+      ],
+      "sections": {
+        "event": "India’s educated elite haven’t abandoned dowry; they’ve priced their sons higher. Demands range from gold to a respectable new vocabulary: funding businesses, clearing student loans, or covering home down payments",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-20T01:21:33.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "bsf-rejects-pakistan-s-claim-of-killing-civilian-s-2026-12-20",
+      "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/s95j87/article71836474.ece/alternates/LANDSCAPE_1200/20261213364L.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-20T01:19:25.000Z",
+      "updated": "2026-12-20T01:44:02.511Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece",
+          "type": "reporting",
+          "date": "2026-12-20"
+        }
+      ],
+      "sections": {
+        "event": "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-20T01:19:25.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "west-bengal-mine-explosion-updates-cm-adhikari-cha-2026-12-19",
+      "title": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said",
+      "whyItMatters": "",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23065f46%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EINDIA%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "imageCredit": "SanjanaIAS category illustration",
+      "readTime": 3,
+      "published": "2026-12-19T20:57:25.000Z",
+      "updated": "2026-12-20T01:44:02.522Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T20:57:25.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "tanker-founder-receives-indian-society-of-nephrolo-2026-12-19",
+      "title": "TANKER founder receives Indian Society of Nephrology medal",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "TANKER founder receives Indian Society of Nephrology medal",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/4nr5l5/article71835327.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-19%20at%205.34.59%20PM.jpeg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-19T18:39:35.000Z",
+      "updated": "2026-12-20T01:44:02.617Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "TANKER founder receives Indian Society of Nephrology medal",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/tanker-founder-receives-indian-society-of-nephrology-medal/article71835330.ece",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "TANKER founder receives Indian Society of Nephrology medal",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T18:39:35.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "geoff-dyer-tishani-doshi-explore-intersections-of--2026-12-19",
+      "title": "Geoff Dyer, Tishani Doshi explore intersections of music, literature, and physicality",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "They draw parallels between Indian classical music and creative writing during a conversation on ‘Writing Across Borders’, organised as part of The Hindu Lit for Life.",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/98y8bj/article71836230.ece/alternates/LANDSCAPE_1200/_DSC3035.JPG",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-19T18:28:27.000Z",
+      "updated": "2026-12-20T01:44:02.638Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Geoff Dyer, Tishani Doshi explore intersections of music, literature, and physicality",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/geoff-dyer-tishani-doshi-explore-intersections-of-music-literature-and-physicality/article71836115.ece",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "They draw parallels between Indian classical music and creative writing during a conversation on ‘Writing Across Borders’, organised as part of The Hindu Lit for Life.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T18:28:27.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "delhi-court-directs-police-to-register-fir-over-so-2026-12-19",
+      "title": "Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll inclusion before acquiring Indian citizenship",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The court directs the Station House Officer of the Tughlak Road police station to register an FIR and investigate the allegations",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/xqwoa2/article71834609.ece/alternates/LANDSCAPE_1200/PTI11_16_2026_000372B.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-19T17:46:20.000Z",
+      "updated": "2026-12-20T01:44:02.716Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll inclusion before acquiring Indian citizenship",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/delhi-court-orders-fir-against-sonia-gandhi-for-alleged-voter-roll-entry-before-citizenship/article71834588.ece",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "The court directs the Station House Officer of the Tughlak Road police station to register an FIR and investigate the allegations",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T17:46:20.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "sonia-gandhi-booked-over-alleged-fraudulent-inclus-2026-12-19",
+      "title": "Sonia Gandhi booked over alleged fraudulent inclusion of name in 1980 voter list, FIR registered",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Delhi Police register case on court’s direction following complaint that her name appeared in the New Delhi electoral rolls three years before she acquired Indian citizenship in 1983.",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/skcnpp/article71835669.ece/alternates/LANDSCAPE_1200/20261119497L.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-19T17:30:36.000Z",
+      "updated": "2026-12-20T01:44:02.758Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Sonia Gandhi booked over alleged fraudulent inclusion of name in 1980 voter list, FIR registered",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/sonia-gandhi-booked-over-alleged-fraudulent-inclusion-of-name-in-1980-voter-list-fir-registered/article71835498.ece",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "Delhi Police register case on court’s direction following complaint that her name appeared in the New Delhi electoral rolls three years before she acquired Indian citizenship in 1983.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T17:30:36.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "thousands-gather-for-israel-s-biggest-protest-yet--2026-12-19",
+      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Benjamin Netanyahu has accused Mr. Eisenkot, a former military chief, of aligning with ‘terror supporters’",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/gsh4g5/article71836465.ece/alternates/LANDSCAPE_1200/Israel_Protest_9684_.jpg",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2026-12-19T22:33:45.000Z",
+      "updated": "2026-12-20T01:44:02.842Z",
+      "importance": 14,
+      "importanceReason": "Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "Benjamin Netanyahu has accused Mr. Eisenkot, a former military chief, of aligning with ‘terror supporters’",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T22:33:45.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "melania-trump-accuses-republican-lawmaker-of-basel-2026-12-19",
+      "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "U.S. President Donald Trump’s reluctance to release more documents related to the disgraced financier and sex offender Epstein has stoked speculation about what is in the files",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/gnoqcs/article71836341.ece/alternates/LANDSCAPE_1200/Russia_Ukraine_War_Melania_Trump_1154_.jpg",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2026-12-19T20:28:35.000Z",
+      "updated": "2026-12-20T01:44:02.860Z",
+      "importance": 14,
+      "importanceReason": "Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files/article71836337.ece",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "U.S. President Donald Trump’s reluctance to release more documents related to the disgraced financier and sex offender Epstein has stoked speculation about what is in the files",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T20:28:35.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "romanian-president-blames-russia-for-drone-attacks-2026-12-19",
+      "title": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The President’s remarks also came days after the Defense Ministry said a string of sabotage attempts allegedly coordinated by Russia had been foiled in recent months",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/a9ry54/article71836156.ece/alternates/LANDSCAPE_1200/Belgium_Europe_Summit_75_85.jpg",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2026-12-19T16:52:57.000Z",
+      "updated": "2026-12-20T01:44:02.876Z",
+      "importance": 14,
+      "importanceReason": "Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "The President’s remarks also came days after the Defense Ministry said a string of sabotage attempts allegedly coordinated by Russia had been foiled in recent months",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T16:52:57.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "explain-how-sonia-gandhi-was-in-voters-list-before-2026-12-19",
+      "title": "Explain how Sonia Gandhi was in voters list before she became citizen: BJP to Congress",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The BJP challenged Rahul Gandhi’s vote-theft accusations and asked Sonia Gandhi to explain her electoral-roll entry before she became an Indian citizen. BJP spokesperson Patra cited a roll listing her alongside Rajiv Gandhi and questioned the documents behind her enrolment,…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-136884893,imgsize-106840.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2026-12-19T20:16:27.000Z",
+      "updated": "2026-12-20T01:44:05.574Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Explain how Sonia Gandhi was in voters list before she became citizen: BJP to Congress",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/explain-how-sonia-gandhi-was-in-voters-list-before-she-became-citizen-bjp-to-congress/articleshow/136884728.cms",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "The BJP challenged Rahul Gandhi’s vote-theft accusations and asked Sonia Gandhi to explain her electoral-roll entry before she became an Indian citizen. BJP spokesperson Patra cited a roll listing her alongside Rajiv Gandhi and questioned the documents behind her enrolment, alleging she later voted. Priyanka Gandhi Vadra denied the claim, saying Sonia did not vote then. BJP tied the dispute to Congress’s opposition to voter-list revision.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T20:16:27.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "ed-director-rahul-navin-empanelled-for-secy-level--2026-12-19",
+      "title": "ED director Rahul Navin empanelled for secy-level posts",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Rahul Navin’s empanelment by the Appointments Committee of the Cabinet for secretary-level positions has renewed attention on how long he may lead the Enforcement Directorate. The 1993-batch IRS officer’s two-year term ended in August, and his extension now runs to August 13,…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-136884851,imgsize-34640.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2026-12-19T20:10:24.000Z",
+      "updated": "2026-12-20T01:44:05.600Z",
+      "importance": 14,
+      "importanceReason": "Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "ED director Rahul Navin empanelled for secy-level posts",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/ed-director-rahul-navin-empanelled-for-secy-level-posts/articleshow/136884720.cms",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "Rahul Navin’s empanelment by the Appointments Committee of the Cabinet for secretary-level positions has renewed attention on how long he may lead the Enforcement Directorate. The 1993-batch IRS officer’s two-year term ended in August, and his extension now runs to August 13, 2027. With rules allowing three extensions, two additional renewals could take him to August 2029, matching predecessor Sanjay Mishra’s tenure pattern. Five officials were also empanelled.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T20:10:24.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "fir-against-sonia-gandhi-over-her-illegal-inclusio-2026-12-19",
+      "title": "FIR against Sonia Gandhi over her ‘illegal inclusion’ as voter",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Police have registered an FIR against Sonia Gandhi after a court ordered an investigation into alleged electoral-roll violations. The complaint claims her name appeared on voter lists in 1980 and 1983, before she became an Indian citizen. Citing citizenship requirements and…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-136884750,imgsize-165102.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2026-12-19T19:45:32.000Z",
+      "updated": "2026-12-20T01:44:05.612Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "FIR against Sonia Gandhi over her ‘illegal inclusion’ as voter",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/fir-against-sonia-gandhi-over-her-illegal-inclusion-as-voter/articleshow/136884726.cms",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "Police have registered an FIR against Sonia Gandhi after a court ordered an investigation into alleged electoral-roll violations. The complaint claims her name appeared on voter lists in 1980 and 1983, before she became an Indian citizen. Citing citizenship requirements and certified rolls, the court directed police to examine possible forged documents, false declarations, enrolment procedures, and voting eligibility, following an earlier refusal to register the case.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T19:45:32.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": []
+    },
+    {
+      "id": "sr-university-bags-veterans-india-pride-of-nation--2026-12-19",
+      "title": "SR University bags Veterans India Pride of Nation Award",
+      "region": "telangana",
+      "regions": [
+        "telangana"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "SR University bags Veterans India Pride of Nation Award",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/hpb037/article71834143.ece/alternates/LANDSCAPE_1200/SR%20COLLEGE.jpg",
+      "imageCredit": "The Hindu — Telangana",
+      "readTime": 3,
+      "published": "2026-12-19T13:47:52.000Z",
+      "updated": "2026-12-20T01:44:05.795Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "SR University bags Veterans India Pride of Nation Award",
+          "publisher": "The Hindu — Telangana",
+          "url": "https://www.thehindu.com/news/national/telangana/sr-university-bags-veterans-india-pride-of-nation-award/article71834160.ece",
+          "type": "reporting",
+          "date": "2026-12-19"
+        }
+      ],
+      "sections": {
+        "event": "SR University bags Veterans India Pride of Nation Award",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-19T13:47:52.000Z",
             "text": "Reported by The Hindu — Telangana"
           }
         ],
@@ -21552,430 +21958,6 @@
           {
             "date": "2026-12-14T02:00:13.000Z",
             "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "police-respond-to-report-of-active-shooter-at-indi-2026-12-14",
-      "title": "Police respond to report of active shooter at Indiana shopping mall, later say no ’imminent threat’",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Police responded to reports of an active shooter at a shopping mall in Indiana but later said there was no imminent threat",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23065f46%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EINDIA%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-14T00:56:47.000Z",
-      "updated": "2026-12-14T10:33:02.110Z",
-      "importance": 14,
-      "importanceReason": "Signals india impact.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Police respond to report of active shooter at Indiana shopping mall, later say no ’imminent threat’",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/police-respond-to-report-of-active-shooter-at-indiana-shopping-mall-later-say-no-imminent-threat/article71812605.ece",
-          "type": "reporting",
-          "date": "2026-12-14"
-        }
-      ],
-      "sections": {
-        "event": "Police responded to reports of an active shooter at a shopping mall in Indiana but later said there was no imminent threat",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-14T00:56:47.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "french-greens-back-hard-left-m-lenchon-for-preside-2026-12-13",
-      "title": "French Greens back hard-left Mélenchon for President",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Greens leader Marine Tondelier withdrew from the race after party members voted by a large majority to endorse Jean-Luc Mélenchon, boosting his chances of reaching the 2027 run-off",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/1iz1p7/article71811650.ece/alternates/LANDSCAPE_1200/France_Protests_56732.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-13T17:14:20.000Z",
-      "updated": "2026-12-14T10:33:02.169Z",
-      "importance": 14,
-      "importanceReason": "Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "French Greens back hard-left Mélenchon for President",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/french-greens-back-hard-left-melenchon-for-president/article71811635.ece",
-          "type": "reporting",
-          "date": "2026-12-13"
-        }
-      ],
-      "sections": {
-        "event": "Greens leader Marine Tondelier withdrew from the race after party members voted by a large majority to endorse Jean-Luc Mélenchon, boosting his chances of reaching the 2027 run-off",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-13T17:14:20.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "fssai-orders-recall-of-india-gate-basmati-rice-bat-2026-12-14",
-      "title": "FSSAI orders recall of India Gate basmati rice batch after fungicide found in sample",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "A food-safety investigation has prompted a recall and possible prosecution for KRBL. After a referral laboratory detected Isoprothiolane above permitted limits, FSSAI deemed a batch of India Gate Pure Basmati Rice unsafe. The sample was collected at an Avenue Supermarts…",
-      "whyItMatters": "",
-      "image": "https://static.toiimg.com/photo/msid-136723062,imgsize-72204.cms",
-      "imageCredit": "Times of India — India",
-      "readTime": 3,
-      "published": "2026-12-14T09:44:41.000Z",
-      "updated": "2026-12-14T10:33:04.738Z",
-      "importance": 14,
-      "importanceReason": "Signals india impact.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "FSSAI orders recall of India Gate basmati rice batch after fungicide found in sample",
-          "publisher": "Times of India — India",
-          "url": "https://timesofindia.indiatimes.com/india/fssai-orders-recall-of-india-gate-basmati-rice-batch-after-fungicide-found-in-sample/articleshow/136722860.cms",
-          "type": "reporting",
-          "date": "2026-12-14"
-        }
-      ],
-      "sections": {
-        "event": "A food-safety investigation has prompted a recall and possible prosecution for KRBL. After a referral laboratory detected Isoprothiolane above permitted limits, FSSAI deemed a batch of India Gate Pure Basmati Rice unsafe. The sample was collected at an Avenue Supermarts premises, and KRBL had disputed the first test results. The company must track returned products, meet the recall deadline, and report corrective steps.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-14T09:44:41.000Z",
-            "text": "Reported by Times of India — India"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "crpf-jawan-dies-by-suicide-outside-vice-president--2026-12-14",
-      "title": "CRPF jawan dies by suicide outside Vice-President's residence in Delhi",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "CRPF jawan dies by suicide outside Vice-President's residence in Delhi",
-      "whyItMatters": "",
-      "image": "https://static.toiimg.com/photo/msid-136715212,imgsize-77660.cms",
-      "imageCredit": "Times of India — India",
-      "readTime": 3,
-      "published": "2026-12-14T04:07:34.000Z",
-      "updated": "2026-12-14T10:33:04.844Z",
-      "importance": 14,
-      "importanceReason": "Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "CRPF jawan dies by suicide outside Vice-President's residence in Delhi",
-          "publisher": "Times of India — India",
-          "url": "https://timesofindia.indiatimes.com/india/crpf-jawan-dies-by-suicide-outside-vice-presidents-residence-in-delhi/articleshow/136715131.cms",
-          "type": "reporting",
-          "date": "2026-12-14"
-        }
-      ],
-      "sections": {
-        "event": "CRPF jawan dies by suicide outside Vice-President's residence in Delhi",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-14T04:07:34.000Z",
-            "text": "Reported by Times of India — India"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "minister-directs-officials-to-identify-10-acres-fo-2026-12-13",
-      "title": "Minister directs officials to identify 10 acres for sports infrastructure in Nizamabad",
-      "region": "telangana",
-      "regions": [
-        "telangana"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "TPCC president Mahesh Kumar Goud seeks early financial clearances for construction of mini stadium and synthetic track; stresses need for playgrounds in schools",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/news/national/telangana/tzide/article71810800.ece/alternates/LANDSCAPE_1200/Vakiti.jpeg",
-      "imageCredit": "The Hindu — Telangana",
-      "readTime": 3,
-      "published": "2026-12-13T15:16:47.000Z",
-      "updated": "2026-12-14T10:33:05.009Z",
-      "importance": 14,
-      "importanceReason": "Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Minister directs officials to identify 10 acres for sports infrastructure in Nizamabad",
-          "publisher": "The Hindu — Telangana",
-          "url": "https://www.thehindu.com/news/national/telangana/minister-directs-officials-to-identify-10-acres-for-sports-infrastructure-in-nizamabad/article71810710.ece",
-          "type": "reporting",
-          "date": "2026-12-13"
-        }
-      ],
-      "sections": {
-        "event": "TPCC president Mahesh Kumar Goud seeks early financial clearances for construction of mini stadium and synthetic track; stresses need for playgrounds in schools",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-13T15:16:47.000Z",
-            "text": "Reported by The Hindu — Telangana"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "Telangana-specific item.",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "abvp-president-general-secretary-elected-2026-12-13",
-      "title": "ABVP president, general secretary elected",
-      "region": "telangana",
-      "regions": [
-        "telangana"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "ABVP president, general secretary elected",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%237c2d12%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3ETELANGANA%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-13T14:02:27.000Z",
-      "updated": "2026-12-14T10:33:05.082Z",
-      "importance": 14,
-      "importanceReason": "Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "ABVP president, general secretary elected",
-          "publisher": "The Hindu — Telangana",
-          "url": "https://www.thehindu.com/news/national/telangana/abvp-president-general-secretary-elected/article71810727.ece",
-          "type": "reporting",
-          "date": "2026-12-13"
-        }
-      ],
-      "sections": {
-        "event": "ABVP president, general secretary elected",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-13T14:02:27.000Z",
-            "text": "Reported by The Hindu — Telangana"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "Telangana-specific item.",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "escaped-tiger-recaptured-alive-in-india-after-a-we-2026-12-13",
-      "title": "Escaped tiger recaptured alive in India after a week on loose",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-13T02:25:54.000Z",
-      "updated": "2026-12-13T09:55:39.068Z",
-      "importance": 14,
-      "importanceReason": "Signals india impact.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Escaped tiger recaptured alive in India after a week on loose",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-13"
-        }
-      ],
-      "sections": {
-        "event": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-13T02:25:54.000Z",
-            "text": "Reported by BBC News — World"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": []
-    },
-    {
-      "id": "ex-catalan-president-renews-independence-call-afte-2026-12-12",
-      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-12T13:56:31.000Z",
-      "updated": "2026-12-13T09:55:39.088Z",
-      "importance": 14,
-      "importanceReason": "Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-12"
-        }
-      ],
-      "sections": {
-        "event": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-12T13:56:31.000Z",
-            "text": "Reported by BBC News — World"
           }
         ],
         "data": [],
