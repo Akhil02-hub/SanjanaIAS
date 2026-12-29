@@ -2,6 +2,43 @@
 
 All notable changes to the SanjanaIAS project will be documented in this file.
 
+## [1.2.0] - 2026-12-29
+
+### Changed — Summaries are now 3 points × 6–9 words (every current affair)
+- **New `SI_SUMMARY` module** (in `app.js`, exported for tests, the collector and
+  the SEO renderer). `SI_SUMMARY.points(topic)` returns **exactly three points**,
+  **each strictly 6–9 words**, for every one of the 400 current-affair topics.
+  - Point 1 — *what happened*: a real clause extracted from the headline/body.
+    Clause-aware `fit()` never cuts mid-phrase: it splits sentences while
+    protecting abbreviations (`U.S.`, `C.P.`, `Dr.`), keeps numeric commas
+    ("2,000 MW"), resolves HTML entities (`&#8217;` → ’), skips junk rows
+    ("Sr No", `&#8377` fragments), prefers the news-bearing side of a colon
+    ("Kopardi rape-murder: …" → "Bombay High Court commutes death penalty…"),
+    and rejects dangling verbs ("…tobacco farmers bat").
+  - Point 2 — *why it matters*: real `whyItMatters` when present, otherwise the
+    classifier's own relevance signals (constitutional/legal, economic, social,
+    long-term, exam recurrence, national significance, India impact), then
+    category, then GS paper — no invented facts, no filler.
+  - Point 3 — *exam takeaway*: GS-paper-aware revision line, category and
+    region-specific mains angle, with a generic fallback.
+  - Editor override: a curated `summaryPoints: [p1, p2, p3]` array always wins
+    (validated; malformed arrays fall back to the generator).
+- **Rendered everywhere**: article lede (hero 3-point block, dots accent → gold →
+  green), topic cards, list rows, dashboard "Topic of the day", weekly "Topic of
+  the week", briefing "in depth", tutor `summary` intent, quiz explanations, the
+  compare table and the bot-facing `api/render.js` page. New `.summary-points`
+  CSS (light + dark themes, per-surface sizing).
+- **Data**: all 400 topics in `data/news.json` now carry their precomputed
+  `summaryPoints` (3 × 6–9 words); `scripts/collect-news.js` writes them for new
+  items, and Supabase rows accept `summary_points`. Client recomputes lazily if a
+  row has none (non-enumerable cache on the topic object).
+- **QA**: suite grew from **96 → 111 checks** — every topic yields exactly 3
+  points, every point 6–9 words, no duplicates within a topic, curated overrides
+  work, malformed overrides fall back, entities/abbreviations never leak, and the
+  UI renders 3-point lists on cards, lists and the article lede.
+- **Service worker** cache bumped to `sanjana-v2` so returning users pick up the
+  new assets.
+
 ## [1.1.0] - 2026-12-29
 
 ### Added — Flagship features

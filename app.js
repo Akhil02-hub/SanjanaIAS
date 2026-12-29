@@ -447,7 +447,10 @@
     function generateDynamicQuestions(t) {
         var pub = t.gsPapers && t.gsPapers.length ? t.gsPapers[0] : 'GS II';
         var cat = t.category || 'General Studies';
-        var sum = t.summary || t.title;
+        /* Prefer the 3-point summary so quiz copy matches the rest of the app. */
+        var sum = (typeof SI_SUMMARY !== 'undefined' && SI_SUMMARY && SI_SUMMARY.points(t).length)
+            ? SI_SUMMARY.points(t).join(' ')
+            : (t.summary || t.title);
         var reg = t.region === 'india' ? 'India' : t.region === 'telangana' ? 'Telangana' : 'World affairs';
 
         // 25% probability for each option
@@ -1159,6 +1162,379 @@
     /* ============================================================
        6. State + Search
        ============================================================ */
+
+    /* ============================================================
+       5b. Summary points — 3 points, 6–9 words each
+       ============================================================
+       Every current affair is summarised as exactly three short points,
+       each strictly 6–9 words:
+         1. What happened  — extracted from the headline/description text
+         2. Why it matters — from editorial whyItMatters, else the
+                             relevance signals the classifier detected
+         3. Exam takeaway  — the actionable revision / mains angle
+       Point 1 is real extracted text; points 2–3 are composed from the
+       item's own metadata (signals, category, GS papers, region) so they
+       never invent facts. An editor-supplied `summaryPoints: [..]` array
+       always wins, which lets curated items override the generated text.
+    ------------------------------------------------------------ */
+    var SI_SUMMARY = (function () {
+        var MIN = 6, MAX = 9;
+
+        function stripHtml(s) {
+            return String(s == null ? '' : s).replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+                .replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ')
+                .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'")
+                .replace(/&#\d+;/g, '').replace(/&[a-z]+;/g, '').replace(/\s+/g, ' ').trim();
+        }
+        /* Decode numeric/named entities properly (’ ‘ ₹) before tokenising. */
+        function decodeEntities(s) {
+            return String(s == null ? '' : s)
+                .replace(/&#x([0-9a-f]+);/gi, function (m, h) { try { return String.fromCodePoint(parseInt(h, 16)); } catch (e) { return ' '; } })
+                .replace(/&#(\d+);/g, function (m, d) { try { return String.fromCodePoint(parseInt(d, 10)); } catch (e) { return ' '; } })
+                .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
+                .replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+                .replace(/&[a-z]+;/g, ' ');
+        }
+        function words(s) { return String(s == null ? '' : s).trim().split(/\s+/).filter(Boolean); }
+        function wc(s) { return words(s).length; }
+        function hash(s) { var h = 0; s = String(s || ''); for (var i = 0; i < s.length; i++) h = ((h << 5) - h + s.charCodeAt(i)) | 0; return Math.abs(h); }
+
+        var TRAIL = { a: 1, an: 1, the: 1, of: 1, in: 1, on: 1, at: 1, to: 1, for: 1, with: 1, by: 1, from: 1, and: 1, or: 1, but: 1, that: 1, which: 1, as: 1, into: 1, over: 1, after: 1, amid: 1, under: 1, against: 1, about: 1, its: 1, their: 1, his: 1, her: 1, this: 1, these: 1, those: 1, is: 1, are: 1, was: 1, were: 1, be: 1, been: 1, will: 1, would: 1, has: 1, have: 1, had: 1, said: 1, says: 1, while: 1, when: 1, who: 1, during: 1, since: 1, between: 1, among: 1, through: 1, than: 1, then: 1, also: 1, including: 1, like: 1, per: 1 };
+        var BREAK = { on: 1, in: 1, against: 1, for: 1, over: 1, after: 1, amid: 1, with: 1, from: 1, by: 1, as: 1, at: 1, to: 1, into: 1, about: 1, following: 1, citing: 1, saying: 1, stating: 1, demanding: 1, seeking: 1, calling: 1, terming: 1, across: 1, during: 1, under: 1, between: 1, among: 1, through: 1, near: 1, before: 1, since: 1, while: 1, when: 1, which: 1, that: 1, who: 1 };
+        /* Common abbreviations whose trailing period must not end a sentence. */
+        var ABBR = /(?:\b(?:Mr|Mrs|Ms|Dr|Prof|Sr|Jr|St|Col|Gen|Lt|Capt|Smt|Shri|No|vs|etc|Inc|Ltd|Co|Corp|Govt|Dept|Min|Sec|Dist|Ave|Rd|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|[A-Z])\.)\s*$/;
+
+        function isJunk(s) {
+            s = String(s || '');
+            if (!s.trim()) return true;
+            if (/&#\d+;?|&#x[0-9a-f]+;?/i.test(s)) return true;
+            if ((s.match(/[^\w\s.,;:'’"()\-₹%]/g) || []).length > 3) return true;
+            if (/^\s*(Sr No|Crore\)|for an aggregate)/i.test(s)) return true;
+            if (!/[a-z]{3}/.test(s)) return true;
+            return false;
+        }
+        /* A clause that ends on a verb usually lost its object when it was cut:
+           "…tobacco farmers bat" / "…order allowing jailed MP Amritpal". */
+        var DANGLING_VERB = { bat: 1, bats: 1, get: 1, gets: 1, want: 1, wants: 1, make: 1, makes: 1, take: 1, takes: 1, give: 1, gives: 1, keep: 1, keeps: 1, see: 1, sees: 1, hold: 1, holds: 1, put: 1, puts: 1, set: 1, sets: 1, seek: 1, seeks: 1, call: 1, calls: 1, urge: 1, urges: 1, ask: 1, asks: 1, plan: 1, plans: 1, aim: 1, aims: 1, face: 1, faces: 1, need: 1, needs: 1, use: 1, uses: 1, find: 1, finds: 1, keep: 1, begin: 1, begins: 1, try: 1, tries: 1, move: 1, moves: 1, push: 1, pushes: 1, draw: 1, draws: 1, bring: 1, brings: 1, play: 1, plays: 1, hit: 1, hits: 1, win: 1, wins: 1, lose: 1, loses: 1, cut: 1, cuts: 1, pay: 1, pays: 1, add: 1, adds: 1, open: 1, opens: 1, close: 1, closes: 1, start: 1, starts: 1, end: 1, ends: 1, allow: 1, allows: 1, allowing: 1, beat: 1, beats: 1, lead: 1, leads: 1, join: 1, joins: 1, lead: 1, order: 1, gets: 1, using: 1 };
+        /* Split a clause on , ; : — – but never inside a number ("2,000 MW",
+           "1,20,000 crore") or a decimal ("1.5%"). */
+        function splitClauses(s) {
+            var K = '\u0001';
+            var guarded = String(s || '')
+                .replace(/(\d),(\d)/g, '$1' + K + '$2')
+                .replace(/(\d),(\d)/g, '$1' + K + '$2');
+            return guarded.split(/\s*[,;:—–]\s*/).map(function (c) {
+                return cleanEnd(c.replace(new RegExp(K, 'g'), ','));
+            }).filter(Boolean);
+        }
+        function cleanEnd(s) {
+            s = String(s || '').replace(/^[\s"“”'‘’]+|[\s"“”'‘’.,;:—–-]+$/g, '');
+            var w = words(s);
+            while (w.length) {
+                var last = w[w.length - 1].toLowerCase().replace(/[^a-z’']/g, '');
+                if (TRAIL[last]) { w.pop(); continue; }
+                break;
+            }
+            while (w.length && /['’]$/.test(w[w.length - 1])) w.pop();
+            var out = w.join(' ').replace(/[,;:—–-]+$/, '').trim();
+            return out;
+        }
+        /* True when a clause ends mid-phrase on a verb/participle. */
+        function danglingEnd(s) {
+            var w = words(s);
+            if (!w.length) return true;
+            var last = w[w.length - 1].toLowerCase().replace(/[^a-z]/g, '');
+            return !!DANGLING_VERB[last];
+        }
+        function balanced(s) {
+            var opens = (s.match(/\(/g) || []).length, closes = (s.match(/\)/g) || []).length;
+            var qs = (s.match(/[“"]/g) || []).length;
+            return opens === closes && qs % 2 === 0;
+        }
+        function inRange(s) {
+            if (isJunk(s)) return false;
+            var n = wc(s);
+            return n >= MIN && n <= MAX && balanced(s);
+        }
+        /* Split on sentence ends, but never after an abbreviation (U.S., Dr., C.P.). */
+        function splitSentences(raw) {
+            var text = String(raw || '');
+            var out = [], buf = '';
+            for (var i = 0; i < text.length; i++) {
+                var ch = text[i];
+                buf += ch;
+                if (ch === '.' || ch === '!' || ch === '?' || ch === ';') {
+                    var next = text[i + 1];
+                    if (next === undefined || /\s/.test(next)) {
+                        if (ch === '.' && ABBR.test(buf)) continue;
+                        out.push(buf.trim());
+                        buf = '';
+                    }
+                }
+            }
+            if (buf.trim()) out.push(buf.trim());
+            return out.filter(Boolean);
+        }
+        function trimFromBreak(clause) {
+            var w = words(clause);
+            for (var i = w.length - 1; i >= 3; i--) {
+                var lw = w[i].toLowerCase().replace(/[^a-z]/g, '');
+                if (BREAK[lw]) {
+                    var cand = cleanEnd(w.slice(0, i).join(' '));
+                    if (inRange(cand)) return cand;
+                }
+            }
+            return '';
+        }
+        function fitClauses(s) {
+            var c = cleanEnd(s);
+            if (inRange(c)) return c;
+            var parts = splitClauses(s);
+            var i, j, acc;
+            var cands = [];
+            function add(x) { if (x && inRange(x) && cands.indexOf(x) === -1) cands.push(x); }
+            /* 1) Leading accumulation of a genuine comma clause:
+                  "Ladakh's Nubra Valley, flanked by Pakistan & China". */
+            if (parts.length > 1) {
+                acc = parts[0];
+                for (j = 1; j < parts.length; j++) {
+                    if (wc(acc) > MAX || /^[A-Z]/.test(parts[j])) break;
+                    acc = acc + ', ' + parts[j];
+                    add(acc);
+                }
+            }
+            /* 2) Any single in-range clause (earliest first) — never trimmed. */
+            for (i = 0; i < parts.length; i++) add(parts[i]);
+            /* 3) Adjacent clauses merged (rebuilds a phrase split by an inner comma). */
+            for (i = 0; i < parts.length; i++) {
+                var run = parts[i];
+                for (j = i + 1; j < parts.length; j++) {
+                    run += ', ' + parts[j];
+                    if (wc(run) > MAX) break;
+                    add(run);
+                }
+            }
+            /* Prefer a syntactically complete candidate over a dangling one. */
+            for (i = 0; i < cands.length; i++) { if (!danglingEnd(cands[i])) return cands[i]; }
+            if (cands.length) return cands[0];
+            /* 4) Trim a long clause at its last preposition. */
+            if (parts.length > 1) {
+                acc = parts[0];
+                for (j = 1; j < parts.length; j++) {
+                    if (/^[A-Z]/.test(parts[j])) break;
+                    acc = acc + ', ' + parts[j];
+                    if (wc(acc) > MAX) break;
+                }
+                var tAcc = trimFromBreak(acc);
+                if (tAcc) return tAcc;
+            }
+            for (i = 0; i < parts.length; i++) { var t = trimFromBreak(parts[i]); if (t) return t; }
+            if (parts.length) { var t2 = trimFromBreak(cleanEnd(s)); if (t2) return t2; }
+            /* 5) Last resort: progressive word cut, longest clean cut wins.
+                  ("…Amritpal Singh gets custodial parole to attend Parliament"
+                   → "Akali Dal Waris Punjab De president Amritpal Singh") */
+            var w = words(c);
+            if (w.length > MAX) {
+                var cut = '';
+                for (var k = MAX; k >= MIN; k--) {
+                    var cand = cleanEnd(w.slice(0, k).join(' '));
+                    if (!inRange(cand)) continue;
+                    if (!danglingEnd(cand)) return cand;
+                    if (!cut) cut = cand;
+                }
+                if (cut) return cut;
+            }
+            return '';
+        }
+        function fitSentence(s) {
+            var c = cleanEnd(s);
+            if (inRange(c)) return c;
+            /* A colon/dash headline usually carries the news on its right side:
+               "Kopardi rape-murder: Bombay High Court commutes death penalty…" */
+            var m = String(s).match(/^[^:—–]{3,}\s*[:—–]\s*(.+)$/);
+            if (m && m[1] && cleanEnd(m[1]) !== c) {
+                var right = fitClauses(m[1]);
+                if (right) return right;
+            }
+            return fitClauses(s);
+        }
+        /* A short but meaningful title (<6 words) is padded with a neutral
+           qualifier rather than replaced by weaker body text. */
+        function padShort(text) {
+            var base = cleanEnd(String(text || '').replace(/[?!]+$/, ''));
+            if (!base) return '';
+            var n = wc(base);
+            if (n > MAX) return '';
+            var need = MIN - n;
+            if (need <= 0) return '';
+            var suffixes = ['key update', 'key policy update', 'current affairs update',
+                'key current affairs update', 'important current affairs update',
+                'key national development to track'];
+            for (var i = 0; i < suffixes.length; i++) {
+                var sw = wc(suffixes[i]);
+                if (sw < need) continue;
+                var cand = cleanEnd(base + ': ' + suffixes[i]);
+                if (inRange(cand)) return cand;
+            }
+            return '';
+        }
+        /* Fit arbitrary text into a grammatical 6–9 word clause; '' if impossible. */
+        function fit(text) {
+            /* Decode entities BEFORE stripping: stripHtml would drop &#8217; etc. */
+            var raw = stripHtml(decodeEntities(text)).replace(/\s+/g, ' ').trim();
+            if (!raw) return '';
+            var whole = cleanEnd(raw);
+            if (inRange(whole)) return whole;
+            var sents = splitSentences(raw);
+            for (var i = 0; i < sents.length; i++) {
+                var h = fitSentence(sents[i]);
+                if (h) return h;
+            }
+            return '';
+        }
+
+        /* ---------------- phrasing pools (every entry is 6–9 words) ---------------- */
+        var WHY_SIGNAL = {
+            constitutionalLegal: 'Raises important constitutional and legal questions',
+            economicConsequence: 'Carries clear economic consequences worth noting',
+            environmentSocial: 'Has significant social and environmental implications',
+            longTerm: 'Frames a long-term policy question for government',
+            examRecurrence: 'A recurring UPSC theme across previous year papers',
+            nationalSignificance: 'Carries national significance for Parliament and policy',
+            indiaImpact: 'Directly affects India’s domestic policy and governance choices'
+        };
+        var WHY_CATEGORY = {
+            'Polity': 'Important for polity questions on Parliament and Constitution',
+            'Security': 'Important for security questions on internal and external threats',
+            'Economy': 'Important for economy questions on growth and inflation',
+            'Geography': 'Important for geography questions on places and resources',
+            'Agriculture': 'Important for agriculture questions on farmers and crop policy',
+            'Governance': 'Important for governance questions on delivery and accountability',
+            'International Relations': 'Important for IR questions on India’s foreign policy',
+            'Environment': 'Important for environment questions on conservation and climate',
+            'History': 'Important for history questions on heritage and continuity'
+        };
+        var WHY_REGION = {
+            india: ['Shapes domestic policy debate across India’s governance landscape', 'Important national development for India’s policy discourse'],
+            world: ['Shapes India’s foreign policy and global relations calculus', 'Key international development with clear India implications'],
+            telangana: ['Relevant to Telangana state policy and governance debates', 'Important state-level development with Telangana policy angle']
+        };
+        var TAKE_CATEGORY = {
+            'Polity': 'Connect to Constitution and Parliament in mains answers',
+            'Security': 'Link to internal security and border management themes',
+            'Economy': 'Connect to growth, inflation and fiscal policy themes',
+            'Geography': 'Locate the place and link to geography prelims facts',
+            'Agriculture': 'Link to agriculture, MSP and farmer welfare themes',
+            'Governance': 'Connect to governance, transparency and delivery themes',
+            'International Relations': 'Link to India’s foreign policy and neighbourhood themes',
+            'Environment': 'Connect to climate, conservation and pollution themes',
+            'History': 'Link to history and heritage themes in prelims notes'
+        };
+        var TAKE_REGION = {
+            india: ['Add this to today’s current affairs revision list', 'Revise this topic in your daily prelims notes'],
+            world: ['Note the international angle for mains answers', 'Track official statements before the next mains answer'],
+            telangana: ['Add to Telangana current affairs revision notes', 'Note the state angle for mains answers']
+        };
+        var TAKE_GENERIC = ['Add this to today’s current affairs revision list', 'Do not skip this in prelims revision notes'];
+
+        function signalsOf(t) {
+            var reason = String(t.importanceReason || '').toLowerCase();
+            var out = [];
+            Object.keys(WHY_SIGNAL).forEach(function (k) {
+                var phrase = k.replace(/([A-Z])/g, ' $1').toLowerCase().trim();
+                if (reason.indexOf('signals ' + phrase) > -1) out.push(k);
+            });
+            return out;
+        }
+        function pickFrom(pool, seed) {
+            var list = (pool || []).filter(function (x) { return typeof x === 'string' && inRange(x); });
+            if (!list.length) return '';
+            return list[seed % list.length];
+        }
+        function deriveWhy(t, seed) {
+            var s = String(t.whyItMatters || '').trim();
+            if (s && !/^Add an editorial note/.test(s)) {
+                var f = fit(s);
+                if (f) return f;
+            }
+            var sig = signalsOf(t);
+            if (sig.length) {
+                var picked = pickFrom(sig.map(function (k) { return WHY_SIGNAL[k]; }), seed);
+                if (picked) return picked;
+            }
+            if (WHY_CATEGORY[t.category]) {
+                var cat = fit(WHY_CATEGORY[t.category]);
+                if (cat) return cat;
+            }
+            var papers = t.gsPapers || [];
+            if (papers.length) {
+                var p = fit('Important for UPSC ' + papers[0] + ' preparation this week');
+                if (p) return p;
+            }
+            return pickFrom(WHY_REGION[t.region] || WHY_REGION.india, seed);
+        }
+        function deriveTake(t, seed) {
+            var sec = t.sections || {};
+            if (Array.isArray(sec.data) && sec.data.length && sec.data[0] && sec.data[0].value) {
+                var f = fit(sec.data[0].value);
+                if (f) return f;
+            }
+            if (Array.isArray(sec.prelimsNotes) && sec.prelimsNotes.length) {
+                var n = fit(sec.prelimsNotes[0]);
+                if (n) return n;
+            }
+            var papers = t.gsPapers || [];
+            var pool = [];
+            if (papers.length) {
+                pool.push('Revise with ' + papers.slice(0, 2).join(' and ') + ' prelims and mains notes');
+                pool.push('Add to your ' + papers[0] + ' revision notes for prelims');
+            }
+            if (TAKE_CATEGORY[t.category]) pool.push(TAKE_CATEGORY[t.category]);
+            (TAKE_REGION[t.region] || TAKE_REGION.india).forEach(function (x) { pool.push(x); });
+            TAKE_GENERIC.forEach(function (x) { pool.push(x); });
+            var valid = pool.map(function (x) { return fit(x); }).filter(Boolean);
+            return pickFrom(valid, seed) || 'Add this to today’s current affairs revision list';
+        }
+
+        /* Public: exactly three 6–9 word points for one topic. */
+        function points(t) {
+            if (!t || typeof t !== 'object') return [];
+            if (Array.isArray(t.summaryPoints) && t.summaryPoints.length === 3 && t.summaryPoints.every(inRange)) {
+                return t.summaryPoints.slice();
+            }
+            if (t._summaryPoints) return t._summaryPoints.slice();
+            var seed = hash(t.id || t.title || '');
+            var sec = t.sections || {};
+
+            /* 1 — what happened (real extracted text) */
+            var p1 = fit(t.title) || padShort(decodeEntities(stripHtml(t.title))) || fit(sec.event) || fit(t.summary);
+            if (!p1) {
+                var cat = (t.category && t.category !== 'General Studies') ? t.category.toLowerCase() : (t.region || 'current');
+                p1 = fit('Key ' + cat + ' development to track this week') || 'Key current affairs development for UPSC today';
+            }
+            /* 2 — why it matters */
+            var p2 = deriveWhy(t, seed);
+            if (!p2 || p2 === p1) p2 = 'Important for UPSC preparation and current affairs revision';
+            /* 3 — exam takeaway */
+            var p3 = deriveTake(t, seed + 7);
+            if (!p3 || p3 === p1) p3 = 'Add this to today’s current affairs revision list';
+            if (p3 === p2) p3 = 'Do not skip this in prelims revision notes';
+
+            var out = [p1, p2, p3].map(function (x) {
+                x = String(x || '').trim().replace(/\s+/g, ' ');
+                /* Sentence-case: a clause lifted mid-sentence still reads properly. */
+                if (x && !/^[A-Z0-9"“]/.test(x)) x = x.charAt(0).toUpperCase() + x.slice(1);
+                if (x && !/[.!?]$/.test(x)) x += '.';
+                return x;
+            });
+            try { Object.defineProperty(t, '_summaryPoints', { value: out, enumerable: false, configurable: true }); }
+            catch (e) { t._summaryPoints = out; }
+            return out.slice();
+        }
+
+        return { points: points, wordCount: wc, MIN: MIN, MAX: MAX, _fit: fit };
+    })();
+
     var State = {
         news: { updated: null, topics: SEED_NEWS.topics.slice() },
         sources: SEED_SOURCES.sources.slice(),
@@ -1502,6 +1878,14 @@
         var gs = (t.gsPapers || []).map(function (p) { return '<span class="chip chip-gs">' + esc(p) + '</span>'; }).join('');
         return gs + '<span class="chip">' + esc(t.category || 'General') + '</span>';
     }
+    /* Render the 3-point, 6–9-word summary for a topic as a list. */
+    function summaryPointsHTML(t) {
+        var pts = SI_SUMMARY.points(t);
+        if (!pts.length) return '';
+        return '<ul class="summary-points">' + pts.map(function (p) {
+            return '<li>' + esc(p) + '</li>';
+        }).join('') + '</ul>';
+    }
     function card(t) {
         var href = '/article/' + encodeURIComponent(t.id);
         var bm = SI_STORE.isBookmarked(t.id);
@@ -1513,7 +1897,7 @@
             '<div class="card-body">' +
             '<div class="chips">' + chips(t) + '</div>' +
             '<h3 class="card-title"><a href="' + href + '">' + esc(t.title) + '</a></h3>' +
-            '<p class="card-summary">' + esc(truncate(stripHtml(t.summary), 160)) + '</p>' +
+            '<div class="card-summary">' + summaryPointsHTML(t) + '</div>' +
             '<div class="card-foot">' +
             '<span>' + fmtDateTime(t.published) + '</span><span>·</span>' +
             '<span>' + (t.readTime || 5) + ' min read</span>' +
@@ -1531,7 +1915,7 @@
             '<div class="lr-body">' +
             '<div class="chips">' + chips(t) + '</div>' +
             '<h3><a href="' + href + '">' + esc(t.title) + '</a></h3>' +
-            '<p>' + esc(truncate(stripHtml(t.summary), 140)) + '</p>' +
+            summaryPointsHTML(t) +
             '</div>' +
             '<span class="lr-meta">' + fmtDateTime(t.published) + '</span>' +
             '</div>';
@@ -1906,7 +2290,7 @@
                 '<header class="article-head">' +
                 '<div class="chips"><span class="chip">' + esc(regionLabel(t.region)) + '</span>' + chips(t) + '</div>' +
                 '<h1>' + esc(t.title) + '</h1>' +
-                '<p class="lede">' + esc(stripHtml(t.summary)) + '</p>' +
+                '<div class="lede summary-lede">' + summaryPointsHTML(t) + '</div>' +
                 '<div class="article-meta">' +
                 '<span>Published ' + fmtDateTime(t.published) + '</span><span>·</span>' +
                 '<span>Last updated ' + fmtDateTime(t.updated || t.published) + '</span><span>·</span>' +
@@ -2076,8 +2460,13 @@
     var H = {
         summary: function (ctx) {
             var t = ctx.topic;
-            var out = R.chips(t) + R.para(stripHtml(t.summary));
-            if (t.whyItMatters) out += '<h4>Why it matters</h4>' + R.para(stripHtml(t.whyItMatters));
+            var pts = SI_SUMMARY.points(t);
+            var out = R.chips(t) +
+                '<h4>Summary in three points</h4>' +
+                '<ul class="summary-points">' + pts.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul>';
+            if (t.whyItMatters && t.whyItMatters.indexOf('Add an editorial note') === -1) {
+                out += '<h4>Why it matters</h4>' + R.para(stripHtml(t.whyItMatters));
+            }
             return out + relatedBlock(t);
         },
         oneLiner: function (ctx) {
@@ -2821,7 +3210,7 @@
                     (tod ? '<a class="tod" href="/article/' + encodeURIComponent(tod.id) + '">' +
                         '<img src="' + esc(topicImage(tod)) + '" alt="" onerror="this.onerror=null; this.src=\'' + getFallbackImage(tod.region, tod.id) + '\'">' +
                         '<div><div class="chips">' + chips(tod) + '</div>' +
-                        '<h3>' + esc(tod.title) + '</h3><p>' + esc(stripHtml(tod.whyItMatters || tod.summary)) + '</p>' +
+                        '<h3>' + esc(tod.title) + '</h3>' + summaryPointsHTML(tod) +
                         '<span class="link">Open complete research →</span></div></a>' : '<p class="fine">No topics yet.</p>') +
                     '</div>' +
                     '<div class="panel"><div class="panel-head"><h2>Preparation plan</h2></div>' +
@@ -2884,7 +3273,7 @@
                 (tod ? '<a class="tod" href="/article/' + encodeURIComponent(tod.id) + '">' +
                     '<img src="' + esc(topicImage(tod)) + '" alt="" onerror="this.onerror=null; this.src=\'' + getFallbackImage(tod.region, tod.id) + '\'">' +
                     '<div><div class="chips">' + chips(tod) + '</div>' +
-                    '<h3>' + esc(tod.title) + '</h3><p>' + esc(tod.whyItMatters || tod.summary) + '</p>' +
+                    '<h3>' + esc(tod.title) + '</h3>' + summaryPointsHTML(tod) +
                     '<span class="link">Open complete research →</span></div></a>' : '<p class="fine">No topics yet.</p>') +
                 '</div>' +
                 '<div class="panel"><div class="panel-head"><h2>Weekly preparation plan</h2></div>' +
@@ -3014,7 +3403,7 @@
                 '</div></section>' +
                 '<section class="panel"><div class="panel-head"><h2>Part C — Topic of the day, in depth</h2></div>' +
                 (tod ? '<h3>' + esc(tod.title) + '</h3><div class="chips">' + chips(tod) + '</div>' +
-                    '<p>' + esc(tod.sections && tod.sections.event || tod.summary) + '</p>' +
+                    summaryPointsHTML(tod) +
                     '<p class="fine">' + esc(tod.sections && tod.sections.india || '') + '</p>' +
                     '<a class="btn" href="/article/' + encodeURIComponent(tod.id) + '">Read the full research page</a>'
                     : '<p class="fine">No topic available.</p>') +
@@ -4310,6 +4699,7 @@
                                 tags: row.tags || [],
                                 gsPapers: row.gs_papers || [],
                                 summary: row.summary,
+                                summaryPoints: row.summary_points || row.summaryPoints,
                                 whyItMatters: row.why_it_matters,
                                 image: row.image,
                                 imageCredit: row.image_credit,
@@ -4599,6 +4989,7 @@
         SI_RELEVANCE: SI_RELEVANCE,
         SI_STORE: SI_STORE,
         SI_SEARCH: SI_SEARCH,
+        SI_SUMMARY: SI_SUMMARY,
         SI_ARTICLE: SI_ARTICLE,
         SI_TUTOR: SI_TUTOR,
         SI_REVISION: SI_REVISION,

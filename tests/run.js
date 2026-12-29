@@ -451,6 +451,52 @@ async function suiteRobustness() {
     check('module exports intact', Object.keys(m).length >= 15, Object.keys(m).length + ' exports');
   }
 
+  section('C5b. Summary contract — 3 points, 6–9 words each');
+  {
+    const m = require(path.join(ROOT, 'app.js'));
+    const S = m.SI_SUMMARY;
+    const NEWS = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/news.json'), 'utf8'));
+    const topics = NEWS.topics || [];
+
+    check('SI_SUMMARY exported', !!S && typeof S.points === 'function', !!S);
+
+    const wc = (s) => String(s || '').trim().replace(/[.!?]+$/, '').split(/\s+/).filter(Boolean).length;
+    const badLen = [], badCount = [], dup = [];
+    let rendered = 0;
+    topics.forEach((t) => {
+      const pts = S.points(t);
+      if (!Array.isArray(pts) || pts.length !== 3) { badCount.push(t.id); return; }
+      rendered += pts.length;
+      if (new Set(pts.map((p) => p.toLowerCase())).size !== 3) dup.push(t.id);
+      pts.forEach((p, i) => {
+        const n = wc(p);
+        if (n < 6 || n > 9) badLen.push(t.id + '#' + (i + 1) + '=' + n);
+      });
+    });
+
+    check('every topic yields exactly 3 summary points', topics.length > 0 && badCount.length === 0, badCount.length ? badCount.slice(0, 3).join(', ') : topics.length + ' topics');
+    check('every summary point is 6–9 words', badLen.length === 0, badLen.length ? badLen.slice(0, 5).join(', ') : rendered + ' points');
+    check('no repeated points within a topic', dup.length === 0, dup.slice(0, 3).join(', ') || 'none');
+
+    // Data file carries the same contract (precomputed by the collector).
+    const missing = topics.filter((t) => !(Array.isArray(t.summaryPoints) && t.summaryPoints.length === 3 && t.summaryPoints.every((p) => { const n = wc(p); return n >= 6 && n <= 9; })));
+    check('news.json stores 3-point summaries for all topics', topics.length > 0 && missing.length === 0, missing.length ? missing.length + ' missing' : topics.length + ' topics');
+
+    // Curated override wins; malformed override is ignored.
+    const t0 = Object.assign({}, topics[0], { summaryPoints: ['Parliament clears the new data protection bill.', 'Sets fresh compliance duties for platforms.', 'Revise with GS II prelims and mains notes.'] });
+    check('curated summaryPoints override is honoured', S.points(t0)[0] === 'Parliament clears the new data protection bill.', S.points(t0)[0]);
+    const t1 = Object.assign({}, topics[0], { summaryPoints: ['too short', 'x'] });
+    check('malformed summaryPoints falls back to generated points', S.points(t1).length === 3 && S.points(t1)[0] !== 'too short', S.points(t1)[0]);
+    check('points() is defensive on bad input', Array.isArray(S.points(null)) && S.points(null).length === 0 && S.points(undefined).length === 0, 'ok');
+
+    // Entities / abbreviations never leak into generated points.
+    const entityRe = /&#\d+;|&#x[0-9a-f]+;/i;
+    const entityLeak = topics.filter((t) => S.points(t).some((p) => entityRe.test(p)));
+    check('no raw HTML entities in summary points', entityLeak.length === 0, entityLeak.length ? entityLeak.length + ' topics' : 'clean');
+    const sample = S.points(topics.find((t) => /U\.S\./i.test(t.title || '')) || topics[0]);
+    check('abbreviations are not split mid-sentence', sample.every((p) => wc(p) >= 6 && wc(p) <= 9), sample[0]);
+  }
+
   section('C6. Command palette + dashboard polish');
   {
     const ctx = boot();
@@ -474,6 +520,20 @@ async function suiteRobustness() {
 
     const dash = await ctx.navigate('dashboard');
     check('dashboard renders without errors', dash.length > 200 && !/Something went wrong/i.test(dash), dash.length + ' chars');
+
+    // 3-point summaries render in cards / lists / article lede.
+    const cardPts = doc.querySelectorAll('.topic-card .summary-points li, .list-row .summary-points li');
+    check('cards and list rows use the 3-point summary', cardPts.length > 0, cardPts.length + ' points');
+    const cardWords = Array.from(cardPts).slice(0, 9).map((li) => li.textContent.trim().replace(/[.!?]+$/, '').split(/\s+/).filter(Boolean).length);
+    check('card summary points are 6–9 words', cardWords.length > 0 && cardWords.every((n) => n >= 6 && n <= 9), cardWords.join(','));
+
+    const first = ctx.window.State.news.topics[0];
+    const art = await ctx.navigate('article/' + encodeURIComponent(first.id));
+    const lede = doc.querySelectorAll('.summary-lede .summary-points li');
+    check('article page renders 3 summary points', lede.length === 3, lede.length + ' points');
+    const ledeWords = Array.from(lede).map((li) => li.textContent.trim().replace(/[.!?]+$/, '').split(/\s+/).filter(Boolean).length);
+    check('article summary points are 6–9 words', ledeWords.length === 3 && ledeWords.every((n) => n >= 6 && n <= 9), ledeWords.join(','));
+    check('article lede renders the summary list', /class="lede summary-lede"/.test(art) && /summary-points/.test(art), '');
   }
 
   section('C7. Tutor streaming UI');

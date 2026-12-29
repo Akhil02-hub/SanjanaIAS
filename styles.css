@@ -3383,3 +3383,93 @@ textarea:focus-visible,
         padding: 18px 16px;
     }
 }
+
+/* ============================================================
+   19. Three-point summaries (6–9 words each)
+   ============================================================ */
+.summary-points {
+    list-style: none;
+    margin: 0 0 12px;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.summary-points li {
+    position: relative;
+    padding-left: 20px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--text);
+}
+
+.summary-points li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 0.55em;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+    opacity: 0.75;
+}
+
+.summary-points li:nth-child(2)::before {
+    background: var(--gold);
+}
+
+.summary-points li:nth-child(3)::before {
+    background: var(--green);
+}
+
+/* Card variant: slightly smaller, muted for density */
+.card-summary .summary-points li {
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.45;
+}
+
+.card-summary .summary-points {
+    gap: 4px;
+    margin-bottom: 14px;
+}
+
+/* List-row variant */
+.list-row .summary-points li {
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.list-row .summary-points {
+    margin: 6px 0 0;
+}
+
+/* Article lede: the summary is the hero content */
+.summary-lede .summary-points {
+    gap: 10px;
+    margin: 0 0 18px;
+}
+
+.summary-lede .summary-points li {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    padding-left: 24px;
+}
+
+.summary-lede .summary-points li::before {
+    width: 9px;
+    height: 9px;
+    top: 0.5em;
+    left: 3px;
+}
+
+/* Tutor message variant */
+.msg .summary-points li {
+    font-size: 0.9rem;
+}
+
+.msg .summary-points {
+    margin: 8px 0 12px;
+}

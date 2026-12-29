@@ -18,10 +18,18 @@ A ₹0, source-grounded UPSC current affairs platform. Built as a static fronten
 ## 🧪 Testing
 ```bash
 npm install
-npm test          # 83-check QA suite (jsdom): routes, retrieval, tutor, streak, quiz, robustness
+npm test          # 111-check QA suite (jsdom): routes, retrieval, tutor, streak, quiz, summaries, robustness
 npm run check     # syntax check + full suite
 ```
-The suite covers every route plus edge cases: blocked/corrupt storage, feed fetch failure, unknown routes, XSS escaping and malformed URLs. It also runs in CI via `.github/workflows/qa.yml`.
+The suite covers every route plus edge cases: blocked/corrupt storage, feed fetch failure, unknown routes, XSS escaping and malformed URLs. It also asserts the summary contract — every current affair renders exactly 3 points of 6–9 words each. It runs in CI via `.github/workflows/qa.yml`.
+
+## 📝 Summaries
+Every current affair is summarised as **three short points, each 6–9 words**:
+1. **What happened** — a real clause extracted from the headline/body.
+2. **Why it matters** — the editor's `whyItMatters`, else the classifier's own relevance signals (constitutional, economic, social, exam recurrence…).
+3. **Exam takeaway** — a GS-paper/region-aware revision line.
+
+Curated items can override the generated text with `"summaryPoints": ["…", "…", "…"]` in `data/news.json`; the app validates and falls back safely if the array is malformed.
 
 ## 🛠️ Tech Stack
 - **Frontend:** HTML5, CSS3, Vanilla JavaScript (Single-file `app.js`).
