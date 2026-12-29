@@ -9,6 +9,19 @@ A ₹0, source-grounded UPSC current affairs platform. Built as a static fronten
 - **User Accounts:** Username/password signup with security questions for password recovery.
 - **Isolated Data:** Bookmarks, notes, and Mains drafts are securely synced per-user via Supabase Row Level Security (RLS).
 - **Prep Tools:** Daily Briefing, AI Tutor (grounded in local data), Prelims MCQs, and Mains practice.
+- **Read Aloud:** Every article can be spoken aloud (Web Speech API) with sentence highlighting, pause/resume and speed control — a genuine accessibility win.
+- **Study Streak & Heatmap:** Consecutive-day streak, personal best, and a 26-week activity grid on the Progress page (works logged out too).
+- **Command Palette (⌘K):** Jump to any page, run actions, or search the library with full keyboard navigation.
+- **Retrieval Engine:** BM25 ranking with concept expansion, typo tolerance and an LRU query cache — the AI tutor is grounded, cites sources, shows a confidence score, and remembers the topic you were discussing.
+- **Quiz Insights:** Performance tiers, confetti on strong scores, and a question-by-question answer review.
+
+## 🧪 Testing
+```bash
+npm install
+npm test          # 83-check QA suite (jsdom): routes, retrieval, tutor, streak, quiz, robustness
+npm run check     # syntax check + full suite
+```
+The suite covers every route plus edge cases: blocked/corrupt storage, feed fetch failure, unknown routes, XSS escaping and malformed URLs. It also runs in CI via `.github/workflows/qa.yml`.
 
 ## 🛠️ Tech Stack
 - **Frontend:** HTML5, CSS3, Vanilla JavaScript (Single-file `app.js`).
