@@ -6,7 +6,8 @@
     "scripts": {
         "collect": "node scripts/collect-news.js",
         "test": "node tests/run.js",
-        "check": "node --check app.js && node tests/run.js"
+        "check": "node --check app.js && node tests/run.js",
+        "preview": "node scripts/preview-server.js"
     },
     "dependencies": {
         "@supabase/supabase-js": "^2.119.0",
