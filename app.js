@@ -531,6 +531,31 @@
         if (isNaN(d)) return '';
         return d.toLocaleDateString('en-CA');
     }
+    /* The freshest date actually present in the feed (YYYY-MM-DD).
+       The collector runs on a schedule, so "today" can legitimately be empty for
+       a few hours. Every date-framed page falls back to this instead of showing
+       a dead end. */
+    function getLatestTopicDate() {
+        var latest = '';
+        allTopics().forEach(function (t) {
+            var p = getLocalDateStr(t.published), u = getLocalDateStr(t.updated);
+            if (p > latest) latest = p;
+            if (u > latest) latest = u;
+        });
+        return latest;
+    }
+    /* What "today" should mean for the UI: today if we have anything for it,
+       otherwise the most recent date with content (never in the future). */
+    function getEffectiveToday() {
+        var today = getTodayLocal();
+        var latest = getLatestTopicDate();
+        return (latest && latest < today) ? latest : today;
+    }
+    function isStaleDay() {
+        var today = getTodayLocal();
+        var latest = getLatestTopicDate();
+        return !!latest && latest < today;
+    }
     function fmtDate(iso) {
         if (!iso) return '—';
         var d = new Date(iso);
@@ -1922,7 +1947,20 @@
     }
 
     function emptyStateHTML(context) {
-        var txt = context ? ' for ' + context : '';
+        /* `context` is a short noun phrase: "collected", "available", "world".
+           Never render it directly after "no news today" (that produced the
+           broken "Sorry, no news today for collected"). */
+        var latest = getLatestTopicDate();
+        var hasOlder = !!latest && latest < getTodayLocal();
+        var where = context && /^(world|india|telangana)$/i.test(context)
+            ? ' for ' + context
+            : '';
+        var head = hasOlder
+            ? 'Today\'s edition hasn\'t landed yet'
+            : 'Sorry, no news today' + where;
+        var sub = hasOlder
+            ? 'New headlines are collected every morning. Here\'s the latest edition from ' + fmtDate(latest) + '.'
+            : 'Our system has not collected any fresh updates for today yet. Take a look at this week\'s curated news.';
         return '<div class="panel" style="text-align: center; padding: 48px 24px; border-radius: 16px; border: 1px dashed var(--border); background: var(--surface); max-width: 600px; margin: 20px auto;">' +
             '<div style="margin-bottom: 24px; color: var(--accent); display: inline-flex; align-items: center; justify-content: center; width: 80px; height: 80px; border-radius: 50%; background: var(--accent-soft);">' +
             '<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">' +
@@ -1930,12 +1968,21 @@
             '<path d="M18 14h-8M15 18h-5M10 6h8v4h-8V6Z"/>' +
             '</svg>' +
             '</div>' +
-            '<h2 style="margin-bottom: 12px; font-size: 1.5rem;">Sorry, no news today' + txt + '</h2>' +
-            '<p class="lede" style="margin-bottom: 28px; color: var(--muted); font-size: 1rem; max-width: 400px; margin-left: auto; margin-right: auto;">Our system has not collected any fresh updates for today yet. Take a look at this week\'s curated news.</p>' +
+            '<h2 style="margin-bottom: 12px; font-size: 1.5rem;">' + esc(head) + '</h2>' +
+            '<p class="lede" style="margin-bottom: 28px; color: var(--muted); font-size: 1rem; max-width: 400px; margin-left: auto; margin-right: auto;">' + esc(sub) + '</p>' +
             '<div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">' +
             '<a class="btn btn-primary" href="/weekly" style="padding: 12px 24px; font-size: 1rem;">Explore Weekly News</a>' +
+            (hasOlder ? '<a class="btn" href="/weekly" style="padding: 12px 24px; font-size: 1rem;">Read ' + esc(fmtDate(latest)) + ' edition</a>' : '') +
             '</div>' +
             '</div>';
+    }
+    /* Shown at the top of date-framed pages when the feed is behind schedule,
+       so an empty "Today" never reads as a broken app. */
+    function staleFeedBanner() {
+        if (!isStaleDay()) return '';
+        var latest = getLatestTopicDate();
+        return '<div class="banner stale-banner">Showing the latest edition — ' +
+            esc(fmtDate(latest)) + '. Today\'s headlines are collected every morning around 4:30 AM IST.</div>';
     }
 
     /* ============================================================
@@ -3101,7 +3148,7 @@
        10. Pages
        ============================================================ */
     function sectionPage(region, container) {
-        var todayStr = getTodayLocal();
+        var todayStr = getEffectiveToday();
         var topics = allTopics().filter(function (t) {
             return t.region === region || (Array.isArray(t.regions) && t.regions.indexOf(region) > -1);
         });
@@ -3167,7 +3214,7 @@
 
     var Pages = {
         dashboard: function (main) {
-            var todayStr = getTodayLocal();
+            var todayStr = getEffectiveToday();
             var weekAgo = getWeekAgoLocal();
             var activeTime = 'daily';
 
@@ -3184,6 +3231,7 @@
                 var tod = ranked[0];
 
                 main.innerHTML =
+                    staleFeedBanner() +
                     '<div class="time-toggle" id="dashTimeToggle" style="margin-bottom: 20px; display: flex; gap: 8px;">' +
                     '<button class="btn ' + (activeTime === 'daily' ? 'btn-primary' : '') + '" data-time="daily" type="button">Today</button>' +
                     '<button class="btn ' + (activeTime === 'weekly' ? 'btn-primary' : '') + '" data-time="weekly" type="button">This Week</button>' +
@@ -3301,7 +3349,7 @@
             if (el) el.textContent = new Date().toLocaleDateString(undefined, { weekday: 'long', day: '2-digit', month: 'long', year: 'numeric' });
         },
         subjects: function (main) {
-            var todayStr = getTodayLocal();
+            var todayStr = getEffectiveToday();
             var activeTime = 'daily';
 
             var subjects = [
@@ -3365,7 +3413,7 @@
         telangana: function (main) { sectionPage('telangana', main); },
 
         briefing: function (main) {
-            var todayStr = getTodayLocal();
+            var todayStr = getEffectiveToday();
             var allT = allTopics();
 
             // STRICTLY FILTER FOR TODAY'S NEWS
@@ -3374,7 +3422,8 @@
             });
 
             var headerHTML = '<header class="page-head"><p class="eyebrow">Consolidated daily report</p><h1>Daily Briefing</h1>' +
-                '<p class="lede">' + new Date().toLocaleDateString(undefined, { weekday: 'long', day: '2-digit', month: 'long', year: 'numeric' }) + '</p></header>';
+                '<p class="lede">' + new Date().toLocaleDateString(undefined, { weekday: 'long', day: '2-digit', month: 'long', year: 'numeric' }) + '</p></header>' +
+                staleFeedBanner();
 
             // IF NO NEWS TODAY, SHOW EMPTY STATE AND STOP
             if (!topics.length) {
@@ -3696,7 +3745,7 @@
                 var specificDate = dateSelect.value;
                 var allT = allTopics();
 
-                var targetDate = getTodayLocal();
+                var targetDate = getEffectiveToday();
 
                 if (scope === 'library') {
                     var missedIds = Object.keys(SI_STORE.missed());
@@ -3953,7 +4002,7 @@
                     var pub = getLocalDateStr(t && t.published);
                     var upd = getLocalDateStr(t && t.updated);
 
-                    if (activeTime === 'today') return pub === getTodayLocal() || upd === getTodayLocal() || (t && t.curated);
+                    if (activeTime === 'today') { var eff = getEffectiveToday(); return pub === eff || upd === eff || (t && t.curated); }
                     if (activeTime === 'week') return pub >= getWeekAgoLocal() || upd >= getWeekAgoLocal() || (t && t.curated);
                     if (activeTime === 'custom') {
                         if (!specificDate) return false;
@@ -4995,6 +5044,8 @@
         SI_REVISION: SI_REVISION,
         SI_SPEECH: SI_SPEECH,
         computeStreak: computeStreak,
+        getEffectiveToday: getEffectiveToday,
+        isStaleDay: isStaleDay,
         computeBestStreak: computeBestStreak,
         SEED_NEWS: SEED_NEWS,
         generateDynamicQuestions: generateDynamicQuestions,

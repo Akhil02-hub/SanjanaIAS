@@ -2,8 +2,13 @@ name: Collect news
 
 "on":
   schedule:
-    # Runs automatically every day at 4:30 AM IST (11:00 PM UTC)
+    # Primary: 4:30 AM IST (11:00 PM UTC)
     - cron: "0 23 * * *"
+    # Safety net: GitHub's scheduler is best-effort and often runs hours late,
+    # so retry at 7:30 AM IST (02:00 UTC). The collector is idempotent — it
+    # dedupes against existing topics, so a second run is a no-op when the
+    # first succeeded.
+    - cron: "0 2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -66,6 +71,15 @@ jobs:
           git config user.email "amarachinthaakhil@gmail.com"
           date > last_run.txt
           git add last_run.txt data/news.json sitemap-articles.xml
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
           git commit -m "Daily update and keep-alive"
-          git pull --rebase
-          git push
+          # The safety-net run can overlap the primary one; retry the rebase/push.
+          for i in 1 2 3; do
+            git pull --rebase && git push && break
+            echo "push attempt $i failed — retrying"
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
