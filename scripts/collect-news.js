@@ -42,8 +42,7 @@ function loadSources() {
     return SEED_SOURCES;
 }
 
-async function fetchText(url, timeoutMs) {
-    timeoutMs = timeoutMs || 15000;
+async function fetchOnce(url, timeoutMs) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), timeoutMs);
     try {
@@ -55,11 +54,42 @@ async function fetchText(url, timeoutMs) {
                 'Accept': 'application/rss+xml, application/xml, text/xml, */*'
             }
         });
-        if (!res.ok) throw new Error('HTTP ' + res.status);
+        if (!res.ok) {
+            const err = new Error('HTTP ' + res.status);
+            err.status = res.status;
+            throw err;
+        }
         return await res.text();
     } finally {
         clearTimeout(timer);
     }
+}
+
+/* Feeds are flaky: 429s from rate-limited sites and 5xx from overloaded ones
+   used to drop a whole source for the day. Retry transient failures with
+   exponential backoff; give up on permanent ones (404) immediately. */
+function isTransient(err) {
+    const st = err && err.status;
+    if (!st) return true;                 // network error / timeout / DNS
+    return st === 429 || st === 408 || (st >= 500 && st < 600);
+}
+
+async function fetchText(url, timeoutMs) {
+    timeoutMs = timeoutMs || 15000;
+    const MAX_ATTEMPTS = 3;
+    let lastErr = null;
+    for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+        try {
+            return await fetchOnce(url, timeoutMs);
+        } catch (err) {
+            lastErr = err;
+            if (!isTransient(err) || attempt === MAX_ATTEMPTS) break;
+            const wait = (err.status === 429 ? 4000 : 800) * attempt;
+            console.warn(`  ↻ ${url.split('/')[2]} returned ${err.message} — retry ${attempt}/${MAX_ATTEMPTS - 1} in ${wait}ms`);
+            await new Promise((r) => setTimeout(r, wait));
+        }
+    }
+    throw lastErr;
 }
 
 function slug(s) {

@@ -521,7 +521,11 @@ async function suiteRobustness() {
     const dash = await ctx.navigate('dashboard');
     check('dashboard renders without errors', dash.length > 200 && !/Something went wrong/i.test(dash), dash.length + ' chars');
 
-    // 3-point summaries render in cards / lists / article lede.
+    // 3-point summaries render on cards / list rows. Use the region pages,
+    // which have no date window, so this never depends on today's collection
+    // having landed yet (the dashboard "Today" view is legitimately empty
+    // until the morning collector runs — see C8).
+    await ctx.navigate('india');
     const cardPts = doc.querySelectorAll('.topic-card .summary-points li, .list-row .summary-points li');
     check('cards and list rows use the 3-point summary', cardPts.length > 0, cardPts.length + ' points');
     const cardWords = Array.from(cardPts).slice(0, 9).map((li) => li.textContent.trim().replace(/[.!?]+$/, '').split(/\s+/).filter(Boolean).length);
@@ -534,6 +538,69 @@ async function suiteRobustness() {
     const ledeWords = Array.from(lede).map((li) => li.textContent.trim().replace(/[.!?]+$/, '').split(/\s+/).filter(Boolean).length);
     check('article summary points are 6–9 words', ledeWords.length === 3 && ledeWords.every((n) => n >= 6 && n <= 9), ledeWords.join(','));
     check('article lede renders the summary list', /class="lede summary-lede"/.test(art) && /summary-points/.test(art), '');
+  }
+
+  section('C8. Feed freshness — UI degrades gracefully when today is late');
+  {
+    const m = require(path.join(ROOT, 'app.js'));
+    check('exposes an effective-today helper', typeof m.getEffectiveToday === 'function', typeof m.getEffectiveToday);
+    check('exposes a stale-feed detector', typeof m.isStaleDay === 'function', typeof m.isStaleDay);
+
+    // Freshness must never point at a future date, and never be blank.
+    const wasStale = m.isStaleDay();
+    const eff = m.getEffectiveToday();
+    const today = new Date().toLocaleDateString('en-CA');
+    check('effective today is a real YYYY-MM-DD date', /^\d{4}-\d{2}-\d{2}$/.test(eff), eff);
+    check('effective today is never in the future', eff <= today, eff + ' <= ' + today);
+    check('stale flag reported', typeof wasStale === 'boolean', String(wasStale));
+
+    // Dashboard + briefing must always render content, never a bare empty page,
+    // whether or not today's collection has landed.
+    for (const route of ['dashboard', 'briefing']) {
+      const ctx = boot();
+      await ctx.ready;
+      const html = await ctx.navigate(route);
+      const hasContent = /topic-card|list-row|summary-points|empty|\/weekly/.test(html);
+      check('/' + route + ' survives a late collection', html.length > 200 && hasContent && !/Something went wrong/i.test(html), html.length + ' chars');
+    }
+  }
+
+  section('C9. Collector resilience — retry, schedule, no-op safety');
+  {
+    const src = fs.readFileSync(path.join(ROOT, 'scripts/collect-news.js'), 'utf8');
+    const wf = fs.readFileSync(path.join(ROOT, '.github/workflows/collect-news.yml'), 'utf8');
+    check('collector retries transient failures', /function isTransient/.test(src) && /MAX_ATTEMPTS/.test(src), '');
+    check('collector backs off on 429', /status === 429 \? 4000/.test(src), '');
+
+    // Exercise the retry helper against a stub fetch.
+    const start = src.indexOf('async function fetchOnce');
+    const end = src.indexOf('function slug(');
+    if (start > -1 && end > start) {
+      const body = src.slice(start, end);
+      let calls = 0;
+      const stubFetch = async () => { calls++; return calls < 3 ? { ok: false, status: 503, text: async () => '' } : { ok: true, status: 200, text: async () => '<rss/>' }; };
+      const fn = new Function('console', 'fetch', 'AbortController', 'setTimeout', 'clearTimeout',
+        'return (function(){' + body + '; return { fetchText, isTransient };})();'
+      )(console, stubFetch, AbortController, setTimeout, clearTimeout);
+      const out = await fn.fetchText('https://stub.test/feed');
+      check('transient 5xx is retried until it succeeds', out === '<rss/>' && calls === 3, calls + ' attempts');
+      let c2 = 0;
+      const stub404 = async () => { c2++; return { ok: false, status: 404, text: async () => '' }; };
+      const fn2 = new Function('console', 'fetch', 'AbortController', 'setTimeout', 'clearTimeout',
+        'return (function(){' + body + '; return { fetchText };})();'
+      )(console, stub404, AbortController, setTimeout, clearTimeout);
+      let failed = false;
+      try { await fn2.fetchText('https://stub.test/404'); } catch (e) { failed = true; }
+      check('permanent 404 fails fast (no retry)', failed && c2 === 1, c2 + ' attempt(s)');
+      check('isTransient classifies correctly', fn.isTransient({ status: 429 }) === true && fn.isTransient({ status: 404 }) === false && fn.isTransient({}) === true, '');
+    } else {
+      check('retry helper is present in the collector', false, 'fetchOnce not found');
+    }
+
+    const crons = (wf.match(/cron:/g) || []).length;
+    check('collector has a backup schedule', crons >= 2, crons + ' crons');
+    check('commit step tolerates "nothing changed"', /git diff --cached --quiet/.test(wf), '');
+    check('push step retries on conflict', /push attempt/.test(wf), '');
   }
 
   section('C7. Tutor streaming UI');

@@ -3473,3 +3473,15 @@ textarea:focus-visible,
 .msg .summary-points {
     margin: 8px 0 12px;
 }
+
+/* ============================================================
+   20. Stale-feed notice
+   ============================================================ */
+.stale-banner {
+    border-style: solid;
+    border-left: 3px solid var(--gold);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 0.85rem;
+    line-height: 1.5;
+}

@@ -18,7 +18,7 @@ A ₹0, source-grounded UPSC current affairs platform. Built as a static fronten
 ## 🧪 Testing
 ```bash
 npm install
-npm test          # 111-check QA suite (jsdom): routes, retrieval, tutor, streak, quiz, summaries, robustness
+npm test          # 126-check QA suite (jsdom): routes, retrieval, tutor, streak, quiz, summaries, robustness
 npm run check     # syntax check + full suite
 ```
 The suite covers every route plus edge cases: blocked/corrupt storage, feed fetch failure, unknown routes, XSS escaping and malformed URLs. It also asserts the summary contract — every current affair renders exactly 3 points of 6–9 words each. It runs in CI via `.github/workflows/qa.yml`.

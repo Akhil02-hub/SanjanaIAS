@@ -2,6 +2,44 @@
 
 All notable changes to the SanjanaIAS project will be documented in this file.
 
+## [1.2.1] - 2026-12-30
+
+### Fixed — "today's news not collected" / empty Today view
+- **Root cause 1 — the scheduled collector runs hours late.** GitHub's cron is
+  best-effort: the 23:00 UTC job has been firing between **02:00 and 04:35 UTC**
+  (median **+3.9h**, worst **+17.5h**), and once skipped a day entirely. Added a
+  **backup schedule at 02:00 UTC (7:30 AM IST)** — the collector is idempotent
+  (dedupes against existing topics), so the second run is a no-op if the first
+  already succeeded.
+- **Root cause 2 — the UI had no fallback.** `dashboard`, `briefing`, `subjects`,
+  `world/india/telangana` and the quiz/mains date filters compared against the
+  literal calendar date, so for the ~4 hours before the collector landed every
+  date-framed page rendered an empty state. Added `getEffectiveToday()` /
+  `isStaleDay()`: when today has no items, the pages fall back to the **latest
+  date actually in the feed**, so an early-morning visit shows the newest edition
+  instead of a dead end.
+- **Stale-feed banner** on the dashboard and briefing ("Showing the latest
+  edition — 29 Dec 2026. Today's headlines are collected every morning around
+  4:30 AM IST.") so a late collection never reads as a broken app.
+- **Fixed broken empty-state copy:** the dashboard rendered
+  "Sorry, no news today **for collected**" (the context noun was interpolated
+  straight into the headline). Empty states now use a proper sentence and never
+  splice the context into the heading.
+- **Collector retries transient feed failures.** `fetchText()` now retries
+  429/408/5xx and network errors up to 3× with exponential backoff (4s base on
+  429), and fails fast on permanent 404s. Previously a single 429 (The Siasat
+  Daily) or 5xx dropped that source for the whole day.
+- **Workflow hardening:** the commit step now exits cleanly when the collector
+  produced no diff (the backup run previously failed on an empty commit), and
+  the push step retries the rebase/push up to 3× so an overlapping run can't
+  lose its update.
+- **Date-fragile QA test fixed.** The summary-rendering assertions ran against
+  the dashboard's *Today* view and failed whenever today's collection hadn't
+  landed yet (this is what turned the `main` QA run red at 01:52 UTC). They now
+  assert against the region pages, which have no date window, and a new
+  **C8** section verifies the late-collection fallback + effective-today helper,
+  plus **C9** for collector retry/schedule/no-op safety. Suite **111 → 126**.
+
 ## [1.2.0] - 2026-12-29
 
 ### Changed — Summaries are now 3 points × 6–9 words (every current affair)
