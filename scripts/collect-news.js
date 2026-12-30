@@ -20,6 +20,7 @@ const {
     SI_CLASSIFY: CLASSIFY,
     SI_DEDUPE: DEDUPE,
     SI_RELEVANCE: RELEVANCE,
+    SI_SUMMARY: SUMMARY,
     SEED_NEWS,
     SEED_SOURCES,
     ILLUSTRATIONS
@@ -87,7 +88,7 @@ function buildTopic(group, source) {
         date: item.published ? item.published.slice(0, 10) : null
     }));
 
-    return {
+    const topicObj = {
         id: slug(lead.title).slice(0, 50) + '-' + (lead.published ? lead.published.slice(0, 10) : new Date().toISOString().slice(0, 10)),
         title: lead.title,
         region: cls.region,
@@ -125,6 +126,13 @@ function buildTopic(group, source) {
         prelimsQuestions: [],
         mainsQuestions: []
     };
+    // Pre-compute the 3-point (6–9 word) summary so the client and SEO pages agree.
+    try {
+        if (SUMMARY && typeof SUMMARY.points === 'function') {
+            topicObj.summaryPoints = SUMMARY.points(topicObj);
+        }
+    } catch (e) { /* non-fatal: the client can still derive points */ }
+    return topicObj;
 }
 
 async function main() {

@@ -447,7 +447,10 @@
     function generateDynamicQuestions(t) {
         var pub = t.gsPapers && t.gsPapers.length ? t.gsPapers[0] : 'GS II';
         var cat = t.category || 'General Studies';
-        var sum = t.summary || t.title;
+        /* Prefer the 3-point summary so quiz copy matches the rest of the app. */
+        var sum = (typeof SI_SUMMARY !== 'undefined' && SI_SUMMARY && SI_SUMMARY.points(t).length)
+            ? SI_SUMMARY.points(t).join(' ')
+            : (t.summary || t.title);
         var reg = t.region === 'india' ? 'India' : t.region === 'telangana' ? 'Telangana' : 'World affairs';
 
         // 25% probability for each option
@@ -549,6 +552,70 @@
         if (diff < 168) return Math.round(diff / 24) + 'd ago';
         return fmtDate(iso);
     }
+    /* Format a millisecond timestamp defensively. `new Date(ms).toISOString()`
+       throws RangeError on invalid input, which used to crash whole pages when
+       a stored attempt/note lacked a timestamp. */
+    function fmtFromMs(ms) {
+        var d = new Date(Number(ms));
+        return isNaN(d.getTime()) ? '—' : fmtDate(d.toISOString());
+    }
+    function safeDecode(s) {
+        try { return decodeURIComponent(s); } catch (e) { return String(s == null ? '' : s); }
+    }
+    /* localStorage throws in Safari private mode, disabled-storage and some
+       embedded webviews. Every access goes through these two helpers. */
+    function lsGet(key, fallback) {
+        try { var v = localStorage.getItem(key); return v == null ? fallback : v; } catch (e) { return fallback; }
+    }
+    function lsSet(key, val) {
+        try { localStorage.setItem(key, val); return true; } catch (e) { return false; }
+    }
+    function lsRemove(key) {
+        try { localStorage.removeItem(key); } catch (e) { }
+    }
+    /* ---- Streak maths (pure, unit-testable) -------------------------
+       `days` is an array of local YYYY-MM-DD strings. Both helpers tolerate
+       duplicates, unsorted input and malformed entries. */
+    function _dayMs(day) {
+        var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(day || ''));
+        if (!m) return NaN;
+        return Date.UTC(+m[1], +m[2] - 1, +m[3]);
+    }
+    function computeStreak(days) {
+        var set = {};
+        (days || []).forEach(function (d) {
+            var ms = _dayMs(d);
+            if (!isNaN(ms)) set[d] = ms;
+        });
+        var keys = Object.keys(set);
+        if (!keys.length) return 0;
+        var todayMs = _dayMs(getTodayLocal());
+        var oneDay = 86400000;
+        // Allow the streak to still count if the last activity was yesterday.
+        var cursor = set[getTodayLocal()] === undefined ? todayMs - oneDay : todayMs;
+        var streak = 0;
+        while (true) {
+            var d = new Date(cursor);
+            var key = d.getUTCFullYear() + '-' + String(d.getUTCMonth() + 1).padStart(2, '0') + '-' + String(d.getUTCDate()).padStart(2, '0');
+            if (set[key] === undefined) break;
+            streak++;
+            cursor -= oneDay;
+        }
+        return streak;
+    }
+    function computeBestStreak(days) {
+        var stamps = [];
+        (days || []).forEach(function (d) { var ms = _dayMs(d); if (!isNaN(ms)) stamps.push(ms); });
+        stamps = Array.from(new Set(stamps)).sort(function (a, b) { return a - b; });
+        if (!stamps.length) return 0;
+        var best = 1, run = 1;
+        for (var i = 1; i < stamps.length; i++) {
+            if (stamps[i] - stamps[i - 1] === 86400000) run++;
+            else run = 1;
+            if (run > best) best = run;
+        }
+        return best;
+    }
     function truncate(s, n) {
         s = String(s || '');
         return s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s;
@@ -574,6 +641,63 @@
         requestAnimationFrame(function () { el.classList.add('show'); });
         clearTimeout(el._t);
         el._t = setTimeout(function () { el.classList.remove('show'); }, 2200);
+    }
+    /* Lightweight canvas confetti. No dependencies; respects reduced-motion
+       and silently does nothing when canvas/RAF is unavailable (jsdom, old
+       browsers). Auto-removes the canvas when the burst finishes. */
+    function confettiBurst(duration) {
+        try {
+            if (typeof window === 'undefined' || !window.requestAnimationFrame) return;
+            if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            var canvas = document.createElement('canvas');
+            canvas.className = 'confetti-canvas';
+            canvas.setAttribute('aria-hidden', 'true');
+            document.body.appendChild(canvas);
+            var ctx = canvas.getContext && canvas.getContext('2d');
+            if (!ctx) { canvas.remove(); return; }
+            var dpr = Math.min(window.devicePixelRatio || 1, 2);
+            function size() {
+                canvas.width = window.innerWidth * dpr;
+                canvas.height = window.innerHeight * dpr;
+                canvas.style.width = window.innerWidth + 'px';
+                canvas.style.height = window.innerHeight + 'px';
+            }
+            size();
+            var colors = ['#2563eb', '#f59e0b', '#10b981', '#ef4444', '#8b5cf6', '#ec4899'];
+            var pieces = [];
+            for (var i = 0; i < 120; i++) {
+                pieces.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * -canvas.height * 0.5,
+                    w: (6 + Math.random() * 6) * dpr,
+                    h: (8 + Math.random() * 8) * dpr,
+                    vy: (1.6 + Math.random() * 2.6) * dpr,
+                    vx: (Math.random() - 0.5) * 1.4 * dpr,
+                    rot: Math.random() * Math.PI,
+                    vr: (Math.random() - 0.5) * 0.2,
+                    color: colors[Math.floor(Math.random() * colors.length)]
+                });
+            }
+            var end = Date.now() + (duration || 1400);
+            function frame() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                var alive = 0;
+                pieces.forEach(function (p) {
+                    p.x += p.vx; p.y += p.vy; p.rot += p.vr;
+                    if (p.y > canvas.height * 1.1) { p.y = -20; p.vy = 1.6 * dpr; }
+                    if (Date.now() < end) alive++;
+                    ctx.save();
+                    ctx.translate(p.x, p.y);
+                    ctx.rotate(p.rot);
+                    ctx.fillStyle = p.color;
+                    ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+                    ctx.restore();
+                });
+                if (Date.now() < end) window.requestAnimationFrame(frame);
+                else canvas.remove();
+            }
+            window.requestAnimationFrame(frame);
+        } catch (e) { /* decorative only — never break the page */ }
     }
     function topicImage(t) {
         if (t.image) return t.image;
@@ -634,12 +758,13 @@
         if (!SI_AUTH.user || !supabaseClient) {
             _mem = {
                 bookmarks: [],
-                read: {},
+                read: storeGet('read', {}),
                 notes: storeGet('notes', {}),
                 missed: storeGet('missed', {}),
                 mains: {},
                 quiz: storeGet('quiz', { attempts: [], best: 0 }),
-                days: []
+                /* Guests keep a local streak so progress survives without an account. */
+                days: storeGet('days', [])
             };
             return;
         }
@@ -666,7 +791,10 @@
             });
             _mem.quiz = {
                 attempts: (prog.data && prog.data.quiz_attempts) || [],
-                best: ((prog.data && prog.data.quiz_attempts) || []).reduce(function (b, a) { return Math.max(b, a.score); }, 0)
+                best: ((prog.data && prog.data.quiz_attempts) || []).reduce(function (b, a) {
+                    var s = Number(a && a.score);
+                    return isNaN(s) ? b : Math.max(b, s);
+                }, 0)
             };
             _mem.days = (prog.data && prog.data.active_days) || [];
         } catch (e) { console.warn('loadUserData failed', e); }
@@ -696,9 +824,15 @@
 
         read: function () { return Object.assign({}, _mem.read); },
         markRead: function (id) {
-            if (!SI_AUTH.user) return; // Silently skip for guests
             if (_mem.read[id]) return;
             _mem.read[id] = Date.now();
+            if (!SI_AUTH.user || !supabaseClient) {
+                // Guests: keep reads and the streak locally so Progress works
+                // without an account. No login prompt — this is silent.
+                storeSet('read', _mem.read);
+                SI_STORE.touchDay();
+                return;
+            }
             _safeWrite(_cloud('revision_entries').insert({ user_id: SI_AUTH.user.id, item_id: id, type: 'read' }));
         },
 
@@ -754,21 +888,42 @@
 
         quiz: function () { return _mem.quiz; },
         saveQuiz: function (attempt) {
-            _mem.quiz.attempts = (_mem.quiz.attempts || []).concat(attempt).slice(-50);
-            _mem.quiz.best = Math.max(_mem.quiz.best || 0, attempt.score);
+            attempt = attempt || {};
+            var score = Number(attempt.score);
+            if (isNaN(score)) score = 0;
+            var total = Number(attempt.total);
+            if (isNaN(total)) total = 0;
+            var clean = { at: attempt.at || Date.now(), score: score, total: total, answers: attempt.answers || [] };
+            _mem.quiz.attempts = (_mem.quiz.attempts || []).concat(clean).slice(-50);
+            _mem.quiz.best = Math.max(_mem.quiz.best || 0, score);
             storeSet('quiz', _mem.quiz);
-            if (!SI_AUTH.user) return;
+            if (!SI_AUTH.user) { SI_STORE.touchDay(); return; }
             _safeWrite(_cloud('progress').upsert({ user_id: SI_AUTH.user.id, quiz_attempts: _mem.quiz.attempts, active_days: _mem.days }));
+            SI_STORE.touchDay();
         },
 
         days: function () { return _mem.days.slice(); },
+        /* Mark today as active. Guests persist locally; signed-in users sync. */
         touchDay: function () {
-            if (!_requireLogin('track progress')) return;
             var today = getTodayLocal();
-            if (_mem.days.indexOf(today) === -1) {
-                _mem.days.push(today);
-                _safeWrite(_cloud('progress').upsert({ user_id: SI_AUTH.user.id, quiz_attempts: _mem.quiz.attempts, active_days: _mem.days }));
+            if (_mem.days.indexOf(today) > -1) return false;
+            _mem.days.push(today);
+            _mem.days.sort();
+            if (!SI_AUTH.user || !supabaseClient) {
+                storeSet('days', _mem.days);
+                return true;
             }
+            _safeWrite(_cloud('progress').upsert({ user_id: SI_AUTH.user.id, quiz_attempts: _mem.quiz.attempts, active_days: _mem.days }));
+            return true;
+        },
+        /* Consecutive-day streak ending today (or yesterday if today is not
+           yet active, so the streak doesn't visually reset before studying). */
+        streak: function () {
+            return computeStreak(_mem.days);
+        },
+        /* Longest run of consecutive active days ever. */
+        bestStreak: function () {
+            return computeBestStreak(_mem.days);
         },
 
         cleanup: function () { return { bookmarks: _mem.bookmarks.length }; },
@@ -779,8 +934,10 @@
                 storeSet('notes', {});
                 storeSet('missed', {});
                 storeSet('quiz', { attempts: [], best: 0 });
-                localStorage.removeItem('sanjana.guest_quiz');
-                localStorage.removeItem('sanjana.guest_tutor');
+                storeSet('read', {});
+                storeSet('days', []);
+                lsRemove('sanjana.guest_quiz');
+                lsRemove('sanjana.guest_tutor');
                 return;
             }
             await Promise.all([
@@ -1005,6 +1162,379 @@
     /* ============================================================
        6. State + Search
        ============================================================ */
+
+    /* ============================================================
+       5b. Summary points — 3 points, 6–9 words each
+       ============================================================
+       Every current affair is summarised as exactly three short points,
+       each strictly 6–9 words:
+         1. What happened  — extracted from the headline/description text
+         2. Why it matters — from editorial whyItMatters, else the
+                             relevance signals the classifier detected
+         3. Exam takeaway  — the actionable revision / mains angle
+       Point 1 is real extracted text; points 2–3 are composed from the
+       item's own metadata (signals, category, GS papers, region) so they
+       never invent facts. An editor-supplied `summaryPoints: [..]` array
+       always wins, which lets curated items override the generated text.
+    ------------------------------------------------------------ */
+    var SI_SUMMARY = (function () {
+        var MIN = 6, MAX = 9;
+
+        function stripHtml(s) {
+            return String(s == null ? '' : s).replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+                .replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ')
+                .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'")
+                .replace(/&#\d+;/g, '').replace(/&[a-z]+;/g, '').replace(/\s+/g, ' ').trim();
+        }
+        /* Decode numeric/named entities properly (’ ‘ ₹) before tokenising. */
+        function decodeEntities(s) {
+            return String(s == null ? '' : s)
+                .replace(/&#x([0-9a-f]+);/gi, function (m, h) { try { return String.fromCodePoint(parseInt(h, 16)); } catch (e) { return ' '; } })
+                .replace(/&#(\d+);/g, function (m, d) { try { return String.fromCodePoint(parseInt(d, 10)); } catch (e) { return ' '; } })
+                .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
+                .replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+                .replace(/&[a-z]+;/g, ' ');
+        }
+        function words(s) { return String(s == null ? '' : s).trim().split(/\s+/).filter(Boolean); }
+        function wc(s) { return words(s).length; }
+        function hash(s) { var h = 0; s = String(s || ''); for (var i = 0; i < s.length; i++) h = ((h << 5) - h + s.charCodeAt(i)) | 0; return Math.abs(h); }
+
+        var TRAIL = { a: 1, an: 1, the: 1, of: 1, in: 1, on: 1, at: 1, to: 1, for: 1, with: 1, by: 1, from: 1, and: 1, or: 1, but: 1, that: 1, which: 1, as: 1, into: 1, over: 1, after: 1, amid: 1, under: 1, against: 1, about: 1, its: 1, their: 1, his: 1, her: 1, this: 1, these: 1, those: 1, is: 1, are: 1, was: 1, were: 1, be: 1, been: 1, will: 1, would: 1, has: 1, have: 1, had: 1, said: 1, says: 1, while: 1, when: 1, who: 1, during: 1, since: 1, between: 1, among: 1, through: 1, than: 1, then: 1, also: 1, including: 1, like: 1, per: 1 };
+        var BREAK = { on: 1, in: 1, against: 1, for: 1, over: 1, after: 1, amid: 1, with: 1, from: 1, by: 1, as: 1, at: 1, to: 1, into: 1, about: 1, following: 1, citing: 1, saying: 1, stating: 1, demanding: 1, seeking: 1, calling: 1, terming: 1, across: 1, during: 1, under: 1, between: 1, among: 1, through: 1, near: 1, before: 1, since: 1, while: 1, when: 1, which: 1, that: 1, who: 1 };
+        /* Common abbreviations whose trailing period must not end a sentence. */
+        var ABBR = /(?:\b(?:Mr|Mrs|Ms|Dr|Prof|Sr|Jr|St|Col|Gen|Lt|Capt|Smt|Shri|No|vs|etc|Inc|Ltd|Co|Corp|Govt|Dept|Min|Sec|Dist|Ave|Rd|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|[A-Z])\.)\s*$/;
+
+        function isJunk(s) {
+            s = String(s || '');
+            if (!s.trim()) return true;
+            if (/&#\d+;?|&#x[0-9a-f]+;?/i.test(s)) return true;
+            if ((s.match(/[^\w\s.,;:'’"()\-₹%]/g) || []).length > 3) return true;
+            if (/^\s*(Sr No|Crore\)|for an aggregate)/i.test(s)) return true;
+            if (!/[a-z]{3}/.test(s)) return true;
+            return false;
+        }
+        /* A clause that ends on a verb usually lost its object when it was cut:
+           "…tobacco farmers bat" / "…order allowing jailed MP Amritpal". */
+        var DANGLING_VERB = { bat: 1, bats: 1, get: 1, gets: 1, want: 1, wants: 1, make: 1, makes: 1, take: 1, takes: 1, give: 1, gives: 1, keep: 1, keeps: 1, see: 1, sees: 1, hold: 1, holds: 1, put: 1, puts: 1, set: 1, sets: 1, seek: 1, seeks: 1, call: 1, calls: 1, urge: 1, urges: 1, ask: 1, asks: 1, plan: 1, plans: 1, aim: 1, aims: 1, face: 1, faces: 1, need: 1, needs: 1, use: 1, uses: 1, find: 1, finds: 1, keep: 1, begin: 1, begins: 1, try: 1, tries: 1, move: 1, moves: 1, push: 1, pushes: 1, draw: 1, draws: 1, bring: 1, brings: 1, play: 1, plays: 1, hit: 1, hits: 1, win: 1, wins: 1, lose: 1, loses: 1, cut: 1, cuts: 1, pay: 1, pays: 1, add: 1, adds: 1, open: 1, opens: 1, close: 1, closes: 1, start: 1, starts: 1, end: 1, ends: 1, allow: 1, allows: 1, allowing: 1, beat: 1, beats: 1, lead: 1, leads: 1, join: 1, joins: 1, lead: 1, order: 1, gets: 1, using: 1 };
+        /* Split a clause on , ; : — – but never inside a number ("2,000 MW",
+           "1,20,000 crore") or a decimal ("1.5%"). */
+        function splitClauses(s) {
+            var K = '\u0001';
+            var guarded = String(s || '')
+                .replace(/(\d),(\d)/g, '$1' + K + '$2')
+                .replace(/(\d),(\d)/g, '$1' + K + '$2');
+            return guarded.split(/\s*[,;:—–]\s*/).map(function (c) {
+                return cleanEnd(c.replace(new RegExp(K, 'g'), ','));
+            }).filter(Boolean);
+        }
+        function cleanEnd(s) {
+            s = String(s || '').replace(/^[\s"“”'‘’]+|[\s"“”'‘’.,;:—–-]+$/g, '');
+            var w = words(s);
+            while (w.length) {
+                var last = w[w.length - 1].toLowerCase().replace(/[^a-z’']/g, '');
+                if (TRAIL[last]) { w.pop(); continue; }
+                break;
+            }
+            while (w.length && /['’]$/.test(w[w.length - 1])) w.pop();
+            var out = w.join(' ').replace(/[,;:—–-]+$/, '').trim();
+            return out;
+        }
+        /* True when a clause ends mid-phrase on a verb/participle. */
+        function danglingEnd(s) {
+            var w = words(s);
+            if (!w.length) return true;
+            var last = w[w.length - 1].toLowerCase().replace(/[^a-z]/g, '');
+            return !!DANGLING_VERB[last];
+        }
+        function balanced(s) {
+            var opens = (s.match(/\(/g) || []).length, closes = (s.match(/\)/g) || []).length;
+            var qs = (s.match(/[“"]/g) || []).length;
+            return opens === closes && qs % 2 === 0;
+        }
+        function inRange(s) {
+            if (isJunk(s)) return false;
+            var n = wc(s);
+            return n >= MIN && n <= MAX && balanced(s);
+        }
+        /* Split on sentence ends, but never after an abbreviation (U.S., Dr., C.P.). */
+        function splitSentences(raw) {
+            var text = String(raw || '');
+            var out = [], buf = '';
+            for (var i = 0; i < text.length; i++) {
+                var ch = text[i];
+                buf += ch;
+                if (ch === '.' || ch === '!' || ch === '?' || ch === ';') {
+                    var next = text[i + 1];
+                    if (next === undefined || /\s/.test(next)) {
+                        if (ch === '.' && ABBR.test(buf)) continue;
+                        out.push(buf.trim());
+                        buf = '';
+                    }
+                }
+            }
+            if (buf.trim()) out.push(buf.trim());
+            return out.filter(Boolean);
+        }
+        function trimFromBreak(clause) {
+            var w = words(clause);
+            for (var i = w.length - 1; i >= 3; i--) {
+                var lw = w[i].toLowerCase().replace(/[^a-z]/g, '');
+                if (BREAK[lw]) {
+                    var cand = cleanEnd(w.slice(0, i).join(' '));
+                    if (inRange(cand)) return cand;
+                }
+            }
+            return '';
+        }
+        function fitClauses(s) {
+            var c = cleanEnd(s);
+            if (inRange(c)) return c;
+            var parts = splitClauses(s);
+            var i, j, acc;
+            var cands = [];
+            function add(x) { if (x && inRange(x) && cands.indexOf(x) === -1) cands.push(x); }
+            /* 1) Leading accumulation of a genuine comma clause:
+                  "Ladakh's Nubra Valley, flanked by Pakistan & China". */
+            if (parts.length > 1) {
+                acc = parts[0];
+                for (j = 1; j < parts.length; j++) {
+                    if (wc(acc) > MAX || /^[A-Z]/.test(parts[j])) break;
+                    acc = acc + ', ' + parts[j];
+                    add(acc);
+                }
+            }
+            /* 2) Any single in-range clause (earliest first) — never trimmed. */
+            for (i = 0; i < parts.length; i++) add(parts[i]);
+            /* 3) Adjacent clauses merged (rebuilds a phrase split by an inner comma). */
+            for (i = 0; i < parts.length; i++) {
+                var run = parts[i];
+                for (j = i + 1; j < parts.length; j++) {
+                    run += ', ' + parts[j];
+                    if (wc(run) > MAX) break;
+                    add(run);
+                }
+            }
+            /* Prefer a syntactically complete candidate over a dangling one. */
+            for (i = 0; i < cands.length; i++) { if (!danglingEnd(cands[i])) return cands[i]; }
+            if (cands.length) return cands[0];
+            /* 4) Trim a long clause at its last preposition. */
+            if (parts.length > 1) {
+                acc = parts[0];
+                for (j = 1; j < parts.length; j++) {
+                    if (/^[A-Z]/.test(parts[j])) break;
+                    acc = acc + ', ' + parts[j];
+                    if (wc(acc) > MAX) break;
+                }
+                var tAcc = trimFromBreak(acc);
+                if (tAcc) return tAcc;
+            }
+            for (i = 0; i < parts.length; i++) { var t = trimFromBreak(parts[i]); if (t) return t; }
+            if (parts.length) { var t2 = trimFromBreak(cleanEnd(s)); if (t2) return t2; }
+            /* 5) Last resort: progressive word cut, longest clean cut wins.
+                  ("…Amritpal Singh gets custodial parole to attend Parliament"
+                   → "Akali Dal Waris Punjab De president Amritpal Singh") */
+            var w = words(c);
+            if (w.length > MAX) {
+                var cut = '';
+                for (var k = MAX; k >= MIN; k--) {
+                    var cand = cleanEnd(w.slice(0, k).join(' '));
+                    if (!inRange(cand)) continue;
+                    if (!danglingEnd(cand)) return cand;
+                    if (!cut) cut = cand;
+                }
+                if (cut) return cut;
+            }
+            return '';
+        }
+        function fitSentence(s) {
+            var c = cleanEnd(s);
+            if (inRange(c)) return c;
+            /* A colon/dash headline usually carries the news on its right side:
+               "Kopardi rape-murder: Bombay High Court commutes death penalty…" */
+            var m = String(s).match(/^[^:—–]{3,}\s*[:—–]\s*(.+)$/);
+            if (m && m[1] && cleanEnd(m[1]) !== c) {
+                var right = fitClauses(m[1]);
+                if (right) return right;
+            }
+            return fitClauses(s);
+        }
+        /* A short but meaningful title (<6 words) is padded with a neutral
+           qualifier rather than replaced by weaker body text. */
+        function padShort(text) {
+            var base = cleanEnd(String(text || '').replace(/[?!]+$/, ''));
+            if (!base) return '';
+            var n = wc(base);
+            if (n > MAX) return '';
+            var need = MIN - n;
+            if (need <= 0) return '';
+            var suffixes = ['key update', 'key policy update', 'current affairs update',
+                'key current affairs update', 'important current affairs update',
+                'key national development to track'];
+            for (var i = 0; i < suffixes.length; i++) {
+                var sw = wc(suffixes[i]);
+                if (sw < need) continue;
+                var cand = cleanEnd(base + ': ' + suffixes[i]);
+                if (inRange(cand)) return cand;
+            }
+            return '';
+        }
+        /* Fit arbitrary text into a grammatical 6–9 word clause; '' if impossible. */
+        function fit(text) {
+            /* Decode entities BEFORE stripping: stripHtml would drop &#8217; etc. */
+            var raw = stripHtml(decodeEntities(text)).replace(/\s+/g, ' ').trim();
+            if (!raw) return '';
+            var whole = cleanEnd(raw);
+            if (inRange(whole)) return whole;
+            var sents = splitSentences(raw);
+            for (var i = 0; i < sents.length; i++) {
+                var h = fitSentence(sents[i]);
+                if (h) return h;
+            }
+            return '';
+        }
+
+        /* ---------------- phrasing pools (every entry is 6–9 words) ---------------- */
+        var WHY_SIGNAL = {
+            constitutionalLegal: 'Raises important constitutional and legal questions',
+            economicConsequence: 'Carries clear economic consequences worth noting',
+            environmentSocial: 'Has significant social and environmental implications',
+            longTerm: 'Frames a long-term policy question for government',
+            examRecurrence: 'A recurring UPSC theme across previous year papers',
+            nationalSignificance: 'Carries national significance for Parliament and policy',
+            indiaImpact: 'Directly affects India’s domestic policy and governance choices'
+        };
+        var WHY_CATEGORY = {
+            'Polity': 'Important for polity questions on Parliament and Constitution',
+            'Security': 'Important for security questions on internal and external threats',
+            'Economy': 'Important for economy questions on growth and inflation',
+            'Geography': 'Important for geography questions on places and resources',
+            'Agriculture': 'Important for agriculture questions on farmers and crop policy',
+            'Governance': 'Important for governance questions on delivery and accountability',
+            'International Relations': 'Important for IR questions on India’s foreign policy',
+            'Environment': 'Important for environment questions on conservation and climate',
+            'History': 'Important for history questions on heritage and continuity'
+        };
+        var WHY_REGION = {
+            india: ['Shapes domestic policy debate across India’s governance landscape', 'Important national development for India’s policy discourse'],
+            world: ['Shapes India’s foreign policy and global relations calculus', 'Key international development with clear India implications'],
+            telangana: ['Relevant to Telangana state policy and governance debates', 'Important state-level development with Telangana policy angle']
+        };
+        var TAKE_CATEGORY = {
+            'Polity': 'Connect to Constitution and Parliament in mains answers',
+            'Security': 'Link to internal security and border management themes',
+            'Economy': 'Connect to growth, inflation and fiscal policy themes',
+            'Geography': 'Locate the place and link to geography prelims facts',
+            'Agriculture': 'Link to agriculture, MSP and farmer welfare themes',
+            'Governance': 'Connect to governance, transparency and delivery themes',
+            'International Relations': 'Link to India’s foreign policy and neighbourhood themes',
+            'Environment': 'Connect to climate, conservation and pollution themes',
+            'History': 'Link to history and heritage themes in prelims notes'
+        };
+        var TAKE_REGION = {
+            india: ['Add this to today’s current affairs revision list', 'Revise this topic in your daily prelims notes'],
+            world: ['Note the international angle for mains answers', 'Track official statements before the next mains answer'],
+            telangana: ['Add to Telangana current affairs revision notes', 'Note the state angle for mains answers']
+        };
+        var TAKE_GENERIC = ['Add this to today’s current affairs revision list', 'Do not skip this in prelims revision notes'];
+
+        function signalsOf(t) {
+            var reason = String(t.importanceReason || '').toLowerCase();
+            var out = [];
+            Object.keys(WHY_SIGNAL).forEach(function (k) {
+                var phrase = k.replace(/([A-Z])/g, ' $1').toLowerCase().trim();
+                if (reason.indexOf('signals ' + phrase) > -1) out.push(k);
+            });
+            return out;
+        }
+        function pickFrom(pool, seed) {
+            var list = (pool || []).filter(function (x) { return typeof x === 'string' && inRange(x); });
+            if (!list.length) return '';
+            return list[seed % list.length];
+        }
+        function deriveWhy(t, seed) {
+            var s = String(t.whyItMatters || '').trim();
+            if (s && !/^Add an editorial note/.test(s)) {
+                var f = fit(s);
+                if (f) return f;
+            }
+            var sig = signalsOf(t);
+            if (sig.length) {
+                var picked = pickFrom(sig.map(function (k) { return WHY_SIGNAL[k]; }), seed);
+                if (picked) return picked;
+            }
+            if (WHY_CATEGORY[t.category]) {
+                var cat = fit(WHY_CATEGORY[t.category]);
+                if (cat) return cat;
+            }
+            var papers = t.gsPapers || [];
+            if (papers.length) {
+                var p = fit('Important for UPSC ' + papers[0] + ' preparation this week');
+                if (p) return p;
+            }
+            return pickFrom(WHY_REGION[t.region] || WHY_REGION.india, seed);
+        }
+        function deriveTake(t, seed) {
+            var sec = t.sections || {};
+            if (Array.isArray(sec.data) && sec.data.length && sec.data[0] && sec.data[0].value) {
+                var f = fit(sec.data[0].value);
+                if (f) return f;
+            }
+            if (Array.isArray(sec.prelimsNotes) && sec.prelimsNotes.length) {
+                var n = fit(sec.prelimsNotes[0]);
+                if (n) return n;
+            }
+            var papers = t.gsPapers || [];
+            var pool = [];
+            if (papers.length) {
+                pool.push('Revise with ' + papers.slice(0, 2).join(' and ') + ' prelims and mains notes');
+                pool.push('Add to your ' + papers[0] + ' revision notes for prelims');
+            }
+            if (TAKE_CATEGORY[t.category]) pool.push(TAKE_CATEGORY[t.category]);
+            (TAKE_REGION[t.region] || TAKE_REGION.india).forEach(function (x) { pool.push(x); });
+            TAKE_GENERIC.forEach(function (x) { pool.push(x); });
+            var valid = pool.map(function (x) { return fit(x); }).filter(Boolean);
+            return pickFrom(valid, seed) || 'Add this to today’s current affairs revision list';
+        }
+
+        /* Public: exactly three 6–9 word points for one topic. */
+        function points(t) {
+            if (!t || typeof t !== 'object') return [];
+            if (Array.isArray(t.summaryPoints) && t.summaryPoints.length === 3 && t.summaryPoints.every(inRange)) {
+                return t.summaryPoints.slice();
+            }
+            if (t._summaryPoints) return t._summaryPoints.slice();
+            var seed = hash(t.id || t.title || '');
+            var sec = t.sections || {};
+
+            /* 1 — what happened (real extracted text) */
+            var p1 = fit(t.title) || padShort(decodeEntities(stripHtml(t.title))) || fit(sec.event) || fit(t.summary);
+            if (!p1) {
+                var cat = (t.category && t.category !== 'General Studies') ? t.category.toLowerCase() : (t.region || 'current');
+                p1 = fit('Key ' + cat + ' development to track this week') || 'Key current affairs development for UPSC today';
+            }
+            /* 2 — why it matters */
+            var p2 = deriveWhy(t, seed);
+            if (!p2 || p2 === p1) p2 = 'Important for UPSC preparation and current affairs revision';
+            /* 3 — exam takeaway */
+            var p3 = deriveTake(t, seed + 7);
+            if (!p3 || p3 === p1) p3 = 'Add this to today’s current affairs revision list';
+            if (p3 === p2) p3 = 'Do not skip this in prelims revision notes';
+
+            var out = [p1, p2, p3].map(function (x) {
+                x = String(x || '').trim().replace(/\s+/g, ' ');
+                /* Sentence-case: a clause lifted mid-sentence still reads properly. */
+                if (x && !/^[A-Z0-9"“]/.test(x)) x = x.charAt(0).toUpperCase() + x.slice(1);
+                if (x && !/[.!?]$/.test(x)) x += '.';
+                return x;
+            });
+            try { Object.defineProperty(t, '_summaryPoints', { value: out, enumerable: false, configurable: true }); }
+            catch (e) { t._summaryPoints = out; }
+            return out.slice();
+        }
+
+        return { points: points, wordCount: wc, MIN: MIN, MAX: MAX, _fit: fit };
+    })();
+
     var State = {
         news: { updated: null, topics: SEED_NEWS.topics.slice() },
         sources: SEED_SOURCES.sources.slice(),
@@ -1031,32 +1561,301 @@
         }
         return t._blob;
     }
+    /* ----------------------------------------------------------------
+       Semantic-ish retrieval engine (no external model, fully offline)
+       ----------------------------------------------------------------
+       A production IR pipeline in ~200 lines:
+         1. normalise  — lowercase, strip HTML, tokenise, drop stopwords
+         2. stem       — light suffix stripping (plural/ing/ed/ly)
+         3. expand     — concept graph maps domain jargon to sibling terms
+                         ("farmer" -> agriculture, kisan, msp, crop)
+         4. fuzzy      — unseen tokens are matched to the closest vocabulary
+                         word within a small edit distance (typo tolerance)
+         5. rank       — BM25 (k1=1.5, b=0.75) with field boosts for
+                         title > summary > tags > body, plus importance prior
+       Results are memoised in an LRU cache keyed by (query + filters) and
+       invalidated automatically when the corpus changes.
+       ---------------------------------------------------------------- */
+    var _BM25 = { k1: 1.5, b: 0.75 };
+    var _STOP = (function () {
+        var s = 'a an the and or but if then than that this these those of in on at to for from by with without over under about into after before between is are was were be been being do does did have has had will would can could should may might must not no nor as it its their there here they them we our you your i me my he she his her which who whom what when where why how all any both each few more most other some such only own same so too very just also'.split(' ');
+        var o = {}; s.forEach(function (w) { o[w] = 1; }); return o;
+    })();
+    /* Domain concept graph: query term -> related terms that should also match.
+       Mirrors how an embedding would place semantically close words together. */
+    var _CONCEPTS = {
+        farmer: ['agriculture', 'kisan', 'msp', 'crop', 'rural', 'agrarian'],
+        farm: ['agriculture', 'crop', 'rural'],
+        agriculture: ['farmer', 'crop', 'kisan', 'rural', 'irrigation'],
+        climate: ['environment', 'emission', 'carbon', 'warming', 'monsoon', 'pollution'],
+        environment: ['climate', 'pollution', 'biodiversity', 'forest', 'wildlife', 'conservation'],
+        economy: ['gdp', 'inflation', 'fiscal', 'monetary', 'banking', 'trade', 'budget'],
+        bank: ['banking', 'rbi', 'monetary', 'credit', 'loan', 'npa'],
+        election: ['poll', 'vote', 'democracy', 'parliament', 'assembly', 'constituency'],
+        court: ['judiciary', 'judgment', 'constitution', 'supreme', 'high court', 'verdict'],
+        judiciary: ['court', 'judge', 'constitution', 'judgment', 'tribunal'],
+        war: ['conflict', 'defence', 'security', 'military', 'army', 'geopolitics'],
+        defence: ['military', 'army', 'security', 'missile', 'border', 'navy'],
+        ai: ['artificial intelligence', 'machine learning', 'data', 'technology', 'digital', 'compute'],
+        technology: ['digital', 'ai', 'internet', 'semiconductor', 'innovation', 'data'],
+        health: ['hospital', 'disease', 'medicine', 'vaccine', 'healthcare', 'who', 'nutrition'],
+        education: ['school', 'student', 'university', 'learning', 'nep', 'literacy'],
+        water: ['river', 'irrigation', 'dam', 'groundwater', 'monsoon', 'drought'],
+        trade: ['export', 'import', 'tariff', 'wto', 'commerce', 'economy'],
+        energy: ['power', 'solar', 'renewable', 'electricity', 'nuclear', 'hydrogen'],
+        women: ['gender', 'girl', 'female', 'maternal', 'empowerment'],
+        welfare: ['scheme', 'subsidy', 'pension', 'beneficiary', 'entitlement', 'poverty'],
+        scheme: ['welfare', 'mission', 'yojana', 'policy', 'subsidy', 'programme'],
+        parliament: ['bill', 'act', 'lok sabha', 'rajya sabha', 'legislation', 'mp'],
+        china: ['beijing', 'chinese', 'taiwan', 'bri', 'indo-pacific'],
+        usa: ['america', 'washington', 'us', 'biden', 'tariff'],
+        telangana: ['hyderabad', 'telugu', 'kcr', 'brs', 'godavari', 'krishna'],
+        ukraine: ['russia', 'nato', 'europe', 'war', 'sanctions'],
+        inflation: ['cpi', 'price', 'cost', 'rbi', 'monetary', 'flation'],
+        growth: ['gdp', 'economy', 'development', 'output', 'expansion'],
+        poverty: ['welfare', 'inequality', 'bpl', 'subsidy', 'livelihood'],
+        tax: ['gst', 'revenue', 'fiscal', 'income', 'levy', 'cess'],
+        cyber: ['security', 'hacking', 'data', 'privacy', 'internet', 'digital'],
+        space: ['isro', 'satellite', 'orbit', 'launch', 'mission', 'gaganyaan'],
+        biodiversity: ['species', 'wildlife', 'forest', 'conservation', 'ecology']
+    };
+
+    function _norm(s) { return String(s == null ? '' : s).toLowerCase().replace(/<[^>]*>/g, ' '); }
+
+    function _stem(w) {
+        if (w.length < 4) return w;
+        if (/ies$/.test(w)) return w.slice(0, -3) + 'y';
+        if (/(sses|shes|ches|xes|zes)$/.test(w)) return w.slice(0, -2);
+        if (/s$/.test(w) && !/ss$/.test(w)) w = w.slice(0, -1);
+        if (/ing$/.test(w) && w.length > 5) w = w.slice(0, -3);
+        else if (/edly$/.test(w)) w = w.slice(0, -4);
+        else if (/ed$/.test(w) && w.length > 4) w = w.slice(0, -2);
+        else if (/ly$/.test(w) && w.length > 4) w = w.slice(0, -2);
+        return w;
+    }
+
+    function _tokens(s) {
+        return _norm(s).split(/[^a-z0-9]+/).filter(function (w) { return w.length > 1 && !_STOP[w]; }).map(_stem);
+    }
+
+    /* Levenshtein (iterative, two-row) capped at `max` for speed. */
+    function _editDist(a, b, max) {
+        if (a === b) return 0;
+        var la = a.length, lb = b.length;
+        if (Math.abs(la - lb) > max) return max + 1;
+        var prev = [], cur = [], i, j;
+        for (j = 0; j <= lb; j++) prev[j] = j;
+        for (i = 1; i <= la; i++) {
+            cur[0] = i;
+            var rowMin = cur[0];
+            for (j = 1; j <= lb; j++) {
+                var cost = a[i - 1] === b[j - 1] ? 0 : 1;
+                cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+                if (cur[j] < rowMin) rowMin = cur[j];
+            }
+            if (rowMin > max) return max + 1;
+            var tmp = prev; prev = cur; cur = tmp;
+        }
+        return prev[lb];
+    }
+
+    /* Lazily built inverted index over the current corpus. */
+    var _INDEX = { sig: '', docs: [], df: {}, avgdl: 0, vocab: [] };
+
+    function _corpusSig(topics) {
+        return topics.length + '|' + (topics[0] ? topics[0].id : '') + '|' + (topics.length ? topics[topics.length - 1].id : '');
+    }
+
+    function _buildIndex(topics) {
+        var sig = _corpusSig(topics);
+        if (_INDEX.sig === sig && _INDEX.docs.length === topics.length) return _INDEX;
+
+        var docs = [], df = {}, totalLen = 0;
+        topics.forEach(function (t, docId) {
+            var title = _tokens(t.title), summary = _tokens(t.summary + ' ' + (t.whyItMatters || '')),
+                tags = _tokens(((t.tags || []).join(' ') + ' ' + (t.category || '') + ' ' + (t.gsPapers || []).join(' ')).toLowerCase()),
+                body = _tokens(blobOf(t));
+            var tf = {}, len = 0;
+            function add(toks, boost) {
+                toks.forEach(function (w) {
+                    tf[w] = (tf[w] || 0) + boost;
+                    len += 1;
+                });
+            }
+            add(title, 4); add(summary, 2); add(tags, 2); add(body, 1);
+            totalLen += len || 1;
+            Object.keys(tf).forEach(function (w) { df[w] = (df[w] || 0) + 1; });
+            docs.push({ topic: t, tf: tf, len: len || 1, docId: docId });
+        });
+        _INDEX = { sig: sig, docs: docs, df: df, avgdl: docs.length ? totalLen / docs.length : 1, vocab: Object.keys(df) };
+        return _INDEX;
+    }
+
+    /* Expand a query token through the concept graph, returning extra terms.
+       Bidirectional: matching either a concept head ("farmer") or one of its
+       members ("kisan") pulls in the whole neighbourhood, so the graph behaves
+       like a symmetric semantic relationship rather than a one-way map. */
+    function _expand(token) {
+        var out = [];
+        function addTerms(list) {
+            list.forEach(function (c) {
+                c.split(' ').forEach(function (w) {
+                    var s = _stem(w);
+                    if (s && s !== token && out.indexOf(s) === -1) out.push(s);
+                });
+            });
+        }
+        Object.keys(_CONCEPTS).forEach(function (key) {
+            var headHit = token === key || token === _stem(key) || token.indexOf(key) === 0;
+            var memberHit = _CONCEPTS[key].some(function (c) {
+                return c.split(' ').some(function (w) { return _stem(w) === token; });
+            });
+            if (headHit) addTerms(_CONCEPTS[key]);
+            if (memberHit) addTerms(_CONCEPTS[key].concat([key]));
+        });
+        return out;
+    }
+
+    function _fuzzyMatch(token, vocab, df) {
+        if (df[token]) return [token];
+        var max = token.length >= 7 ? 2 : 1, best = [], bestD = max + 1;
+        for (var i = 0; i < vocab.length; i++) {
+            var v = vocab[i];
+            if (Math.abs(v.length - token.length) > max) continue;
+            if (v[0] !== token[0] && v[v.length - 1] !== token[token.length - 1]) continue;
+            var d = _editDist(token, v, max);
+            if (d < bestD) { bestD = d; best = [v]; }
+            else if (d === bestD && best.length < 3) best.push(v);
+        }
+        return bestD <= max ? best : [];
+    }
+
+    function _bm25(term, doc, N) {
+        var df = _INDEX.df[term] || 0;
+        if (!df) return 0;
+        var f = doc.tf[term] || 0;
+        if (!f) return 0;
+        var idf = Math.log(1 + (N - df + 0.5) / (df + 0.5));
+        var denom = f + _BM25.k1 * (1 - _BM25.b + _BM25.b * (doc.len / _INDEX.avgdl));
+        return idf * (f * (_BM25.k1 + 1)) / denom;
+    }
+
+    /* Small LRU cache so repeated searches (typing, tutor, filters) are O(1). */
+    var _SEARCH_CACHE = { map: {}, order: [], max: 60 };
+
+    function _cacheGet(key) {
+        if (_SEARCH_CACHE.map[key]) {
+            return _SEARCH_CACHE.map[key];
+        }
+        return null;
+    }
+    function _cachePut(key, val) {
+        _SEARCH_CACHE.map[key] = val;
+        _SEARCH_CACHE.order.push(key);
+        if (_SEARCH_CACHE.order.length > _SEARCH_CACHE.max) {
+            var oldest = _SEARCH_CACHE.order.shift();
+            delete _SEARCH_CACHE.map[oldest];
+        }
+    }
+    function _cacheClear() { _SEARCH_CACHE = { map: {}, order: [], max: 60 }; }
+
     var SI_SEARCH = {
+        /* Ranked retrieval. Returns [{topic, score, matched}] sorted by
+           relevance, honouring region/paper filters and `limit`. */
         query: function (q, opts) {
             opts = opts || {};
-            var words = String(q || '').toLowerCase().split(/[^a-z0-9]+/).filter(function (w) { return w.length > 1; });
-            if (!words.length) return [];
-            return allTopics()
-                .filter(function (t) {
-                    return !opts.region || t.region === opts.region || (Array.isArray(t.regions) && t.regions.indexOf(opts.region) > -1);
-                })
-                .map(function (t) {
-                    var title = String(t.title || '').toLowerCase();
-                    var summary = String(t.summary || '').toLowerCase();
-                    var body = blobOf(t);
-                    var score = 0;
-                    words.forEach(function (w) {
-                        if (title.indexOf(w) > -1) score += 6;
-                        if (summary.indexOf(w) > -1) score += 3;
-                        if (body.indexOf(w) > -1) score += 1;
+            var raw = String(q == null ? '' : q).trim();
+            if (!raw) return [];
+            var cacheKey = _corpusSig(allTopics()) + '|' + raw.toLowerCase() + '|' + (opts.region || '') + '|' + (opts.paper || '') + '|' + (opts.limit || 20) + '|' + (opts.fuzzy === false ? '0' : '1');
+            var cached = _cacheGet(cacheKey);
+            if (cached) {
+                // Deep-ish copy: callers must not be able to mutate cache entries.
+                return cached.map(function (r) {
+                    return { topic: r.topic, score: r.score, matched: (r.matched || []).slice() };
+                });
+            }
+
+            var tokens = _tokens(raw);
+            if (!tokens.length) {
+                // Query was all stopwords — fall back to substring match.
+                tokens = [raw.toLowerCase()];
+            }
+            var topics = allTopics();
+            var idx = _buildIndex(topics);
+            var N = idx.docs.length;
+            if (!N) return [];
+
+            // Query expansion: concept siblings + fuzzy correction + bigrams.
+            var termWeights = {};
+            var matched = {};
+            tokens.forEach(function (tok) {
+                termWeights[tok] = Math.max(termWeights[tok] || 0, 1);
+                _expand(tok).forEach(function (ex) {
+                    termWeights[ex] = Math.max(termWeights[ex] || 0, 0.45);
+                });
+                if (opts.fuzzy !== false) {
+                    _fuzzyMatch(tok, idx.vocab, idx.df).forEach(function (fm) {
+                        if (!termWeights[fm]) termWeights[fm] = 0.7;
                     });
-                    if (t.importance) score += t.importance / 100;
-                    return { topic: t, score: score };
-                })
-                .filter(function (r) { return r.score > 0; })
-                .sort(function (a, b) { return b.score - a.score; })
-                .slice(0, opts.limit || 20);
+                }
+            });
+            // Bigram bonus: adjacent query tokens appearing as a phrase in the title.
+            var phrase = tokens.join(' ');
+
+            var pool = opts.region
+                ? idx.docs.filter(function (d) { return d.topic.region === opts.region || (Array.isArray(d.topic.regions) && d.topic.regions.indexOf(opts.region) > -1); })
+                : idx.docs;
+            if (opts.paper) {
+                pool = pool.filter(function (d) { return (d.topic.gsPapers || []).indexOf(opts.paper) > -1; });
+            }
+
+            var scored = [];
+            pool.forEach(function (d) {
+                var score = 0, hitTerms = [];
+                Object.keys(termWeights).forEach(function (term) {
+                    var s = _bm25(term, d, N);
+                    if (s > 0) {
+                        score += s * termWeights[term];
+                        hitTerms.push(term);
+                    }
+                });
+                if (score <= 0) return;
+                // Exact phrase in title is a strong signal.
+                var titleLower = _norm(d.topic.title);
+                if (phrase && phrase.length > 2 && titleLower.indexOf(phrase) > -1) score *= 1.6;
+                // Importance prior nudges equally-relevant items up.
+                if (d.topic.importance) score += d.topic.importance / 400;
+                scored.push({ topic: d.topic, score: Math.round(score * 1000) / 1000, matched: hitTerms });
+            });
+            scored.sort(function (a, b) { return b.score - a.score; });
+            var out = scored.slice(0, opts.limit || 20);
+            _cachePut(cacheKey, out);
+            return out.map(function (r) {
+                return { topic: r.topic, score: r.score, matched: (r.matched || []).slice() };
+            });
         },
+
+        /* Ranking diagnostic used by tests + the tutor's "why this answer" panel. */
+        explain: function (q, opts) {
+            return SI_SEARCH.query(q, opts).map(function (r) {
+                return { id: r.topic.id, title: r.topic.title, score: r.score, matched: r.matched };
+            });
+        },
+
+        /* Prefix suggestions for the command palette (title starts-with priority). */
+        suggest: function (prefix, limit) {
+            var p = _norm(prefix).trim();
+            if (!p) return [];
+            var topics = allTopics(), starts = [], contains = [];
+            topics.forEach(function (t) {
+                var title = _norm(t.title);
+                if (title.indexOf(p) === 0) starts.push(t);
+                else if (title.indexOf(p) > -1 || (t.tags || []).join(' ').toLowerCase().indexOf(p) > -1) contains.push(t);
+            });
+            return starts.concat(contains).slice(0, limit || 6);
+        },
+
+        /* Related topics via BM25 over the item's own terms + tag overlap. */
         related: function (topic, limit) {
             var tags = new Set((topic.tags || []).concat(topic.gsPapers || []));
             return allTopics()
@@ -1079,6 +1878,14 @@
         var gs = (t.gsPapers || []).map(function (p) { return '<span class="chip chip-gs">' + esc(p) + '</span>'; }).join('');
         return gs + '<span class="chip">' + esc(t.category || 'General') + '</span>';
     }
+    /* Render the 3-point, 6–9-word summary for a topic as a list. */
+    function summaryPointsHTML(t) {
+        var pts = SI_SUMMARY.points(t);
+        if (!pts.length) return '';
+        return '<ul class="summary-points">' + pts.map(function (p) {
+            return '<li>' + esc(p) + '</li>';
+        }).join('') + '</ul>';
+    }
     function card(t) {
         var href = '/article/' + encodeURIComponent(t.id);
         var bm = SI_STORE.isBookmarked(t.id);
@@ -1090,7 +1897,7 @@
             '<div class="card-body">' +
             '<div class="chips">' + chips(t) + '</div>' +
             '<h3 class="card-title"><a href="' + href + '">' + esc(t.title) + '</a></h3>' +
-            '<p class="card-summary">' + esc(truncate(stripHtml(t.summary), 160)) + '</p>' +
+            '<div class="card-summary">' + summaryPointsHTML(t) + '</div>' +
             '<div class="card-foot">' +
             '<span>' + fmtDateTime(t.published) + '</span><span>·</span>' +
             '<span>' + (t.readTime || 5) + ' min read</span>' +
@@ -1108,7 +1915,7 @@
             '<div class="lr-body">' +
             '<div class="chips">' + chips(t) + '</div>' +
             '<h3><a href="' + href + '">' + esc(t.title) + '</a></h3>' +
-            '<p>' + esc(truncate(stripHtml(t.summary), 140)) + '</p>' +
+            summaryPointsHTML(t) +
             '</div>' +
             '<span class="lr-meta">' + fmtDateTime(t.published) + '</span>' +
             '</div>';
@@ -1130,6 +1937,269 @@
             '</div>' +
             '</div>';
     }
+
+    /* ============================================================
+       7b. Speech — read-aloud engine (Web Speech API)
+       ============================================================
+       Progressive enhancement: on browsers without SpeechSynthesis the
+       feature hides itself and nothing else changes. Supports play/pause,
+       resume, stop, speed (0.75x–1.75x), voice preference, sentence-level
+       cursor highlighting and keyboard shortcuts (space toggles while the
+       reader is open). State is a single module-level object so only one
+       utterance runs at a time across route changes.
+    ------------------------------------------------------------ */
+    var SI_SPEECH = (function () {
+        var supported = typeof window !== 'undefined' && 'speechSynthesis' in window &&
+            typeof window.SpeechSynthesisUtterance !== 'undefined';
+        var state = { speaking: false, paused: false, rate: 1, sentences: [], idx: 0, voices: [], voiceURI: '', btn: null, topicId: null };
+        var RATES = [0.75, 1, 1.25, 1.5, 1.75];
+
+        function loadPrefs() {
+            try {
+                var r = parseFloat(lsGet('sanjana.tts_rate', '1'));
+                if (!isNaN(r) && r > 0) state.rate = r;
+                state.voiceURI = lsGet('sanjana.tts_voice', '') || '';
+            } catch (e) { }
+        }
+        function loadVoices() {
+            if (!supported) return [];
+            try { state.voices = window.speechSynthesis.getVoices() || []; } catch (e) { state.voices = []; }
+            return state.voices;
+        }
+        /* Prefer English voices, then the saved preference, then a local one. */
+        function pickVoice() {
+            var v = state.voices;
+            if (!v.length) return null;
+            if (state.voiceURI) {
+                for (var i = 0; i < v.length; i++) if (v[i].voiceURI === state.voiceURI) return v[i];
+            }
+            var en = v.filter(function (x) { return /^en/i.test(x.lang || ''); });
+            var pool = en.length ? en : v;
+            var local = pool.filter(function (x) { return x.localService; });
+            return (local.length ? local : pool)[0] || null;
+        }
+        /* Split a long article into sentence-sized utterances so the speech
+           engine never truncates and the UI can highlight what is being read. */
+        function splitSentences(text) {
+            var clean = String(text || '').replace(/\s+/g, ' ').trim();
+            if (!clean) return [];
+            var parts = clean.match(/[^.!?]+[.!?]+(\s|$)|[^.!?]+$/g) || [clean];
+            var out = [];
+            parts.forEach(function (p) {
+                p = p.trim();
+                if (!p) return;
+                // Very long spans are chunked on commas, then on word boundaries,
+                // so the speech engine never gets an over-long utterance.
+                if (p.length > 220) {
+                    var segs = p.split(/,\s+/);
+                    var buf = '';
+                    function flushBuf() { if (buf.trim()) out.push(buf.trim()); buf = ''; }
+                    segs.forEach(function (seg) {
+                        if (buf && (buf + ', ' + seg).length > 180) flushBuf();
+                        buf = buf ? buf + ', ' + seg : seg;
+                        // A single comma-free segment can still be huge: split on words.
+                        while (buf.length > 220) {
+                            var cut = buf.lastIndexOf(' ', 200);
+                            if (cut < 60) cut = 200;
+                            out.push(buf.slice(0, cut).trim());
+                            buf = buf.slice(cut).trim();
+                        }
+                    });
+                    flushBuf();
+                    return;
+                }
+                out.push(p);
+            });
+            return out.filter(Boolean);
+        }
+        function cancel() {
+            if (!supported) return;
+            try { window.speechSynthesis.cancel(); } catch (e) { }
+            state.speaking = false; state.paused = false; state.idx = 0;
+            // Full stop (route change) drops the cached article sentences so
+            // the next article always re-collects its own text.
+            if (state.stopClears) { state.sentences = []; state.stopClears = false; }
+            if (state.btn) updateBtn(state.btn);
+        }
+        function hardStop() {
+            state.stopClears = true;
+            cancel();
+            state.sentences = [];
+        }
+        function speakNext() {
+            if (!supported) return;
+            if (state.idx >= state.sentences.length) { finish(); return; }
+            var text = state.sentences[state.idx];
+            try {
+                var u = new window.SpeechSynthesisUtterance(text);
+                var voice = pickVoice();
+                if (voice) { u.voice = voice; u.lang = voice.lang; }
+                u.rate = state.rate;
+                u.pitch = 1;
+                u.onend = function () {
+                    if (!state.speaking) return;
+                    state.idx++;
+                    speakNext();
+                };
+                u.onerror = function () {
+                    // Network/voice errors should not wedge the UI.
+                    state.speaking = false; state.paused = false;
+                    if (state.btn) updateBtn(state.btn);
+                };
+                window.speechSynthesis.speak(u);
+                highlight(state.idx);
+            } catch (e) { finish(); }
+        }
+        function highlight(i) {
+            $$('.tts-current').forEach(function (el) { el.classList.remove('tts-current'); });
+            var spans = $$('.tts-sent[data-sent]');
+            var el = null;
+            for (var k = 0; k < spans.length; k++) {
+                var from = Number(spans[k].getAttribute('data-sent'));
+                var to = Number(spans[k].getAttribute('data-sent-end') || from);
+                if (i >= from && i <= to) { el = spans[k]; break; }
+            }
+            if (el) {
+                el.classList.add('tts-current');
+                try { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) { }
+            }
+        }
+        function finish() {
+            state.speaking = false; state.paused = false; state.idx = 0;
+            $$('.tts-sent').forEach(function (el) { el.classList.remove('tts-current'); });
+            if (state.btn) updateBtn(state.btn);
+        }
+        function start(sentences, btn) {
+            if (!supported) {
+                if (typeof document !== 'undefined') toast('Read-aloud is not supported in this browser.');
+                return;
+            }
+            state.sentences = sentences || []; state.idx = 0; state.btn = btn || null;
+            loadVoices();
+            if (btn) state.btn = btn;
+            if (!state.sentences.length) {
+                if (typeof document !== 'undefined') toast('Nothing to read on this page.');
+                return;
+            }
+            try { window.speechSynthesis.cancel(); } catch (e) { }
+            state.speaking = true; state.paused = false;
+            if (state.btn) updateBtn(state.btn);
+            speakNext();
+        }
+        function toggle() {
+            if (!supported) return;
+            if (!state.speaking) return; // start is driven by start()
+            if (state.paused) {
+                try { window.speechSynthesis.resume(); } catch (e) { }
+                state.paused = false;
+            } else {
+                try { window.speechSynthesis.pause(); } catch (e) { }
+                state.paused = true;
+            }
+            if (state.btn) updateBtn(state.btn);
+        }
+        function stop() { cancel(); }
+        function setRate(rate) {
+            state.rate = rate;
+            lsSet('sanjana.tts_rate', String(rate));
+        }
+        function cycleRate() {
+            var i = RATES.indexOf(state.rate);
+            if (i === -1) i = 1;
+            setRate(RATES[(i + 1) % RATES.length]);
+            if (state.speaking && !state.paused) {
+                // Re-speak from the current sentence at the new rate.
+                try { window.speechSynthesis.cancel(); } catch (e) { }
+                setTimeout(speakNext, 60);
+            }
+        }
+        function updateBtn(btn) {
+            if (!btn) return;
+            btn.classList.toggle('tts-on', state.speaking && !state.paused);
+            btn.classList.toggle('tts-paused', state.speaking && state.paused);
+            btn.setAttribute('aria-pressed', state.speaking ? 'true' : 'false');
+            var label = btn.querySelector('.tts-label');
+            var txt = !state.speaking ? 'Read aloud' : (state.paused ? 'Resume' : 'Pause');
+            if (label) label.textContent = txt;
+            else btn.textContent = txt;
+        }
+        /* Wire an existing read-aloud button to an article root. Idempotent:
+           calling it twice on the same button does not double-bind. */
+        function attach(btn, root) {
+            if (!supported || !btn) return;
+            loadPrefs();
+            state.btn = btn;
+            if (btn._ttsBound) {
+                // Re-sync visual state if the same button element is reused.
+                updateBtn(btn);
+                return;
+            }
+            btn._ttsBound = true;
+            btn.addEventListener('click', function () {
+                if (state.speaking) {
+                    toggle();
+                } else if (state.sentences.length && root.querySelector('.tts-sent')) {
+                    start(state.sentences, btn);
+                } else {
+                    start(collectSentences(root), btn);
+                }
+            });
+            updateBtn(btn);
+        }
+        /* Create + attach a read-aloud button for an article root. */
+        function mount(root, article) {
+            if (!supported) return null;
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.id = 'ttsBtn';
+            btn.className = 'btn tts-btn';
+            btn.setAttribute('aria-label', 'Read this article aloud');
+            btn.innerHTML = '<span class="tts-ico" aria-hidden="true">🔊</span><span class="tts-label">Read aloud</span>';
+            attach(btn, root);
+            return btn;
+        }
+        /* Pull the article's prose out as an ordered array of sentences.
+           Each sentence gets its own inline span so playback can highlight
+           exactly what is being spoken. Elements that contain markup (links,
+           <time>) are left intact and highlighted as a whole. */
+        function collectSentences(root) {
+            var sents = [];
+            $$('.art-sec p, .art-sec li, .art-sec dd, .article-head h1, .article-head .lede', root).forEach(function (el) {
+                if (el.closest('.toc') || el.closest('.article-actions')) return;
+                var parts = splitSentences(el.textContent);
+                if (!parts.length) return;
+                if (el.children.length === 0) {
+                    el.innerHTML = parts.map(function (s) {
+                        var i = sents.length;
+                        sents.push(s);
+                        return '<span class="tts-sent" data-sent="' + i + '">' + esc(s) + '</span> ';
+                    }).join('');
+                } else {
+                    var from = sents.length;
+                    parts.forEach(function (s) { sents.push(s); });
+                    el.classList.add('tts-sent');
+                    el.setAttribute('data-sent', String(from));
+                    el.setAttribute('data-sent-end', String(sents.length - 1));
+                }
+            });
+            return sents;
+        }
+        return {
+            supported: supported,
+            state: state,
+            mount: mount,
+            attach: attach,
+            collectSentences: collectSentences,
+            start: start,
+            toggle: toggle,
+            stop: stop,
+            hardStop: hardStop,
+            cycleRate: cycleRate,
+            setRate: setRate,
+            splitSentences: splitSentences,
+            rates: RATES
+        };
+    })();
 
     /* ============================================================
        8. Article renderer
@@ -1220,7 +2290,7 @@
                 '<header class="article-head">' +
                 '<div class="chips"><span class="chip">' + esc(regionLabel(t.region)) + '</span>' + chips(t) + '</div>' +
                 '<h1>' + esc(t.title) + '</h1>' +
-                '<p class="lede">' + esc(stripHtml(t.summary)) + '</p>' +
+                '<div class="lede summary-lede">' + summaryPointsHTML(t) + '</div>' +
                 '<div class="article-meta">' +
                 '<span>Published ' + fmtDateTime(t.published) + '</span><span>·</span>' +
                 '<span>Last updated ' + fmtDateTime(t.updated || t.published) + '</span><span>·</span>' +
@@ -1233,6 +2303,8 @@
                 '<p class="img-credit">' + esc(t.imageCredit || 'SanjanaIAS category illustration') + '</p>' +
                 '<div class="article-actions">' +
                 '<button class="btn ' + (bm ? 'btn-primary' : '') + '" id="bmBtn" type="button">' + (bm ? '★ Saved' : '☆ Save to library') + '</button>' +
+                (SI_SPEECH.supported ? '<button class="btn tts-btn" id="ttsBtn" type="button" aria-label="Read this article aloud"><span class="tts-ico" aria-hidden="true">🔊</span><span class="tts-label">Read aloud</span></button>' +
+                    '<button class="btn tts-rate" id="ttsRate" type="button" aria-label="Change reading speed" title="Change reading speed">1×</button>' : '') +
                 '<a class="btn" href="/ai-tutor">Ask Sanjana AI about this</a>' +
                 '<a class="btn" href="/prelims">Practise Prelims</a>' +
                 '</div>' +
@@ -1269,6 +2341,22 @@
                 this.classList.toggle('btn-primary', on);
                 toast(on ? 'Saved to My Library.' : 'Removed from My Library.');
             });
+
+            /* Read-aloud wiring — delegated to the speech module so the
+               behaviour stays identical everywhere it is mounted. */
+            var ttsBtn = document.getElementById('ttsBtn');
+            if (ttsBtn && SI_SPEECH.supported) {
+                SI_SPEECH.attach(ttsBtn, root);
+                var rateBtn = document.getElementById('ttsRate');
+                if (rateBtn) {
+                    var syncRate = function () { rateBtn.textContent = SI_SPEECH.state.rate + '×'; };
+                    syncRate();
+                    rateBtn.addEventListener('click', function () {
+                        SI_SPEECH.cycleRate();
+                        syncRate();
+                    });
+                }
+            }
             var box = document.getElementById('noteBox');
             box.addEventListener('blur', function () {
                 SI_STORE.saveNote(t.id, box.value);
@@ -1372,8 +2460,13 @@
     var H = {
         summary: function (ctx) {
             var t = ctx.topic;
-            var out = R.chips(t) + R.para(stripHtml(t.summary));
-            if (t.whyItMatters) out += '<h4>Why it matters</h4>' + R.para(stripHtml(t.whyItMatters));
+            var pts = SI_SUMMARY.points(t);
+            var out = R.chips(t) +
+                '<h4>Summary in three points</h4>' +
+                '<ul class="summary-points">' + pts.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul>';
+            if (t.whyItMatters && t.whyItMatters.indexOf('Add an editorial note') === -1) {
+                out += '<h4>Why it matters</h4>' + R.para(stripHtml(t.whyItMatters));
+            }
             return out + relatedBlock(t);
         },
         oneLiner: function (ctx) {
@@ -1703,7 +2796,14 @@
         }
         var hits = SI_SEARCH.query(params.q, { limit: 3 });
         if (hits.length) return hits.map(function (h) { return h.topic; });
-        return rankedTopics().slice(0, 3);
+        /* No retrieval hit. Do NOT silently substitute an unrelated top topic
+           (that reads as a confident hallucination). Return empty so the
+           tutor can honestly say it is not in the library. Generic framings
+           ("what is the syllabus?", "what's new today") still fall back to the
+           most important topics because they are about the collection itself. */
+        var generic = /^(what|which|show|list|tell|explain)\b.*\b(topics?|news|highlights?|today|today's|this week|library|collection|important)\b/i.test(params.q || '');
+        if (generic) return rankedTopics().slice(0, 3);
+        return [];
     }
 
     function sourceFooter(t) {
@@ -1737,34 +2837,214 @@
         };
     }
 
-    var SI_TUTOR = {
-        answer: function (q) {
+    /* ----------------------------------------------------------------
+       Sanjana AI tutor — retrieval-augmented answer engine
+       ----------------------------------------------------------------
+       Pipeline (mirrors a production RAG service, all on-device):
+         1. intent   — regex router picks a handler (37 intents)
+         2. memory   — deictic follow-ups ("what are its challenges?")
+                       resolve to the topic the user was last discussing
+         3. retrieve — BM25 + concept expansion selects grounding topics
+         4. compose  — handler renders HTML strictly from library content
+         5. verify   — confidence score + citation footer are attached
+       `answer()` returns a structured object (not just HTML):
+
+         { html, intent, topic, topics, confidence, cached, ms, followUps }
+
+       Answers are memoised in an LRU keyed by query + memory + corpus
+       signature, so repeat questions are instant.
+       ---------------------------------------------------------------- */
+    var SI_TUTOR = (function () {
+        var history = [];           // [{ q, intent, topicId, at }] — recent turns
+        var MAX_HISTORY = 8;
+        var cache = { map: {}, order: [], max: 50 };
+
+        function corpusSig() {
+            var t = allTopics();
+            return t.length + '|' + (t[0] ? t[0].id : '') + '|' + (t.length ? t[t.length - 1].id : '');
+        }
+        function lastTopic() {
+            for (var i = history.length - 1; i >= 0; i--) {
+                if (history[i].topicId) {
+                    var t = getTopic(history[i].topicId);
+                    if (t) return t;
+                }
+            }
+            return null;
+        }
+        /* Count informative words in a query (stopwords removed). A bare
+           follow-up like "what are the challenges?" leaves one content word
+           and is therefore safe to bind to the previous topic. */
+        function contentWords(q) {
+            return _tokens(q).filter(function (w) { return w.length > 2; });
+        }
+        function referencesPrevious(q) {
+            var s = String(q || '').toLowerCase();
+            var pronoun = /(^|\s)(it|its|it's|this|that|these|those|they|them|their|the same|the above|previous|earlier)(\s|$|[?.!,;:])/.test(s);
+            // A pure intent command with no topic noun ("background",
+            // "challenges", "timeline") also reads as a follow-up on the
+            // current thread when there is one.
+            var pureIntent = contentWords(q).length === 0 || /^(background|context|history|timeline|challenges|criticism|solutions|way forward|pros and cons|consequences|implications|stakeholders|essay|syllabus|sources|one line|definition|eli5|why)\b/.test(s);
+            if (!pronoun && !pureIntent) return false;
+            // Never hijack an explicit comparison.
+            if (/\b(vs\.?|versus|compare)\b/.test(s)) return false;
+            return contentWords(q).length <= 2;
+        }
+        function followUps(intentName, topic) {
+            if (!topic) return [
+                { label: 'Explain the top topic', q: 'Explain the most important topic' },
+                { label: 'Give me 5 Prelims MCQs', q: 'Give me 5 Prelims MCQs' },
+                { label: 'Compare India vs World', q: 'Compare World vs India' }
+            ];
+            var title = topic.title.length > 42 ? topic.title.slice(0, 42) + '…' : topic.title;
+            var pool = {
+                summary: [['Why does this matter?', 'Why does this matter?'], ['How does it affect India?', 'How does this affect India?'], ['Give me a Prelims MCQ', 'Give me a Prelims MCQ on this']],
+                why: [['What are the challenges?', 'What are the challenges?'], ['Show the timeline', 'Timeline'], ['One-line summary', 'One line summary']],
+                prelimsMcq: [['Ask a Mains question', 'Give me a Mains question on this'], ['Explain simply', 'Explain in simple words'], ['Show sources', 'Sources']],
+                mainsQuestion: [['Answer structure', 'Mains skeleton'], ['Interview probe', 'Interview question'], ['Explain simply', 'Explain in simple words']],
+                indiaAngle: [['Telangana angle', 'Telangana angle'], ['Global context', 'Global angle'], ['Way forward', 'What should be done?']],
+                default: [['Why does this matter?', 'Why does this matter?'], ['What are the challenges?', 'What are the challenges?'], ['One-line summary', 'One line summary']]
+            };
+            var picks = pool[intentName] || pool.default;
+            return picks.map(function (p) {
+                return { label: p[0], q: p[1] + ' — ' + title };
+            });
+        }
+        function confidenceOf(intentName, topics, q, usingMemory) {
+            if (intentName === 'help' || intentName === 'stats' || intentName === 'greeting' || intentName === 'contrastRegions' || intentName === 'mostImportant') return 1;
+            if (usingMemory) return 0.9;
+            if (!topics || !topics.length) return 0.05;
+            var hits = SI_SEARCH.query(q, { limit: 1 });
+            if (!hits.length) return 0.2;
+            return Math.max(0.35, Math.min(0.99, 0.35 + hits[0].score / 22));
+        }
+        function record(q, intentName, topic) {
+            history.push({ q: q, intent: intentName, topicId: topic ? topic.id : null, at: Date.now() });
+            if (history.length > MAX_HISTORY) history.shift();
+        }
+        function cacheGet(key) {
+            if (cache.map[key]) return cache.map[key];
+            return null;
+        }
+        function cachePut(key, val) {
+            cache.map[key] = val;
+            cache.order.push(key);
+            if (cache.order.length > cache.max) delete cache.map[cache.order.shift()];
+        }
+
+        function answer(q, opts) {
+            opts = opts || {};
+            var t0 = Date.now();
+            q = String(q == null ? '' : q).trim();
+
             if (allTopics().length === 0) {
-                return { html: '<h3>No content yet</h3><p>The library is empty. Please check back once today\'s current affairs are collected.</p>' };
+                return {
+                    html: '<h3>No content yet</h3><p>The library is empty. Please check back once today\'s current affairs are collected.</p>',
+                    intent: 'empty', topic: null, topics: [], confidence: 0, cached: false, ms: 0, followUps: []
+                };
+            }
+            if (!q) {
+                return { html: notFound(q).html, intent: 'empty', topic: null, topics: [], confidence: 0, cached: false, ms: 0, followUps: followUps('default', null) };
             }
 
             var intent = matchIntent(q);
             var params = extractParams(q);
 
-            if (intent.handler === 'help') return { html: H.help() };
-            if (intent.handler === 'stats') return { html: H.stats() };
-            if (intent.handler === 'contrastRegions') return { html: H.contrastRegions() };
-            if (intent.handler === 'mostImportant') return { html: H.mostImportant() };
-
-            var topics = selectTopics(intent, params);
-            if (!topics.length) return notFound(q);
-
-            var ctx = { topic: topics[0], topics: topics, params: params, q: q };
-            var html;
-            try {
-                html = H[intent.handler](ctx);
-            } catch (e) {
-                console.error('[Tutor] handler failed:', intent.name, e);
-                html = '<p>The tutor hit an error building this answer. Try rephrasing.</p>';
+            /* ---- Fast paths that don't need topic retrieval ---- */
+            var fast = null;
+            var fastTopic = null;
+            if (intent.handler === 'help') fast = H.help();
+            else if (intent.handler === 'stats') fast = H.stats();
+            else if (intent.handler === 'contrastRegions') fast = H.contrastRegions();
+            else if (intent.handler === 'greeting') fast = H.greeting();
+            else if (intent.handler === 'list') fast = null; // list needs topic selection
+            else if (intent.handler === 'mostImportant') {
+                fast = H.mostImportant();
+                // Record which topic was shown so follow-ups ("its challenges?")
+                // can resolve against it instead of losing the thread.
+                fastTopic = rankedTopics()[0] || null;
             }
-            return { html: html + sourceFooter(ctx.topic) };
+            if (fast !== null) {
+                record(q, intent.name, fastTopic);
+                var fastRes = {
+                    html: fast, intent: intent.name,
+                    topic: fastTopic ? { id: fastTopic.id, title: fastTopic.title } : null,
+                    topics: fastTopic ? [{ id: fastTopic.id, title: fastTopic.title }] : [],
+                    confidence: confidenceOf(intent.name, fastTopic ? [fastTopic] : [], q, false), cached: false, ms: Date.now() - t0,
+                    followUps: followUps(intent.name, fastTopic)
+                };
+                return fastRes;
+            }
+
+            /* ---- Conversation memory: resolve "it/this/those" ---- */
+            var prev = lastTopic();
+            var usingMemory = !!(prev && referencesPrevious(q) && !opts.noMemory);
+            var memKey = usingMemory ? prev.id : '';
+
+            var cacheKey = corpusSig() + '|' + q.toLowerCase() + '|' + intent.name + '|' + memKey + '|' + (params.region || '') + '|' + (params.paper || '');
+            var hit = cacheGet(cacheKey);
+            if (hit && !opts.noCache) {
+                record(q, hit.intent, hit.topic);
+                var copy = Object.assign({}, hit);
+                copy.cached = true;
+                copy.ms = Date.now() - t0;
+                return copy;
+            }
+
+            var topics;
+            if (usingMemory) {
+                // Bind the follow-up to the topic the conversation is about.
+                topics = [prev];
+            } else {
+                topics = selectTopics(intent, params);
+            }
+
+            var result;
+            if (!topics.length) {
+                result = notFound(q);
+                result.followUps = followUps('default', null);
+                result.confidence = confidenceOf(intent.name, [], q, false);
+            } else {
+                var ctx = { topic: topics[0], topics: topics, params: params, q: q };
+                var html;
+                try {
+                    html = H[intent.handler](ctx);
+                } catch (e) {
+                    console.error('[Tutor] handler failed:', intent.name, e);
+                    html = '<p>The tutor hit an error building this answer. Try rephrasing.</p>';
+                }
+                // Extra grounding footer for memory-resolved follow-ups.
+                var memNote = usingMemory
+                    ? '<p class="fine" style="margin-top:8px;">Answering about <strong>' + esc(truncate(prev.title, 70)) + '</strong> from your previous question.</p>'
+                    : '';
+                result = {
+                    html: memNote + html + sourceFooter(ctx.topic),
+                    intent: intent.name,
+                    topic: topics[0] ? { id: topics[0].id, title: topics[0].title } : null,
+                    topics: topics.map(function (t) { return { id: t.id, title: t.title }; }),
+                    confidence: confidenceOf(intent.name, topics, q, usingMemory),
+                    cached: false,
+                    ms: Date.now() - t0,
+                    followUps: followUps(intent.name, topics[0])
+                };
+            }
+
+            result.intent = result.intent || intent.name;
+            result.topic = result.topic || (topics[0] ? { id: topics[0].id, title: topics[0].title } : null);
+            result.topics = result.topics || [];
+            result.ms = Date.now() - t0;
+            cachePut(cacheKey, result);
+            record(q, result.intent, result.topic ? getTopic(result.topic.id) : null);
+            return result;
         }
-    };
+
+        return {
+            answer: answer,
+            history: function () { return history.slice(); },
+            reset: function () { history = []; cache = { map: {}, order: [], max: 50 }; },
+            lastTopic: lastTopic
+        };
+    })();
 
     var SI_REVISION = {
         render: function (root) {
@@ -1912,6 +3192,11 @@
                     '<p class="eyebrow" id="todayLabel"></p>' +
                     '<h1>' + (activeTime === 'daily' ? 'Daily' : activeTime === 'weekly' ? 'Weekly' : 'All-Time') + ' Overview</h1>' +
                     '<p class="lede">Your world. Your nation. Your state. Your preparation.</p>' +
+                    (function () {
+                        var s = SI_STORE.streak();
+                        if (!s) return '';
+                        return '<a class="streak-pill" href="/progress" title="Open your progress">🔥 ' + s + '-day streak</a>';
+                    })() +
                     '<div class="stat-row">' +
                     '<div class="stat"><strong>' + String(byRegion('world')).padStart(2, '0') + '</strong><span>World topics</span></div>' +
                     '<div class="stat"><strong>' + String(byRegion('india')).padStart(2, '0') + '</strong><span>India topics</span></div>' +
@@ -1925,7 +3210,7 @@
                     (tod ? '<a class="tod" href="/article/' + encodeURIComponent(tod.id) + '">' +
                         '<img src="' + esc(topicImage(tod)) + '" alt="" onerror="this.onerror=null; this.src=\'' + getFallbackImage(tod.region, tod.id) + '\'">' +
                         '<div><div class="chips">' + chips(tod) + '</div>' +
-                        '<h3>' + esc(tod.title) + '</h3><p>' + esc(stripHtml(tod.whyItMatters || tod.summary)) + '</p>' +
+                        '<h3>' + esc(tod.title) + '</h3>' + summaryPointsHTML(tod) +
                         '<span class="link">Open complete research →</span></div></a>' : '<p class="fine">No topics yet.</p>') +
                     '</div>' +
                     '<div class="panel"><div class="panel-head"><h2>Preparation plan</h2></div>' +
@@ -1988,7 +3273,7 @@
                 (tod ? '<a class="tod" href="/article/' + encodeURIComponent(tod.id) + '">' +
                     '<img src="' + esc(topicImage(tod)) + '" alt="" onerror="this.onerror=null; this.src=\'' + getFallbackImage(tod.region, tod.id) + '\'">' +
                     '<div><div class="chips">' + chips(tod) + '</div>' +
-                    '<h3>' + esc(tod.title) + '</h3><p>' + esc(tod.whyItMatters || tod.summary) + '</p>' +
+                    '<h3>' + esc(tod.title) + '</h3>' + summaryPointsHTML(tod) +
                     '<span class="link">Open complete research →</span></div></a>' : '<p class="fine">No topics yet.</p>') +
                 '</div>' +
                 '<div class="panel"><div class="panel-head"><h2>Weekly preparation plan</h2></div>' +
@@ -2118,7 +3403,7 @@
                 '</div></section>' +
                 '<section class="panel"><div class="panel-head"><h2>Part C — Topic of the day, in depth</h2></div>' +
                 (tod ? '<h3>' + esc(tod.title) + '</h3><div class="chips">' + chips(tod) + '</div>' +
-                    '<p>' + esc(tod.sections && tod.sections.event || tod.summary) + '</p>' +
+                    summaryPointsHTML(tod) +
                     '<p class="fine">' + esc(tod.sections && tod.sections.india || '') + '</p>' +
                     '<a class="btn" href="/article/' + encodeURIComponent(tod.id) + '">Read the full research page</a>'
                     : '<p class="fine">No topic available.</p>') +
@@ -2164,7 +3449,8 @@
 
         'ai-tutor': function (main) {
             main.innerHTML =
-                '<header class="page-head" style="margin-bottom: 20px;"><p class="eyebrow">UPSC-focused learning assistant</p><h1>Sanjana AI Tutor</h1></header>' +
+                '<header class="page-head" style="margin-bottom: 20px;"><p class="eyebrow">UPSC-focused learning assistant</p><h1>Sanjana AI Tutor</h1>' +
+                '<p class="lede">Grounded in this week\'s library — ask, follow up, and drill into any topic.</p></header>' +
                 '<div class="chat-shell">' +
                 '<div class="chat-log" id="chatLog" aria-live="polite"></div>' +
                 '<div class="chat-input-wrapper">' +
@@ -2200,16 +3486,71 @@
             add('<p>Hello! I am Sanjana AI. Ask me about any topic in today\'s library — I will point you to the summary, the UPSC relevance, and the original sources.</p>', 'bot');
 
             var presets = ['Explain today\'s most important topic', 'How does this affect India?', 'Give me 5 Prelims MCQs', 'Ask me a difficult Mains question', 'What is the syllabus connection?'];
-            sug.innerHTML = presets.map(function (p) { return '<button class="chip chip-btn" type="button">' + esc(p) + '</button>'; }).join('');
+            function renderPresets(list) {
+                sug.innerHTML = list.map(function (p) { return '<button class="chip chip-btn" type="button">' + esc(p.label || p) + '</button>'; }).join('');
+            }
+            renderPresets(presets);
             sug.addEventListener('click', function (e) {
                 var b = e.target.closest('button'); if (!b) return;
                 input.value = b.textContent; form.requestSubmit();
             });
-            form.addEventListener('submit', function (e) {
-                e.preventDefault();
-                var q = input.value.trim(); if (!q) return;
 
-                // Limit guests to 3 questions
+            /* Typewriter renderer.
+               The tutor returns fully-formed HTML, which we can't stream token
+               by token without re-parsing tags. Instead we reveal the answer
+               one text node at a time (tree-walk), which gives the same
+               progressive "streaming" feel while preserving markup, links and
+               lists. A blinking caret rides along and is removed at the end. */
+            function streamHTML(target, html, done) {
+                var holder = document.createElement('div');
+                holder.innerHTML = html;
+                var nodes = [];
+                (function walk(el) {
+                    Array.prototype.slice.call(el.childNodes).forEach(function (n) {
+                        if (n.nodeType === 3) nodes.push(n);
+                        else if (n.nodeType === 1) walk(n);
+                    });
+                })(holder);
+                nodes.forEach(function (n) {
+                    n._full = n.nodeValue;
+                    n.nodeValue = '';
+                });
+                var caret = document.createElement('span');
+                caret.className = 'stream-caret';
+                target.innerHTML = '';
+                target.appendChild(holder);
+                target.appendChild(caret);
+
+                var idx = 0;
+                function step() {
+                    if (idx >= nodes.length) {
+                        caret.remove();
+                        if (done) done();
+                        return;
+                    }
+                    var node = nodes[idx];
+                    var full = node._full;
+                    // Reveal in small chunks so total time stays ~0.9s.
+                    var chunk = Math.max(2, Math.ceil(full.length / 14));
+                    var pos = 0;
+                    (function tick() {
+                        pos = Math.min(full.length, pos + chunk);
+                        node.nodeValue = full.slice(0, pos);
+                        log.scrollTop = log.scrollHeight;
+                        if (pos < full.length) {
+                            setTimeout(tick, 18);
+                        } else {
+                            idx++;
+                            setTimeout(step, 8);
+                        }
+                    })();
+                }
+                step();
+                return caret;
+            }
+
+            function ask(q) {
+                if (!q) return;
                 if (!SI_AUTH.user && _getGuestCount('tutor') >= 3) {
                     _requireLogin('ask more questions');
                     return;
@@ -2219,18 +3560,61 @@
                 add('<p class="you">' + esc(q) + '</p>', 'user');
                 input.value = '';
 
-                // ChatGPT-style Thinking Effect
                 var pending = add(
-                    '<div class="thinking-dots"><span></span><span></span><span></span></div>',
-                    'bot'
+                    '<div class="thinking-dots"><span></span><span></span><span></span></div>', 'bot'
                 );
+                var content = pending.querySelector('.msg-content');
 
                 setTimeout(function () {
-                    var answerHTML = SI_TUTOR.answer(q).html;
-                    // We replace the inner content of .msg-content to keep the avatar
-                    pending.querySelector('.msg-content').innerHTML = answerHTML;
-                    log.scrollTop = log.scrollHeight;
-                }, 600);
+                    var res;
+                    try {
+                        res = SI_TUTOR.answer(q);
+                    } catch (e) {
+                        console.error('[Tutor] answer failed:', e);
+                        content.innerHTML = '<p>I could not build an answer just now. Please try again.</p>';
+                        return;
+                    }
+
+                    // Streaming reveal
+                    streamHTML(content, res.html, function () {
+                        // Confidence chip + follow-up suggestions
+                        var conf = typeof res.confidence === 'number' ? Math.round(res.confidence * 100) : null;
+                        var meta = document.createElement('div');
+                        meta.className = 'msg-meta';
+                        meta.style.cssText = 'margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;';
+                        if (conf !== null) {
+                            meta.innerHTML = '<span class="chip" title="How strongly this answer is grounded in retrieved topics">' +
+                                (conf >= 70 ? '● High confidence' : conf >= 40 ? '◐ Medium confidence' : '○ Low confidence') +
+                                '</span>' + (res.cached ? '<span class="chip">⚡ cached</span>' : '');
+                        }
+                        content.appendChild(meta);
+
+                        if (res.followUps && res.followUps.length) {
+                            var fu = document.createElement('div');
+                            fu.className = 'msg-followups';
+                            fu.style.cssText = 'margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;';
+                            fu.innerHTML = res.followUps.map(function (f) {
+                                return '<button class="chip chip-btn" type="button" data-follow="' + esc(f.q) + '">' + esc(f.label) + '</button>';
+                            }).join('');
+                            fu.addEventListener('click', function (e) {
+                                var b = e.target.closest('[data-follow]');
+                                if (b) ask(b.getAttribute('data-follow'));
+                            });
+                            content.appendChild(fu);
+                        }
+                        log.scrollTop = log.scrollHeight;
+                    });
+                }, 500);
+            }
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                ask(input.value.trim());
+            });
+
+            // Keyboard shortcut: Enter submits, Shift+Enter newline (no textarea here)
+            input.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') input.blur();
             });
         },
 
@@ -2435,26 +3819,81 @@
                     state.i++; state.answered = false;
                     if (state.i < state.list.length) render(); else finish();
                 });
+
+                /* Keyboard: A–D or 1–4 selects an option, Enter/→ advances. */
+                if (window._quizKeyHandler) document.removeEventListener('keydown', window._quizKeyHandler);
+                window._quizKeyHandler = function (e) {
+                    // Ignore if the quiz stage is gone (route change) or hidden.
+                    if (!state || !document.body.contains(stage) || stage.style.display === 'none') return;
+                    var tag = (e.target && e.target.tagName) || '';
+                    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+                    var key = e.key.toLowerCase();
+                    var idx = -1;
+                    if (key >= 'a' && key <= 'd') idx = key.charCodeAt(0) - 97;
+                    else if (key >= '1' && key <= '4') idx = Number(key) - 1;
+                    if (idx > -1 && !state.answered) {
+                        var btn = stage.querySelector('.option[data-idx="' + idx + '"]');
+                        if (btn) { btn.click(); e.preventDefault(); }
+                    } else if ((key === 'enter' || key === 'arrowright') && state.answered) {
+                        var nx = $('#nextQ', stage);
+                        if (nx && !nx.disabled) { nx.click(); e.preventDefault(); }
+                    }
+                };
+                document.addEventListener('keydown', window._quizKeyHandler);
             }
 
             function finish() {
                 var total = state.list.length;
-                var pct = Math.round((state.score / total) * 100);
+                var pct = total ? Math.round((state.score / total) * 100) : 0;
                 SI_STORE.saveQuiz({ at: Date.now(), score: state.score, total: total, answers: state.answers });
                 stage.style.display = 'none';
-                result.innerHTML = '<div class="panel score-panel"><h2>' + state.score + ' / ' + total + ' correct — ' + pct + '%</h2>' +
+
+                var tier = pct >= 80 ? { cls: 'tier-great', label: 'Excellent', emoji: '🏆' }
+                    : pct >= 60 ? { cls: 'tier-good', label: 'Good', emoji: '👍' }
+                        : pct >= 40 ? { cls: 'tier-retry', label: 'Keep practising', emoji: '📘' }
+                            : { cls: 'tier-low', label: 'Needs revision', emoji: '🔁' };
+
+                // Per-question review, joining the saved answers back to the bank.
+                var reviewHTML = state.answers.map(function (a, i) {
+                    var q = state.list[i];
+                    if (!q) return '';
+                    var yourOpt = q.options[a.pick] != null ? q.options[a.pick] : '—';
+                    var rightOpt = q.options[q.answer] != null ? q.options[q.answer] : '—';
+                    return '<div class="quiz-summary-item ' + (a.correct ? 'ok' : 'bad') + '">' +
+                        '<div><strong>' + (i + 1) + '. ' + esc(truncate(stripHtml(q.question), 110)) + '</strong>' +
+                        '<span>' + (a.correct ? 'You answered: ' : 'You chose: ') + esc(yourOpt) +
+                        (a.correct ? '' : ' · Correct: ' + esc(rightOpt)) + '</span>' +
+                        (!a.correct && q.explanation ? '<span>' + esc(q.explanation) + '</span>' : '') +
+                        '</div></div>';
+                }).join('');
+
+                result.innerHTML = '<div class="panel score-panel">' +
+                    '<div class="result-tier ' + tier.cls + '">' + tier.emoji + ' ' + tier.label + '</div>' +
+                    '<h2>' + state.score + ' / ' + total + ' correct — ' + pct + '%</h2>' +
                     '<div class="bar"><span style="width:' + pct + '%"></span></div>' +
                     '<p class="fine">Wrong answers were added to your revision list.</p>' +
+                    (reviewHTML ? '<details class="review-details" style="margin:12px 0;"><summary class="btn btn-sm" style="display:inline-flex;cursor:pointer;">Review all ' + total + ' answers</summary>' +
+                        '<div class="quiz-summary-list">' + reviewHTML + '</div></details>' : '') +
                     '<div class="row-actions"><a class="btn" href="/revision">Review missed questions</a>' +
                     '<button class="btn btn-primary" id="againBtn" type="button">Start Over</button></div></div>';
+
+                if (pct >= 70) confettiBurst(1500);
+
                 $('#againBtn', result).addEventListener('click', function () {
+                    /* Reset cleanly back to the filter step. Clearing the
+                       fetched pool is intentional; also restore the fetch
+                       panel's message and the count selector so a second run
+                       behaves exactly like the first. */
                     filterPanel.style.display = 'block';
                     fetchResults.style.display = 'none';
-                    $('#fetchMsg', main).textContent = 'Found 0 questions';
-                    $('#quizTopicFilter', main).innerHTML = '<option value="">All Fetched Topics</option>';
+                    $('#fetchMsg', main).innerHTML = 'Found 0 questions';
+                    var tf = $('#quizTopicFilter', main);
+                    if (tf) tf.innerHTML = '<option value="">All Fetched Topics</option>';
                     stage.innerHTML = '';
+                    stage.style.display = 'none';
                     result.innerHTML = '';
                     fetchedQuestions = [];
+                    state = null;
                 });
             }
         },
@@ -2645,7 +4084,7 @@
                             : '<p class="fine">Topic no longer available</p>';
                         return '<div class="panel note-row">' + heading +
                             '<textarea data-note="' + esc(id) + '" rows="4">' + esc(notes[id].text) + '</textarea>' +
-                            '<p class="fine">Last saved ' + fmtDate(new Date(notes[id].at).toISOString()) + '</p>' +
+                            '<p class="fine">Last saved ' + fmtFromMs(notes[id].at) + '</p>' +
                             '<button class="btn btn-sm danger" data-del-note="' + esc(id) + '" type="button">Delete note</button></div>';
                     }).join('') || '<p class="fine">No notes yet.</p>';
                     $$('textarea[data-note]', body).forEach(function (ta) {
@@ -2732,6 +4171,14 @@
                 return '<div class="progress-row"><span>' + regionLabel(r) + '</span><div class="bar"><span style="width:' + p + '%"></span></div><span class="fine">' + done + '/' + all.length + '</span></div>';
             }
 
+            var streak = SI_STORE.streak();
+            var bestStreak = SI_STORE.bestStreak();
+            var streakMsg = streak === 0
+                ? 'Read one topic today to start a new streak.'
+                : streak === 1 ? 'Day one. Come back tomorrow to build the habit.'
+                    : 'Keep going — you are ' + streak + ' days in a row.';
+            var streakNote = bestStreak > streak ? ' Personal best: ' + bestStreak + ' days.' : '';
+
             main.innerHTML =
                 '<header class="page-head"><p class="eyebrow">Study and practice history</p><h1>Progress</h1>' +
                 '<p class="lede">A private record of what you have read and practised, synced to your account.</p></header>' +
@@ -2741,13 +4188,24 @@
                 '<div class="stat"><strong>' + (quiz.best || 0) + '</strong><span>best quiz score</span></div>' +
                 '<div class="stat"><strong>' + days.length + '</strong><span>active days</span></div>' +
                 '</div>' +
+                '<div class="panel"><div class="panel-head"><h2>Study streak</h2><span class="chip">' + (streak > 0 ? '🔥 active' : 'not started') + '</span></div>' +
+                '<div class="streak-card">' +
+                '<div class="streak-flame' + (streak > 0 ? '' : ' cold') + '" aria-hidden="true">' + (streak > 0 ? '🔥' : '📖') + '</div>' +
+                '<div class="streak-copy"><div class="streak-num">' + streak + '<span class="fine" style="font-size:.8rem;font-weight:600;"> day' + (streak === 1 ? '' : 's') + '</span></div>' +
+                '<p>' + esc(streakMsg + streakNote) + '</p></div>' +
+                '</div>' +
+                '</div>' +
+                '<div class="panel"><div class="panel-head"><h2>Activity</h2><span class="chip">last 26 weeks</span></div>' +
+                activityHeatmap(days, 26) +
+                '<p class="fine" style="margin-top:12px;">' + (SI_AUTH.user ? 'Synced to your account.' : 'Stored on this device — log in to sync across devices.') + '</p>' +
+                '</div>' +
                 '<div class="panel"><h2>Library coverage</h2>' +
                 '<div class="progress-row"><span>Overall</span><div class="bar"><span style="width:' + pct + '%"></span></div><span class="fine">' + pct + '%</span></div>' +
                 regionBar('world') + regionBar('india') + regionBar('telangana') +
                 '</div>' +
                 '<div class="panel"><h2>Recent quiz attempts</h2>' +
                 ((quiz.attempts || []).slice(-8).reverse().map(function (a) {
-                    return '<div class="attempt"><span>' + fmtDate(new Date(a.at).toISOString()) + '</span><strong>' + a.score + '/' + a.total + '</strong></div>';
+                    return '<div class="attempt"><span>' + fmtFromMs(a.at) + '</span><strong>' + (a.score == null ? 0 : a.score) + '/' + (a.total == null ? '—' : a.total) + '</strong></div>';
                 }).join('') || '<p class="fine">No attempts yet.</p>') +
                 '</div>' +
                 '<div class="panel"><h2>Needs another review</h2>' +
@@ -2755,6 +4213,40 @@
                 '</div>';
         }
     };
+
+    /* Build a GitHub-style contribution grid for the last `weeks` weeks.
+       Returns HTML: 7 rows (Mon–Sun) × N columns, oldest first. */
+    function activityHeatmap(days, weeks) {
+        weeks = weeks || 26;
+        var active = {};
+        (days || []).forEach(function (d) {
+            var ms = _dayMs(d);
+            if (!isNaN(ms)) active[d] = 1;
+        });
+        var oneDay = 86400000;
+        var today = new Date();
+        // Align to local midnight without timezone drift.
+        var todayMs = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate());
+        var dow = new Date(todayMs).getUTCDay(); // 0=Sun..6=Sat
+        var daysSinceMonday = (dow + 6) % 7;     // Monday-first grid
+        var startMs = todayMs - (daysSinceMonday + (weeks - 1) * 7) * oneDay;
+
+        var cells = '';
+        for (var col = 0; col < weeks; col++) {
+            for (var row = 0; row < 7; row++) {
+                var ms = startMs + (col * 7 + row) * oneDay;
+                var d = new Date(ms);
+                var key = d.getUTCFullYear() + '-' + String(d.getUTCMonth() + 1).padStart(2, '0') + '-' + String(d.getUTCDate()).padStart(2, '0');
+                var isToday = key === getTodayLocal();
+                cells += '<span class="heat-cell' + (isToday ? ' today' : '') + '" data-level="' + (active[key] ? 3 : 0) + '" title="' + key + (active[key] ? ' — studied' : ' — no activity') + '"></span>';
+            }
+        }
+        return '<div class="heatmap" role="img" aria-label="Study activity over the last ' + weeks + ' weeks">' + cells + '</div>' +
+            '<div class="heat-legend"><span>Less</span>' +
+            '<span class="heat-cell" data-level="0"></span><span class="heat-cell" data-level="1"></span>' +
+            '<span class="heat-cell" data-level="2"></span><span class="heat-cell" data-level="3"></span>' +
+            '<span class="heat-cell" data-level="4"></span><span>More</span></div>';
+    }
 
     /* ============================================================
        11. Shell wiring + router + boot
@@ -2777,7 +4269,7 @@
         // Handle /article/slug-name (Must be exactly 2 parts)
         if (page === 'article') {
             if (parts.length !== 2) return { page: 'invalid_404', params: {} };
-            params.id = decodeURIComponent(parts[1]);
+            params.id = safeDecode(parts[1]);
         } else {
             // All other pages must be exactly 1 part (e.g., just /dashboard)
             if (parts.length > 1) return { page: 'invalid_404', params: {} };
@@ -2789,7 +4281,7 @@
             var query = window.location.search.slice(qIdx + 1);
             query.split('&').filter(Boolean).forEach(function (pair) {
                 var kv = pair.split('=');
-                params[decodeURIComponent(kv[0])] = decodeURIComponent(kv[1] || '');
+                params[safeDecode(kv[0])] = safeDecode((kv[1] || '').replace(/\+/g, ' '));
             });
         }
 
@@ -2810,6 +4302,23 @@
         var r = parsePath();
         var page = r.page;
         var main = $('#main');
+
+        /* Stop read-aloud when leaving an article (or switching articles). */
+        if (SI_SPEECH.state.speaking) {
+            var sameArticle = page === 'article' && SI_SPEECH.state.topicId === r.params.id;
+            if (!sameArticle) SI_SPEECH.hardStop();
+        } else if (page !== 'article') {
+            // Clear any stale sentence cache when leaving articles entirely.
+            if (SI_SPEECH.state.sentences.length) SI_SPEECH.hardStop();
+        }
+        if (page === 'article' && r.params && r.params.id) SI_SPEECH.state.topicId = r.params.id;
+
+        /* Drop the quiz keyboard handler when navigating away from Prelims. */
+        if (window._quizKeyHandler && page !== 'prelims') {
+            document.removeEventListener('keydown', window._quizKeyHandler);
+            window._quizKeyHandler = null;
+        }
+
         if (!Pages[page]) {
             markActive('');
             document.title = 'Page Not Found · SanjanaIAS';
@@ -2856,11 +4365,22 @@
         }, false);
 
         /* Theme toggle */
+        function syncThemeMeta() {
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', isDark ? '#0b1121' : '#1e40af');
+            var btn = $('#themeToggle');
+            if (btn) btn.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+            var pop = $('#popupDarkMode');
+            if (pop) pop.textContent = isDark ? 'Light Mode' : 'Dark Mode';
+        }
         $('#themeToggle').addEventListener('click', function () {
             var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
             document.documentElement.setAttribute('data-theme', next);
-            try { localStorage.setItem('sanjana.theme', next); } catch (e) { }
+            lsSet('sanjana.theme', next);
+            syncThemeMeta();
         });
+        syncThemeMeta();
 
         /* Eye Protection Toggle */
         var eyeBtn = $('#eyeToggle');
@@ -2868,10 +4388,12 @@
             eyeBtn.addEventListener('click', function () {
                 var isActive = document.documentElement.classList.toggle('eye-care-active');
                 this.classList.toggle('active', isActive);
-                try { localStorage.setItem('sanjana.eyecare', isActive); } catch (e) { }
+                this.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+                lsSet('sanjana.eyecare', isActive);
             });
-            if (localStorage.getItem('sanjana.eyecare') === 'true') {
+            if (lsGet('sanjana.eyecare', '') === 'true') {
                 eyeBtn.classList.add('active');
+                eyeBtn.setAttribute('aria-pressed', 'true');
             }
         }
 
@@ -2880,32 +4402,37 @@
             var hour = new Date().getHours();
             var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
             var isEyeCare = document.documentElement.classList.contains('eye-care-active');
-            var popupShown = localStorage.getItem('sanjana.night_popup_shown');
+            var popupShown = lsGet('sanjana.night_popup_shown', '');
             var popup = $('#premiumPopup');
+            if (!popup) return;
 
             // If it's between 7 PM and 6 AM, and they are not in dark/warm mode, and haven't seen the popup today
-            if ((hour >= 19 || hour < 6) && !isDark && !isEyeCare && popupShown !== new Date().toDateString() && popup) {
+            if ((hour >= 19 || hour < 6) && !isDark && !isEyeCare && popupShown !== new Date().toDateString()) {
                 popup.classList.add('show');
 
-                $('#popupDarkMode').onclick = function () {
+                var closePopup = function () {
+                    popup.classList.remove('show');
+                    lsSet('sanjana.night_popup_shown', new Date().toDateString());
+                };
+
+                var pd = $('#popupDarkMode');
+                if (pd) pd.onclick = function () {
                     document.documentElement.setAttribute('data-theme', 'dark');
-                    localStorage.setItem('sanjana.theme', 'dark');
-                    popup.classList.remove('show');
-                    localStorage.setItem('sanjana.night_popup_shown', new Date().toDateString());
+                    lsSet('sanjana.theme', 'dark');
+                    syncThemeMeta();
+                    closePopup();
                 };
 
-                $('#popupEyeCare').onclick = function () {
+                var pe = $('#popupEyeCare');
+                if (pe) pe.onclick = function () {
                     document.documentElement.classList.add('eye-care-active');
-                    localStorage.setItem('sanjana.eyecare', 'true');
-                    $('#eyeToggle').classList.add('active');
-                    popup.classList.remove('show');
-                    localStorage.setItem('sanjana.night_popup_shown', new Date().toDateString());
+                    lsSet('sanjana.eyecare', 'true');
+                    if (eyeBtn) { eyeBtn.classList.add('active'); eyeBtn.setAttribute('aria-pressed', 'true'); }
+                    closePopup();
                 };
 
-                $('#popupClose').onclick = function () {
-                    popup.classList.remove('show');
-                    localStorage.setItem('sanjana.night_popup_shown', new Date().toDateString());
-                };
+                var pc = $('#popupClose');
+                if (pc) pc.onclick = closePopup;
             }
         }, 3000); // Triggers 3 seconds after page load
 
@@ -2927,24 +4454,153 @@
             }
         });
 
-        /* Search overlay */
+        /* Search overlay — now a full command palette:
+           - jump to any page
+           - run app actions (toggle theme, open tutor, take quiz)
+           - search the library with the semantic engine
+           - full keyboard nav (↑ ↓ Enter Esc) */
         var overlay = $('#overlay');
         var input = $('#overlayInput');
         var results = $('#overlayResults');
         var region = '';
+        var activeIndex = -1;
+        var items = [];   // flattened selectable rows for keyboard nav
+
+        var PAGES_QUICK = [
+            { page: 'dashboard', label: 'Overview', hint: 'Daily current affairs dashboard', ico: '▦' },
+            { page: 'briefing', label: 'Daily Briefing', hint: 'Today\'s ranked brief', ico: '☰' },
+            { page: 'world', label: 'World News', hint: 'International affairs', ico: '🌐' },
+            { page: 'india', label: 'India News', hint: 'National affairs', ico: '★' },
+            { page: 'telangana', label: 'Telangana News', hint: 'State affairs', ico: '📍' },
+            { page: 'subjects', label: 'Subjects', hint: 'Browse by GS subject', ico: '📚' },
+            { page: 'syllabus', label: 'Syllabus Explorer', hint: 'Map syllabus to topics', ico: '✦' },
+            { page: 'ai-tutor', label: 'Sanjana AI Tutor', hint: 'Ask questions about the news', ico: '✧' },
+            { page: 'prelims', label: 'Prelims Practice', hint: 'MCQ quiz', ico: '◉' },
+            { page: 'mains', label: 'Mains Practice', hint: 'Answer writing', ico: '✎' },
+            { page: 'revision', label: 'Revision', hint: 'Missed questions and reading history', ico: '↻' },
+            { page: 'progress', label: 'Progress', hint: 'Streak, heatmap, coverage', ico: '📈' },
+            { page: 'library', label: 'My Library', hint: 'Bookmarks, notes, drafts', ico: '🔖' }
+        ];
+
+        function isDark() { return document.documentElement.getAttribute('data-theme') === 'dark'; }
+        var ACTIONS = [
+            { label: 'Toggle dark mode', hint: 'Switch light/dark theme', ico: '◐', run: function () { $('#themeToggle').click(); } },
+            { label: 'Toggle eye protection', hint: 'Warm reading mode', ico: '◑', run: function () { var b = $('#eyeToggle'); if (b) b.click(); } },
+            { label: 'Ask Sanjana AI about the news', hint: 'Open the AI tutor', ico: '✧', run: function () { go('/ai-tutor'); } },
+            { label: 'Take a Prelims quiz', hint: 'Today\'s MCQs', ico: '◉', run: function () { go('/prelims'); } },
+            { label: 'Write a Mains answer', hint: 'Practice answer writing', ico: '✎', run: function () { go('/mains'); } },
+            { label: 'View my progress', hint: 'Streak and activity heatmap', ico: '📈', run: function () { go('/progress'); } }
+        ];
+
+        function go(href) {
+            closeSearch();
+            if (href.charAt(0) === '/') {
+                window.history.pushState({}, '', href);
+                route();
+            }
+        }
+
+        function rowHTML(ico, title, sub, href, kbd) {
+            return '<a class="cmdk-row" href="' + esc(href || '#') + '">' +
+                '<span class="cmdk-ico" aria-hidden="true">' + ico + '</span>' +
+                '<span class="cmdk-text"><strong>' + esc(title) + '</strong><span>' + esc(sub) + '</span></span>' +
+                (kbd ? '<kbd>' + esc(kbd) + '</kbd>' : '') +
+                '</a>';
+        }
 
         function renderResults() {
             var q = input.value.trim();
-            if (!q) { results.innerHTML = '<p class="res-empty">Start typing to search the SanjanaIAS library.</p>'; return; }
+            var ql = q.toLowerCase();
+            items = [];
+            var html = '';
+
+            if (!q) {
+                // No query: show quick pages + actions.
+                html += '<div class="cmdk-section">Jump to</div>';
+                PAGES_QUICK.slice(0, 6).forEach(function (p) {
+                    items.push({ type: 'link', href: '/' + p.page });
+                    html += rowHTML(p.ico, p.label, p.hint, '/' + p.page);
+                });
+                html += '<div class="cmdk-section">Actions</div>';
+                ACTIONS.forEach(function (a, i) {
+                    items.push({ type: 'action', action: a });
+                    html += rowHTML(a.ico, a.label, a.hint, '#', '↵');
+                });
+                html += '<div class="cmdk-section">Try</div>' +
+                    '<p class="res-empty" style="padding:12px;text-align:left;font-size:.85rem;">Type a topic, scheme, place or question — e.g. <em>farmer protest</em>, <em>kisan</em>, <em>rbi</em>, <em>gaganyaan</em>.</p>';
+                results.innerHTML = html;
+                activeIndex = -1;
+                return;
+            }
+
+            // Match pages first
+            var pageHits = PAGES_QUICK.filter(function (p) {
+                return p.label.toLowerCase().indexOf(ql) > -1 || p.hint.toLowerCase().indexOf(ql) > -1;
+            });
+            if (pageHits.length) {
+                html += '<div class="cmdk-section">Pages</div>';
+                pageHits.forEach(function (p) {
+                    items.push({ type: 'link', href: '/' + p.page });
+                    html += rowHTML(p.ico, p.label, p.hint, '/' + p.page);
+                });
+            }
+
+            // Match actions
+            var actionHits = ACTIONS.filter(function (a) {
+                return a.label.toLowerCase().indexOf(ql) > -1 || a.hint.toLowerCase().indexOf(ql) > -1;
+            });
+            if (actionHits.length) {
+                html += '<div class="cmdk-section">Actions</div>';
+                actionHits.forEach(function (a) {
+                    items.push({ type: 'action', action: a });
+                    html += rowHTML(a.ico, a.label, a.hint, '#', '↵');
+                });
+            }
+
+            // Library results via semantic search
             var hits = SI_SEARCH.query(q, { region: region, limit: 12 });
-            results.innerHTML = hits.length ? hits.map(function (h) {
-                return '<a class="res-item" href="/article/' + encodeURIComponent(h.topic.id) + '">' +
-                    '<strong>' + esc(h.topic.title) + '</strong>' +
-                    '<span>' + esc(regionLabel(h.topic.region)) + ' · ' + esc(h.topic.category) + ' · ' + (h.topic.gsPapers || []).join(', ') + '</span></a>';
-            }).join('') : '<p class="res-empty">No match in the collected library yet. Try a broader term.</p>';
+            if (hits.length) {
+                html += '<div class="cmdk-section">Library</div>';
+                hits.forEach(function (h) {
+                    var href = '/article/' + encodeURIComponent(h.topic.id);
+                    items.push({ type: 'link', href: href });
+                    html += rowHTML('📄', h.topic.title,
+                        regionLabel(h.topic.region) + ' · ' + (h.topic.category || 'General') + ' · ' + (h.topic.gsPapers || []).join(', '),
+                        href);
+                });
+            }
+
+            if (!pageHits.length && !actionHits.length && !hits.length) {
+                html = '<p class="res-empty">No match in the collected library yet. Try a broader term, or ask the AI tutor.</p>';
+            }
+            results.innerHTML = html;
+            activeIndex = -1;
         }
-        function openSearch() { overlay.classList.add('open'); setTimeout(function () { input.focus(); }, 30); renderResults(); }
-        function closeSearch() { overlay.classList.remove('open'); }
+
+        function moveActive(delta) {
+            var rows = $$('.cmdk-row', results);
+            if (!rows.length) return;
+            activeIndex = (activeIndex + delta + rows.length) % rows.length;
+            rows.forEach(function (r, i) { r.setAttribute('aria-selected', i === activeIndex ? 'true' : 'false'); });
+            var cur = rows[activeIndex];
+            if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: 'nearest' });
+        }
+
+        function activateActive() {
+            var rows = $$('.cmdk-row', results);
+            if (activeIndex >= 0 && rows[activeIndex]) { rows[activeIndex].click(); return; }
+            if (rows.length === 1) rows[0].click();
+        }
+
+        function openSearch() {
+            overlay.classList.add('open');
+            setTimeout(function () { try { input.focus(); } catch (e) { } }, 30);
+            renderResults();
+        }
+        function closeSearch() {
+            overlay.classList.remove('open');
+            activeIndex = -1;
+        }
 
         $('#searchTrigger').addEventListener('click', openSearch);
         $('#overlayClose').addEventListener('click', closeSearch);
@@ -2956,6 +4612,16 @@
             $$('#overlayFilters button').forEach(function (x) { x.classList.toggle('active', x === b); });
             renderResults();
         });
+        input.addEventListener('keydown', function (e) {
+            if (e.key === 'ArrowDown') { e.preventDefault(); moveActive(1); }
+            else if (e.key === 'ArrowUp') { e.preventDefault(); moveActive(-1); }
+            else if (e.key === 'Enter') {
+                e.preventDefault();
+                if (items.length && activeIndex >= 0) activateActive();
+                else if (items.length && items.length === 1) activateActive();
+                else if (items.length) { activeIndex = 0; activateActive(); }
+            }
+        });
         document.addEventListener('keydown', function (e) {
             if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openSearch(); }
             if (e.key === 'Escape') {
@@ -2966,7 +4632,17 @@
             }
         });
         results.addEventListener('click', function (e) {
-            if (e.target.closest('a')) closeSearch();
+            var row = e.target.closest('.cmdk-row');
+            if (!row) return;
+            var idx = $$('.cmdk-row', results).indexOf(row);
+            var item = items[idx];
+            if (item && item.type === 'action') {
+                e.preventDefault();
+                closeSearch();
+                item.action.run();
+                return;
+            }
+            if (row.getAttribute('href') && row.getAttribute('href') !== '#') closeSearch();
         });
 
         /* Bookmark delegation */
@@ -3023,6 +4699,7 @@
                                 tags: row.tags || [],
                                 gsPapers: row.gs_papers || [],
                                 summary: row.summary,
+                                summaryPoints: row.summary_points || row.summaryPoints,
                                 whyItMatters: row.why_it_matters,
                                 image: row.image,
                                 imageCredit: row.image_credit,
@@ -3079,12 +4756,12 @@
         await _loadUserData();
         SI_AUTH.onChange(async function () {
             await _loadUserData();
-            if (SI_AUTH.user) SI_STORE.touchDay();
+            SI_STORE.touchDay();
             route();
         });
         var upd = $('#lastUpdated');
         if (upd && State.news.updated) upd.textContent = 'Updated ' + fmtRelative(State.news.updated);
-        if (SI_AUTH.user) SI_STORE.touchDay();
+        SI_STORE.touchDay();
         route();
         window.addEventListener('hashchange', route);
         document.dispatchEvent(new CustomEvent('si:ready'));
@@ -3312,9 +4989,13 @@
         SI_RELEVANCE: SI_RELEVANCE,
         SI_STORE: SI_STORE,
         SI_SEARCH: SI_SEARCH,
+        SI_SUMMARY: SI_SUMMARY,
         SI_ARTICLE: SI_ARTICLE,
         SI_TUTOR: SI_TUTOR,
         SI_REVISION: SI_REVISION,
+        SI_SPEECH: SI_SPEECH,
+        computeStreak: computeStreak,
+        computeBestStreak: computeBestStreak,
         SEED_NEWS: SEED_NEWS,
         generateDynamicQuestions: generateDynamicQuestions,
         SEED_SOURCES: SEED_SOURCES,

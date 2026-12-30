@@ -1,5 +1,28 @@
 import fs from 'fs';
 import path from 'path';
+import { createRequire } from 'module';
+
+// app.js is a dual-mode IIFE (browser + CommonJS). Load it in Node so the
+// bot-facing page uses the exact same 3-point summariser as the client.
+let SI_SUMMARY = null;
+try {
+    const require = createRequire(import.meta.url);
+    const app = require('../app.js');
+    SI_SUMMARY = app && app.SI_SUMMARY ? app.SI_SUMMARY : null;
+} catch (e) {
+    SI_SUMMARY = null;
+}
+
+function summaryList(topic) {
+    if (!SI_SUMMARY) return '';
+    try {
+        const pts = SI_SUMMARY.points(topic);
+        if (!pts || !pts.length) return '';
+        return '<ul>' + pts.map(p => '<li>' + p + '</li>').join('') + '</ul>';
+    } catch (e) {
+        return '';
+    }
+}
 
 export default async function handler(req, res) {
     // Get the article ID from the URL
@@ -17,6 +40,8 @@ export default async function handler(req, res) {
             // If topic not found, return basic HTML
             return res.status(404).send('<h1>Topic not found</h1>');
         }
+
+        const points = summaryList(topic);
 
         // Build the HTML specifically for bots
         const html = `
@@ -45,7 +70,7 @@ export default async function handler(req, res) {
     <p><strong>GS Papers:</strong> ${(topic.gsPapers || []).join(', ')}</p>
     
     <h2>Summary</h2>
-    <p>${topic.summary}</p>
+    ${points || `<p>${topic.summary}</p>`}
     
     <h2>Why it matters for UPSC</h2>
     <p>${topic.whyItMatters || ''}</p>
