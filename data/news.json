@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-31T03:29:20.697Z",
+  "updated": "2026-12-31T09:13:33.199Z",
   "health": {
-    "checked": "2026-12-31T03:29:20.697Z",
+    "checked": "2026-12-31T09:13:33.199Z",
     "sources": [
       {
         "id": "un-news",
         "name": "UN News",
         "status": "ok",
-        "items": 23,
-        "added": 4,
-        "checked": "2026-12-31T03:29:20.697Z"
+        "items": 24,
+        "added": 10,
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "un-geneva",
         "name": "UN Geneva",
         "status": "not-configured",
-        "checked": "2026-12-31T03:29:20.697Z"
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "who",
         "name": "WHO",
         "status": "not-configured",
-        "checked": "2026-12-31T03:29:20.697Z"
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "world-bank",
         "name": "World Bank",
         "status": "not-configured",
-        "checked": "2026-12-31T03:29:20.697Z"
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "imf",
         "name": "IMF",
         "status": "not-configured",
-        "checked": "2026-12-31T03:29:20.697Z"
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "pib",
         "name": "PIB",
         "status": "no-new-articles",
-        "checked": "2026-12-31T03:29:20.697Z"
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "rbi",
@@ -47,101 +47,163 @@
         "status": "ok",
         "items": 10,
         "added": 0,
-        "checked": "2026-12-31T03:29:20.697Z"
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "bbc-world",
         "name": "BBC News — World",
         "status": "ok",
-        "items": 27,
-        "added": 23,
-        "checked": "2026-12-31T03:29:20.697Z"
+        "items": 30,
+        "added": 18,
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "guardian-world",
         "name": "The Guardian — World",
         "status": "not-configured",
-        "checked": "2026-12-31T03:29:20.697Z"
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "ie-world",
         "name": "Indian Express — World",
         "status": "not-configured",
-        "checked": "2026-12-31T03:29:20.697Z"
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "ie-india",
         "name": "Indian Express — India",
         "status": "failed",
         "error": "HTTP 403",
-        "checked": "2026-12-31T03:29:20.697Z"
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "ie-hyderabad",
         "name": "Indian Express — Hyderabad",
         "status": "failed",
         "error": "HTTP 403",
-        "checked": "2026-12-31T03:29:20.697Z"
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "hindu-national",
         "name": "The Hindu — National",
         "status": "ok",
         "items": 50,
-        "added": 50,
-        "checked": "2026-12-31T03:29:20.697Z"
+        "added": 49,
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "hindu-international",
         "name": "The Hindu — International",
         "status": "ok",
         "items": 50,
-        "added": 45,
-        "checked": "2026-12-31T03:29:20.697Z"
+        "added": 35,
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "prs-india",
         "name": "PRS India",
         "status": "failed",
         "error": "HTTP 404",
-        "checked": "2026-12-31T03:29:20.697Z"
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "mea",
         "name": "MEA India",
         "status": "failed",
         "error": "HTTP 403",
-        "checked": "2026-12-31T03:29:20.697Z"
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "toi-india",
         "name": "Times of India — India",
         "status": "ok",
         "items": 20,
-        "added": 20,
-        "checked": "2026-12-31T03:29:20.697Z"
+        "added": 17,
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "hindu-telangana",
         "name": "The Hindu — Telangana",
         "status": "ok",
         "items": 50,
-        "added": 39,
-        "checked": "2026-12-31T03:29:20.697Z"
+        "added": 28,
+        "checked": "2026-12-31T09:13:33.199Z"
       },
       {
         "id": "siasat",
         "name": "The Siasat Daily — Telangana",
         "status": "failed",
         "error": "HTTP 429",
-        "checked": "2026-12-31T03:29:20.697Z"
+        "checked": "2026-12-31T09:13:33.199Z"
       }
     ],
     "succeeded": 8,
     "failed": 5,
-    "newTopics": 181
+    "newTopics": 157
   },
   "topics": [
+    {
+      "id": "justice-satish-chandra-sharma-a-short-walk-from-th-2026-12-31",
+      "title": "Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Polity",
+      "tags": [
+        "Polity"
+      ],
+      "gsPapers": [
+        "GS II"
+      ],
+      "summary": "Justice Sharma retired from the Supreme Court without addressing allegations about not disclosing that his son was an Election Commission of India (ECI) standing counsel",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/news/national/ij4q9c/article71875740.ece/alternates/LANDSCAPE_1200/Satish-SC1.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-31T08:57:44.000Z",
+      "updated": "2026-12-31T09:13:36.577Z",
+      "importance": 82,
+      "importanceReason": "Maps to GS II. Signals constitutional legal. Signals long term.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/justice-satish-chandra-sharma-a-short-walk-from-the-supreme-court-to-the-delimitation-commission/article71875689.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "Justice Sharma retired from the Supreme Court without addressing allegations about not disclosing that his son was an Election Commission of India (ECI) standing counsel",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T08:57:44.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS II.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "A short walk from the Supreme Court.",
+        "Raises important constitutional and legal questions.",
+        "Revise with GS II prelims and mains notes."
+      ]
+    },
     {
       "id": "lok-sabha-to-take-up-jpc-extension-motions-on-simu-2026-12-25",
       "title": "Lok Sabha to take up JPC extension motions on simultaneous elections, higher education Bills on December 28",
@@ -388,6 +450,130 @@
         "Lok Sabha sets new record with 154 private members.",
         "Raises important constitutional and legal questions.",
         "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "will-redraw-electoral-map-congress-questions-ex-sc-2026-12-31",
+      "title": "'Will redraw electoral map': Congress questions ex-SC judge SC Sharma, CEC Gyanesh Kumar's appointment to delimitation panel",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Polity",
+      "tags": [
+        "Polity"
+      ],
+      "gsPapers": [
+        "GS II"
+      ],
+      "summary": "The Centre has constituted a delimitation commission led by retired Supreme Court judge S C Sharma. Congress raised concerns over possible conflicts linked to his son’s Election Commission role and cases involving the poll body. It also pointed to Sharma’s order shielding…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-137187214,imgsize-100576.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2026-12-31T03:51:51.000Z",
+      "updated": "2026-12-31T09:13:38.394Z",
+      "importance": 68,
+      "importanceReason": "Maps to GS II. Signals constitutional legal. Signals long term.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "'Will redraw electoral map': Congress questions ex-SC judge SC Sharma, CEC Gyanesh Kumar's appointment to delimitation panel",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/will-redraw-electoral-map-congress-questions-ex-sc-judge-sc-sharma-cec-gyanesh-kumars-appointment-to-delimitation-panel/articleshow/137186579.cms",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "The Centre has constituted a delimitation commission led by retired Supreme Court judge S C Sharma. Congress raised concerns over possible conflicts linked to his son’s Election Commission role and cases involving the poll body. It also pointed to Sharma’s order shielding Gyanesh Kumar’s daughter from an adverse high court ruling.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T03:51:51.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS II.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Congress questions ex-SC judge SC Sharma.",
+        "Frames a long-term policy question for government.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "fifth-delimitation-commission-set-up-by-goverment--2026-12-31",
+      "title": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Polity",
+      "tags": [
+        "Polity"
+      ],
+      "gsPapers": [
+        "GS II"
+      ],
+      "summary": "The government constituted the Delimitation Commission to redraw Lok Sabha and Assembly constituencies, within a month of Parliament approving the historic legislation to implement a 33% women's quota in legislatures by 2029",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/8bu78/article71875337.ece/alternates/LANDSCAPE_1200/TH16-Sobhana-InGNMGUKVTC.4.jpg.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-31T06:47:55.000Z",
+      "updated": "2026-12-31T09:13:36.778Z",
+      "importance": 66,
+      "importanceReason": "Maps to GS II. Signals environment social. Signals long term.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "The government constituted the Delimitation Commission to redraw Lok Sabha and Assembly constituencies, within a month of Parliament approving the historic legislation to implement a 33% women's quota in legislatures by 2029",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T06:47:55.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS II.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise.",
+        "Frames a long-term policy question for government.",
+        "Revise this topic in your daily prelims notes."
       ]
     },
     {
@@ -3581,6 +3767,130 @@
       ]
     },
     {
+      "id": "un-chief-lays-wreath-in-honour-of-fallen-un-person-2026-12-30",
+      "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "International Relations",
+      "tags": [
+        "International Relations"
+      ],
+      "gsPapers": [
+        "GS II"
+      ],
+      "summary": "The outgoing UN Secretary-General has paid tribute to United Nations personnel who lost their lives in the line of duty and said goodbye to staff, as he prepared to end a decade at the helm of the Organization.",
+      "whyItMatters": "",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/30-12-2026_UN-Photo_Guterres.jpg/image560x340cropped.jpg",
+      "imageCredit": "UN News",
+      "readTime": 3,
+      "published": "2026-12-30T12:00:00.000Z",
+      "updated": "2026-12-31T09:13:33.347Z",
+      "importance": 36,
+      "importanceReason": "Maps to GS II. Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
+          "publisher": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169091",
+          "type": "primary",
+          "date": "2026-12-30"
+        }
+      ],
+      "sections": {
+        "event": "The outgoing UN Secretary-General has paid tribute to United Nations personnel who lost their lives in the line of duty and said goodbye to staff, as he prepared to end a decade at the helm of the Organization.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-30T12:00:00.000Z",
+            "text": "Reported by UN News"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS II.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "UN chief lays wreath in honour of fallen UN.",
+        "A recurring UPSC theme across previous year papers.",
+        "Note the international angle for mains answers."
+      ]
+    },
+    {
+      "id": "trump-signs-legislation-to-ban-chinese-cars-throug-2026-12-31",
+      "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "Geography",
+      "tags": [
+        "Geography"
+      ],
+      "gsPapers": [
+        "GS I"
+      ],
+      "summary": "Lawmakers argue Chinese automakers could win ⁠a significant share of the U.S. auto market, forcing plant closures and imperiling U.S. national security because the cars collect data from American drivers",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/evbpo5/article71875289.ece/alternates/LANDSCAPE_1200/2026-12-31T003736Z_369004801_RC22HPA0XDK8_RTRMADP_3_CUBA-CRISIS-USA-INTELLIGENCE.JPG",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2026-12-31T04:16:21.000Z",
+      "updated": "2026-12-31T09:13:36.950Z",
+      "importance": 36,
+      "importanceReason": "Maps to GS I. Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "Lawmakers argue Chinese automakers could win ⁠a significant share of the U.S. auto market, forcing plant closures and imperiling U.S. national security because the cars collect data from American drivers",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T04:16:21.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS I.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Trump signs legislation to ban Chinese cars.",
+        "A recurring UPSC theme across previous year papers.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
       "id": "death-toll-in-avalanches-in-j-k-ladakh-touches-23--2026-12-31",
       "title": "Death toll in avalanches in J&K, Ladakh touches 23; three others missing",
       "region": "india",
@@ -5382,6 +5692,64 @@
       ]
     },
     {
+      "id": "former-maldivian-president-expresses-concern-over--2026-12-31",
+      "title": "Former Maldivian President expresses concern over Maldivian Human Rights Commission’s statement on official denied entry into India",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Former Maldivian President Mohamed Nasheed said that the statement was “deeply concerning” and that the MHRC was not “created to serve as an instrument of geopolitical strategy”",
+      "whyItMatters": "",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23065f46%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EINDIA%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "imageCredit": "SanjanaIAS category illustration",
+      "readTime": 3,
+      "published": "2026-12-31T07:10:41.000Z",
+      "updated": "2026-12-31T09:13:36.710Z",
+      "importance": 35,
+      "importanceReason": "Signals long term. Signals national significance. Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Former Maldivian President expresses concern over Maldivian Human Rights Commission’s statement on official denied entry into India",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/international/former-maldivian-president-expresses-concern-over-maldivian-human-rights-commissions-statement-on-official-denied-entry-into-india/article71875630.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "Former Maldivian President Mohamed Nasheed said that the statement was “deeply concerning” and that the MHRC was not “created to serve as an instrument of geopolitical strategy”",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T07:10:41.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Former Maldivian President expresses concern over Maldivian Human Rights.",
+        "Frames a long-term policy question for government.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
       "id": "hyderabad-a-city-soaring-skywards-its-farmers-kept-2026-12-25",
       "title": "Hyderabad: A city soaring skywards, its farmers kept grounded",
       "region": "india",
@@ -5676,6 +6044,64 @@
       ]
     },
     {
+      "id": "modi-shah-already-have-report-ready-rahul-gandhi-q-2026-12-31",
+      "title": "'Modi, Shah already have report ready': Rahul Gandhi questions newly formed Delimitation panel",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Rahul Gandhi alleged the Centre was shaping the delimitation report to boost BJP’s electoral prospects and questioned chairman Satish Chandra Sharma’s appointment, citing his role in an election commission case. The panel will serve for two years, with CEC Gyanesh Kumar as an ex…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-137191819,imgsize-112802.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2026-12-31T07:16:36.000Z",
+      "updated": "2026-12-31T09:13:38.377Z",
+      "importance": 30,
+      "importanceReason": "Signals environment social. Signals long term. Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "'Modi, Shah already have report ready': Rahul Gandhi questions newly formed Delimitation panel",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/modi-shah-already-have-report-ready-rahul-gandhi-questions-newly-formed-delimitation-panel/articleshow/137191741.cms",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "Rahul Gandhi alleged the Centre was shaping the delimitation report to boost BJP’s electoral prospects and questioned chairman Satish Chandra Sharma’s appointment, citing his role in an election commission case. The panel will serve for two years, with CEC Gyanesh Kumar as an ex officio member. State commissioners and legislators will assist without voting; public hearings will precede boundary orders with legal force, under laws linking delimitation to women’s reservation.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T07:16:36.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Rahul Gandhi questions newly formed Delimitation panel.",
+        "Carries national significance for Parliament and policy.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
       "id": "trump-s-cuba-strikes-a-dangerous-violation-of-sove-2026-12-29",
       "title": "Trump’s Cuba strikes: A dangerous violation of sovereignty | The Hindu Editorial",
       "region": "world",
@@ -5731,6 +6157,188 @@
         "A dangerous violation of sovereignty | The Hindu Editorial.",
         "Carries national significance for Parliament and policy.",
         "Track official statements before the next mains answer."
+      ]
+    },
+    {
+      "id": "kanchi-seer-vijayendra-saraswati-calls-for-spiritu-2026-12-31",
+      "title": "Kanchi seer Vijayendra Saraswati calls for spiritually enriching Godavari Pushkarams",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Geography",
+      "tags": [
+        "Geography"
+      ],
+      "gsPapers": [
+        "GS I"
+      ],
+      "summary": "Kanchi Kamakoti Peetham seer Sri Vijayendra Saraswati asks for drinking water, shade and facilities for elderly pilgrims, and less plastic along the river",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/news/national/andhra-pradesh/azzuo7/article71875686.ece/alternates/LANDSCAPE_1200/Baba.jpeg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-31T06:59:58.000Z",
+      "updated": "2026-12-31T09:13:36.745Z",
+      "importance": 27,
+      "importanceReason": "Maps to GS I.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Kanchi seer Vijayendra Saraswati calls for spiritually enriching Godavari Pushkarams",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-seer-vijayendra-saraswati-calls-for-spiritually-enriching-godavari-pushkarams/article71875369.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "Kanchi Kamakoti Peetham seer Sri Vijayendra Saraswati asks for drinking water, shade and facilities for elderly pilgrims, and less plastic along the river",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T06:59:58.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS I.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Kanchi seer Vijayendra Saraswati calls for spiritually enriching Godavari.",
+        "Important for geography questions on places and resources.",
+        "Add to your GS I revision notes for prelims."
+      ]
+    },
+    {
+      "id": "tamil-nadu-drought-relief-package-farmers-to-get-1-2026-12-31",
+      "title": "Tamil Nadu drought relief package: Farmers to get 12-month moratorium on agricultural loan repayment",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Agriculture",
+      "tags": [
+        "Agriculture"
+      ],
+      "gsPapers": [
+        "GS III"
+      ],
+      "summary": "The repayment period for eligible agricultural loans will also be extended based on the severity of drought in the respective districts, with five years for severely affected districts and three years for moderately affected districts.",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/jhdjbn/article71875543.ece/alternates/LANDSCAPE_1200/TH%20TRI-05%206.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-31T06:40:22.000Z",
+      "updated": "2026-12-31T09:13:36.783Z",
+      "importance": 27,
+      "importanceReason": "Maps to GS III.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Tamil Nadu drought relief package: Farmers to get 12-month moratorium on agricultural loan repayment",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-drought-relief-package-farmers-to-get-12-month-moratorium-on-agricultural-loan-repayment/article71875420.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "The repayment period for eligible agricultural loans will also be extended based on the severity of drought in the respective districts, with five years for severely affected districts and three years for moderately affected districts.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T06:40:22.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS III.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Farmers to get 12-month moratorium on agricultural loan repayment.",
+        "Important for agriculture questions on farmers and crop policy.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "delimitation-inflation-paper-leaks-kharge-tears-in-2026-12-31",
+      "title": "Delimitation, inflation, paper leaks: Kharge tears into Centre in year-end recap",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Kharge's sharpest criticism was directed at Wednesday's notification constituting the delimitation commission, with retired Supreme Court judge Justice Satish Chandra Sharma as its chairperson and CEC Gyanesh Kumar as an ex-officio member.",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-137190362,imgsize-76426.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2026-12-31T06:20:18.000Z",
+      "updated": "2026-12-31T09:13:38.383Z",
+      "importance": 27,
+      "importanceReason": "Signals constitutional legal. Signals economic consequence. Signals long term.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Delimitation, inflation, paper leaks: Kharge tears into Centre in year-end recap",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/delimitation-inflation-paper-leaks-kharge-tears-into-centre-in-year-end-recap/articleshow/137189692.cms",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "Kharge's sharpest criticism was directed at Wednesday's notification constituting the delimitation commission, with retired Supreme Court judge Justice Satish Chandra Sharma as its chairperson and CEC Gyanesh Kumar as an ex-officio member.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T06:20:18.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Kharge tears into Centre in year-end recap.",
+        "Carries clear economic consequences worth noting.",
+        "Add this to today’s current affairs revision list."
       ]
     },
     {
@@ -9568,6 +10176,64 @@
       ]
     },
     {
+      "id": "u-s-authorities-arrest-28-year-old-indian-convicte-2026-12-31",
+      "title": "U.S. authorities arrest 28-year-old Indian convicted of child cruelty, sexual battery",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "According to DHS, Fnu Ankit, from India, entered the United States in 2023 and violated the terms of his admission by failing to depart the country as required by December 29, 2025",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/news/national/skdscj/article71875548.ece/alternates/LANDSCAPE_1200/ankit.jpg",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2026-12-31T07:15:21.000Z",
+      "updated": "2026-12-31T09:13:36.889Z",
+      "importance": 21,
+      "importanceReason": "Signals long term. Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "U.S. authorities arrest 28-year-old Indian convicted of child cruelty, sexual battery",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/us-authorities-arrest-28-year-old-indian-convicted-of-child-cruelty-sexual-battery/article71875515.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "According to DHS, Fnu Ankit, from India, entered the United States in 2023 and violated the terms of his admission by failing to depart the country as required by December 29, 2025",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T07:15:21.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "U.S. authorities arrest 28-year-old Indian convicted of child cruelty.",
+        "Frames a long-term policy question for government.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
       "id": "china-s-support-to-pakistan-yarlung-tsangpo-dam-un-2026-12-30",
       "title": "China’s support to Pakistan, Yarlung Tsangpo dam undercut efforts to improve ties with India: U.S. report",
       "region": "world",
@@ -9971,6 +10637,64 @@
         "Election Commission has become a loudspeaker.",
         "Frames a long-term policy question for government.",
         "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "trump-signs-bill-banning-chinese-car-sales-in-u-s--2026-12-31",
+      "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The legislation is Washington's latest move to restrict Chinese technology and products on national security grounds, following the scandal involving chipmaker Nvidia and the diversion of semiconductor chips to China",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/cg5g1d/article71876000.ece/alternates/LANDSCAPE_1200/AFP_E3PN9G3.jpg",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2026-12-31T08:43:16.000Z",
+      "updated": "2026-12-31T09:13:36.862Z",
+      "importance": 20,
+      "importanceReason": "Signals constitutional legal. Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "The legislation is Washington's latest move to restrict Chinese technology and products on national security grounds, following the scandal involving chipmaker Nvidia and the diversion of semiconductor chips to China",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T08:43:16.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Trump signs bill banning Chinese car sales in U.S.",
+        "Raises important constitutional and legal questions.",
+        "Track official statements before the next mains answer."
       ]
     },
     {
@@ -10667,6 +11391,296 @@
         "Women’s organisations condemn removal of Womens’ Commission chairperson.",
         "Frames a long-term policy question for government.",
         "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "former-liberia-vice-president-ordered-back-to-pris-2026-12-31",
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+      "whyItMatters": "",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "imageCredit": "SanjanaIAS category illustration",
+      "readTime": 3,
+      "published": "2026-12-31T06:48:52.000Z",
+      "updated": "2026-12-31T09:13:36.090Z",
+      "importance": 14,
+      "importanceReason": "Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Former Liberia vice-president ordered back to prison over drug charges",
+          "publisher": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T06:48:52.000Z",
+            "text": "Reported by BBC News — World"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Former Liberia vice-president ordered back to prison.",
+        "Carries national significance for Parliament and policy.",
+        "Track official statements before the next mains answer."
+      ]
+    },
+    {
+      "id": "tamil-nadu-cm-vijay-gave-up-water-supply-portfolio-2026-12-31",
+      "title": "Tamil Nadu CM Vijay gave up water supply portfolio to avoid blame, alleges Stalin",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "“Many have come to know only now that he (Mr. Vijay) held the portfolio for the last seven months. That shows how he had handled the department,” the DMK president said in a social media post.",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/dpo7vz/article71876050.ece/alternates/LANDSCAPE_1200/DSC_2575.JPG",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-31T08:55:04.000Z",
+      "updated": "2026-12-31T09:13:36.592Z",
+      "importance": 14,
+      "importanceReason": "Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Tamil Nadu CM Vijay gave up water supply portfolio to avoid blame, alleges Stalin",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-gave-up-water-supply-portfolio-to-avoid-blame-alleges-mk-stalin/article71875977.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "“Many have come to know only now that he (Mr. Vijay) held the portfolio for the last seven months. That shows how he had handled the department,” the DMK president said in a social media post.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T08:55:04.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Tamil Nadu CM Vijay gave up water supply portfolio.",
+        "Carries national significance for Parliament and policy.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "k-thomas-oommen-veteran-journalist-and-educator-di-2026-12-31",
+      "title": "K. Thomas Oommen, veteran journalist and educator, dies",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Popularly known as KTO among generations of journalism students, he served as Dean of Asian College of Journalism and Dean of Indian Institute of Mass Communication, among several other key positions",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/news/national/kerala/nkydc6/article71871777.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-30%20at%2011.31.28.jpeg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-31T07:26:42.000Z",
+      "updated": "2026-12-31T09:13:36.689Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "K. Thomas Oommen, veteran journalist and educator, dies",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/kerala/k-thomas-oommen-veteran-journalist-and-educator-dies/article71871781.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "Popularly known as KTO among generations of journalism students, he served as Dean of Asian College of Journalism and Dean of Indian Institute of Mass Communication, among several other key positions",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T07:26:42.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "K. Thomas Oommen, veteran journalist and educator, dies.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Revise this topic in your daily prelims notes."
+      ]
+    },
+    {
+      "id": "indian-national-arrested-in-u-s-on-charges-of-huma-2026-12-31",
+      "title": "Indian national arrested in U.S. on charges of ‘human smuggling’",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The accused coordinated border crossings with co-conspirators through encrypted messages",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/u0gjwm/article71825760.ece/alternates/LANDSCAPE_1200/Trump_Mass_Deportations_ICE_87495.jpg",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2026-12-31T07:15:55.000Z",
+      "updated": "2026-12-31T09:13:36.884Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Indian national arrested in U.S. on charges of ‘human smuggling’",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/indian-national-arrested-in-us-on-charges-of-human-smuggling/article71825753.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "The accused coordinated border crossings with co-conspirators through encrypted messages",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T07:15:55.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Indian national arrested in U.S. on charges of ‘human.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "u-s-intelligence-has-not-found-cuba-developing-mis-2026-12-31",
+      "title": "U.S. intelligence has not found Cuba developing missiles cited by Trump: report",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Democrats, who will take control of Congress in January, have promised to ‌examine the administration’s reasons for attacking a Latin American neighbour just one year after the U.S. raid on Venezuela that seized that country’s president",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/eknb59/article71875660.ece/alternates/LANDSCAPE_1200/AP12_31_2026_000001A.jpg",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2026-12-31T06:53:57.000Z",
+      "updated": "2026-12-31T09:13:36.899Z",
+      "importance": 14,
+      "importanceReason": "Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "U.S. intelligence has not found Cuba developing missiles cited by Trump: report",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/us-intelligence-has-not-found-cuba-developing-missiles-cited-by-trump-report/article71875622.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "Democrats, who will take control of Congress in January, have promised to ‌examine the administration’s reasons for attacking a Latin American neighbour just one year after the U.S. raid on Venezuela that seized that country’s president",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T06:53:57.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "U.S. intelligence has not found Cuba developing missiles cited.",
+        "Carries national significance for Parliament and policy.",
+        "Note the international angle for mains answers."
       ]
     },
     {
@@ -15774,6 +16788,180 @@
       ]
     },
     {
+      "id": "what-the-neutrino-observatory-meant-to-the-future--2026-12-31",
+      "title": "What the Neutrino Observatory meant to the future of basic sciences; how constant opposition led to its shelving | Explained",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The idea behind the proposed observatory was to study the properties of the neutrino using cosmic ray produced ‘atmospheric neutrinos’; develop skilled human resources for experimental programmes in particle and nuclear physics; enable development of state of the art particle…",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/gdfjno/article71875756.ece/alternates/LANDSCAPE_1200/9864_16-7-2018_17-11-24_1_NEUTRINO-4.JPG",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-31T08:40:33.000Z",
+      "updated": "2026-12-31T09:13:36.605Z",
+      "importance": 11,
+      "importanceReason": "Signals constitutional legal.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "What the Neutrino Observatory meant to the future of basic sciences; how constant opposition led to its shelving | Explained",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/sci-tech/science/the-idea-behind-the-proposed-observatory-was-to-study-the-properties-of-the-neutrino-using-cosmic-ray-produced-atmospheric-neutrinos-develop-skilled-human-resources-for-experimental-programmes-in-part/article71875680.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "The idea behind the proposed observatory was to study the properties of the neutrino using cosmic ray produced ‘atmospheric neutrinos’; develop skilled human resources for experimental programmes in particle and nuclear physics; enable development of state of the art particle detectors for basic science, and societal application including medical imaging",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T08:40:33.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "What the Neutrino Observatory meant to the future.",
+        "Raises important constitutional and legal questions.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "top-10-most-read-articles-of-the-hindu-in-2026-2026-12-31",
+      "title": "Top 10 most-read articles of The Hindu in 2026",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "A concise roundup of The Hindu’s 10 most-read articles of 2026, from State elections to nationwide political shifts and CJP-led student protests",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/news/national/h3o4y8/article71845081.ece/alternates/LANDSCAPE_1200/image%2018.jpeg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-31T06:56:39.000Z",
+      "updated": "2026-12-31T09:13:36.759Z",
+      "importance": 11,
+      "importanceReason": "Signals constitutional legal.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Top 10 most-read articles of The Hindu in 2026",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/top-10-most-read-articles-of-the-hindu-in-2026/article71844566.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "A concise roundup of The Hindu’s 10 most-read articles of 2026, from State elections to nationwide political shifts and CJP-led student protests",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T06:56:39.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Top 10 most-read articles of The Hindu in 2026.",
+        "Raises important constitutional and legal questions.",
+        "Revise this topic in your daily prelims notes."
+      ]
+    },
+    {
+      "id": "serving-cec-on-delimitation-panel-has-been-norm-si-2026-12-31",
+      "title": "Serving CEC on delimitation panel has been norm since Independence, say government sources",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "According to an official notification, retired Supreme Court judge Satish Chandra Sharma will be the chairperson of the panel, which will have CEC Gyanesh Kumar as its ex-officio member",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/lzrmrz/article71875669.ece/alternates/LANDSCAPE_1200/PTI12_30_2026_000266B.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-31T06:53:23.000Z",
+      "updated": "2026-12-31T09:13:36.764Z",
+      "importance": 11,
+      "importanceReason": "Signals constitutional legal.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Serving CEC on delimitation panel has been norm since Independence, say government sources",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "According to an official notification, retired Supreme Court judge Satish Chandra Sharma will be the chairperson of the panel, which will have CEC Gyanesh Kumar as its ex-officio member",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T06:53:23.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Serving CEC on delimitation panel has been norm.",
+        "Raises important constitutional and legal questions.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
       "id": "cm-offers-probe-by-sitting-high-court-judge-into-e-2026-12-30",
       "title": "CM offers probe by sitting High Court judge into everyone’s role in oocyte controversy",
       "region": "telangana",
@@ -17279,6 +18467,354 @@
         "BJP MP Baijayant Panda introduces Bills on AI deepfakes.",
         "Raises important constitutional and legal questions.",
         "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "trump-signs-legislation-to-ban-chinese-cars-from-u-2026-12-31",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "whyItMatters": "",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "imageCredit": "SanjanaIAS category illustration",
+      "readTime": 3,
+      "published": "2026-12-31T07:20:23.000Z",
+      "updated": "2026-12-31T09:13:36.066Z",
+      "importance": 9,
+      "importanceReason": "Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "publisher": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T07:20:23.000Z",
+            "text": "Reported by BBC News — World"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Trump signs legislation to ban Chinese cars.",
+        "A recurring UPSC theme across previous year papers.",
+        "Track official statements before the next mains answer."
+      ]
+    },
+    {
+      "id": "6-000-women-to-get-free-training-in-tailoring-in-b-2026-12-31",
+      "title": "6,000 women to get free training in tailoring in Ballari",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The programme was jointly announced by Ballari city MLA Nara Bharath Reddy and Touch for Life Foundation Director Nara Vyjayanti Reddy",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/5ge5xd/article71875931.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-07-23%20at%2009.31.38.jpeg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-31T08:18:07.000Z",
+      "updated": "2026-12-31T09:13:36.632Z",
+      "importance": 9,
+      "importanceReason": "Signals environment social.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "6,000 women to get free training in tailoring in Ballari",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/karnataka/6000-women-to-get-free-training-in-tailoring-in-ballari/article71873081.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "The programme was jointly announced by Ballari city MLA Nara Bharath Reddy and Touch for Life Foundation Director Nara Vyjayanti Reddy",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T08:18:07.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "6,000 women to get free training in tailoring.",
+        "Has significant social and environmental implications.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "new-year-celebrations-in-tamil-nadu-70-000-police--2026-12-31",
+      "title": "New Year celebrations in Tamil Nadu: 70,000 police personnel deployed for security across State",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "A total of 2,733 vehicle check points will be established to prevent drunken driving, over speeding, rash driving and illegal racing.",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/5s0izx/article71875817.ece/alternates/LANDSCAPE_1200/New_Year_Celebrations_13.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-31T07:51:00.000Z",
+      "updated": "2026-12-31T09:13:36.661Z",
+      "importance": 9,
+      "importanceReason": "Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "New Year celebrations in Tamil Nadu: 70,000 police personnel deployed for security across State",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/new-year-2027-celebrations-in-tamil-nadu-70000-police-personnel-deployed-for-security-across-state/article71875356.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "A total of 2,733 vehicle check points will be established to prevent drunken driving, over speeding, rash driving and illegal racing.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T07:51:00.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "70,000 police personnel deployed for security across State.",
+        "A recurring UPSC theme across previous year papers.",
+        "Revise this topic in your daily prelims notes."
+      ]
+    },
+    {
+      "id": "crime-falls-12-in-kurnool-district-in-2026-murders-2026-12-31",
+      "title": "Crime falls 12% in Kurnool district in 2026; murders rise by nearly 38%",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Cybercrime cases also go up, says SP Vikrant Patil, but crimes against women and road accidents fall",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/news/national/andhra-pradesh/ohhjgv/article71875762.ece/alternates/LANDSCAPE_1200/Kurnool.jpeg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2026-12-31T07:32:16.000Z",
+      "updated": "2026-12-31T09:13:36.684Z",
+      "importance": 9,
+      "importanceReason": "Signals environment social.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Crime falls 12% in Kurnool district in 2026; murders rise by nearly 38%",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/crime-falls-12-in-kurnool-district-in-2026-murders-rise-by-nearly-38/article71875666.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "Cybercrime cases also go up, says SP Vikrant Patil, but crimes against women and road accidents fall",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T07:32:16.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Crime falls 12% in Kurnool district in 2026.",
+        "Has significant social and environmental implications.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "china-extends-tariff-suspensions-on-canadian-farm--2026-12-31",
+      "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The commerce ‌ministry said it would ​continue exempting certain Canadian imports from tariffs imposed under anti-discrimination ⁠measures over the same two-year period",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/vte7y3/article71875341.ece/alternates/LANDSCAPE_1200/iStock-1256626226.jpg",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2026-12-31T04:44:31.000Z",
+      "updated": "2026-12-31T09:13:36.937Z",
+      "importance": 9,
+      "importanceReason": "Signals economic consequence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028/article71875330.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "The commerce ‌ministry said it would ​continue exempting certain Canadian imports from tariffs imposed under anti-discrimination ⁠measures over the same two-year period",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T04:44:31.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "China extends tariff suspensions on Canadian farm.",
+        "Carries clear economic consequences worth noting.",
+        "Note the international angle for mains answers."
+      ]
+    },
+    {
+      "id": "after-weeks-of-speculation-nsa-identifies-vulnerab-2026-12-31",
+      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Cryptographic algorithms make the digital economy possible by protecting users’ ‌data and authenticating servers and devices as they exchange information across the internet.",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/df000/article71875233.ece/alternates/LANDSCAPE_1200/iStock-2160144459.jpg",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2026-12-31T03:44:07.000Z",
+      "updated": "2026-12-31T09:13:36.959Z",
+      "importance": 9,
+      "importanceReason": "Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms/article71875218.ece",
+          "type": "reporting",
+          "date": "2026-12-31"
+        }
+      ],
+      "sections": {
+        "event": "Cryptographic algorithms make the digital economy possible by protecting users’ ‌data and authenticating servers and devices as they exchange information across the internet.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2026-12-31T03:44:07.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms.",
+        "A recurring UPSC theme across previous year papers.",
+        "Do not skip this in prelims revision notes."
       ]
     },
     {
@@ -22325,1514 +23861,6 @@
         "Russian attack kills 2 as Moscow and Kyiv trade.",
         "Carries clear economic consequences worth noting.",
         "Do not skip this in prelims revision notes."
-      ]
-    },
-    {
-      "id": "un-upholds-commitment-to-lebanon-as-peacekeeping-f-2026-12-30",
-      "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.&nbsp;",
-      "whyItMatters": "",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/06-01-2026-UNIFIL-Lebanon-03.jpg/image560x340cropped.jpg",
-      "imageCredit": "UN News",
-      "readTime": 3,
-      "published": "2026-12-30T12:00:00.000Z",
-      "updated": "2026-12-31T03:29:20.880Z",
-      "importance": 7,
-      "importanceReason": "Signals long term.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-          "publisher": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169088",
-          "type": "primary",
-          "date": "2026-12-30"
-        }
-      ],
-      "sections": {
-        "event": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.&nbsp;",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-30T12:00:00.000Z",
-            "text": "Reported by UN News"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "UN upholds commitment to Lebanon as peacekeeping force prepares.",
-        "Frames a long-term policy question for government.",
-        "Track official statements before the next mains answer."
-      ]
-    },
-    {
-      "id": "the-space-mission-that-s-kept-me-awake-at-night-2026-12-30",
-      "title": "'The space mission that's kept me awake at night'",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-30T06:05:25.000Z",
-      "updated": "2026-12-31T03:29:23.868Z",
-      "importance": 7,
-      "importanceReason": "Signals long term.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "'The space mission that's kept me awake at night'",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-30"
-        }
-      ],
-      "sections": {
-        "event": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-30T06:05:25.000Z",
-            "text": "Reported by BBC News — World"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "The space mission that's kept me awake at night.",
-        "Frames a long-term policy question for government.",
-        "Note the international angle for mains answers."
-      ]
-    },
-    {
-      "id": "centre-constitutes-delimitation-commission-appoint-2026-12-31",
-      "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Five Lok Sabha members and five MLAs from each State will be nominated as associate members to assist the Commission; they will not have voting rights or the authority to sign its decisions",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/ca74jo/article71874133.ece/alternates/LANDSCAPE_1200/20261201550L.jpg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-31T01:18:39.000Z",
-      "updated": "2026-12-31T03:29:24.500Z",
-      "importance": 7,
-      "importanceReason": "Signals long term.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
-          "type": "reporting",
-          "date": "2026-12-31"
-        }
-      ],
-      "sections": {
-        "event": "Five Lok Sabha members and five MLAs from each State will be nominated as associate members to assist the Commission; they will not have voting rights or the authority to sign its decisions",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-31T01:18:39.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Appoints former SC judge Satish Chandra Sharma as chairperson.",
-        "Frames a long-term policy question for government.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "russia-ukraine-new-year-ceasefire-begins-after-dea-2026-12-31",
-      "title": "Russia-Ukraine New Year ceasefire begins after deadly strikes",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Kremlin foreign policy aide Yuri Ushakov told reporters that a new round of U.S.-brokered talks on ending the conflict could be held \"as early as\" January",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/jfuloy/article71875119.ece/alternates/LANDSCAPE_1200/2026-12-30T131833Z_219396612_RC29IPAF9RMX_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV.JPG",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-31T02:12:54.000Z",
-      "updated": "2026-12-31T03:29:24.735Z",
-      "importance": 7,
-      "importanceReason": "Signals long term.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Russia-Ukraine New Year ceasefire begins after deadly strikes",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/article71875093.ece",
-          "type": "reporting",
-          "date": "2026-12-31"
-        }
-      ],
-      "sections": {
-        "event": "Kremlin foreign policy aide Yuri Ushakov told reporters that a new round of U.S.-brokered talks on ending the conflict could be held \"as early as\" January",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-31T02:12:54.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Russia-Ukraine New Year ceasefire begins after deadly strikes.",
-        "Frames a long-term policy question for government.",
-        "Note the international angle for mains answers."
-      ]
-    },
-    {
-      "id": "bangladesh-to-open-private-visa-application-centre-2026-12-30",
-      "title": "Bangladesh to open private visa application centre in Agartala from January 1",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The mission clarified that individuals who submitted their visa applications directly to the Bangladesh Assistant High Commission before January 1 must collect their passports from the Assistant High Commission premises in Kunjaban",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/998c5e/article71874065.ece/alternates/LANDSCAPE_1200/20261228495L.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-30T22:56:54.000Z",
-      "updated": "2026-12-31T03:29:24.760Z",
-      "importance": 7,
-      "importanceReason": "Signals long term.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Bangladesh to open private visa application centre in Agartala from January 1",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/bangladesh-to-open-private-visa-application-centre-in-agartala-from-january-1/article71874047.ece",
-          "type": "reporting",
-          "date": "2026-12-30"
-        }
-      ],
-      "sections": {
-        "event": "The mission clarified that individuals who submitted their visa applications directly to the Bangladesh Assistant High Commission before January 1 must collect their passports from the Assistant High Commission premises in Kunjaban",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-30T22:56:54.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Bangladesh to open private visa application centre in Agartala.",
-        "Frames a long-term policy question for government.",
-        "Do not skip this in prelims revision notes."
-      ]
-    },
-    {
-      "id": "retired-sc-judge-sc-sharma-to-head-delimitation-co-2026-12-31",
-      "title": "Retired SC judge SC Sharma to head delimitation commission, CEC Gyanesh Kumar to serve as ex-officio member",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Retired SC judge SC Sharma to head delimitation commission, CEC Gyanesh Kumar to serve as ex-officio member",
-      "whyItMatters": "",
-      "image": "https://static.toiimg.com/photo/msid-137185992,imgsize-61342.cms",
-      "imageCredit": "Times of India — India",
-      "readTime": 3,
-      "published": "2026-12-31T01:55:18.000Z",
-      "updated": "2026-12-31T03:29:26.263Z",
-      "importance": 7,
-      "importanceReason": "Signals long term.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Retired SC judge SC Sharma to head delimitation commission, CEC Gyanesh Kumar to serve as ex-officio member",
-          "publisher": "Times of India — India",
-          "url": "https://timesofindia.indiatimes.com/india/retired-sc-judge-sc-sharma-head-of-delimitation-panel-cec-is-member/articleshow/137185786.cms",
-          "type": "reporting",
-          "date": "2026-12-31"
-        }
-      ],
-      "sections": {
-        "event": "Retired SC judge SC Sharma to head delimitation commission, CEC Gyanesh Kumar to serve as ex-officio member",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-31T01:55:18.000Z",
-            "text": "Reported by Times of India — India"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Retired SC judge SC Sharma to head delimitation commission.",
-        "Frames a long-term policy question for government.",
-        "Revise this topic in your daily prelims notes."
-      ]
-    },
-    {
-      "id": "centre-constitutes-delimitation-commission-cec-gya-2026-12-30",
-      "title": "Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio member",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio member",
-      "whyItMatters": "",
-      "image": "https://static.toiimg.com/photo/msid-137180197,imgsize-71406.cms",
-      "imageCredit": "Times of India — India",
-      "readTime": 3,
-      "published": "2026-12-30T18:26:32.000Z",
-      "updated": "2026-12-31T03:29:26.343Z",
-      "importance": 7,
-      "importanceReason": "Signals long term.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio member",
-          "publisher": "Times of India — India",
-          "url": "https://timesofindia.indiatimes.com/india/centre-constitutes-delimitation-commission-cec-gyanesh-kumar-to-serve-as-ex-officio-member/articleshow/137180023.cms",
-          "type": "reporting",
-          "date": "2026-12-30"
-        }
-      ],
-      "sections": {
-        "event": "Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio member",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-30T18:26:32.000Z",
-            "text": "Reported by Times of India — India"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "CEC Gyanesh Kumar to serve as ex officio member.",
-        "Frames a long-term policy question for government.",
-        "Do not skip this in prelims revision notes."
-      ]
-    },
-    {
-      "id": "increasing-attacks-against-lgbtiq-people-harm-us-a-2026-12-28",
-      "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Increasing persecution of lesbian, gay, bisexual, transgender, queer and intersex people (LGBTIQ+) is a danger to all people, the UN High Commissioner for Human Rights said on Monday.",
-      "whyItMatters": "",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/25-10-2023-UN-News-rainbow-crossing-01.jpg/image560x340cropped.jpg",
-      "imageCredit": "UN News",
-      "readTime": 3,
-      "published": "2026-12-28T12:00:00.000Z",
-      "updated": "2026-12-30T03:18:17.383Z",
-      "importance": 7,
-      "importanceReason": "Signals long term.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
-          "publisher": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169080",
-          "type": "primary",
-          "date": "2026-12-28"
-        }
-      ],
-      "sections": {
-        "event": "Increasing persecution of lesbian, gay, bisexual, transgender, queer and intersex people (LGBTIQ+) is a danger to all people, the UN High Commissioner for Human Rights said on Monday.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-28T12:00:00.000Z",
-            "text": "Reported by UN News"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Increasing attacks against LGBTIQ+ people harm us all.",
-        "Frames a long-term policy question for government.",
-        "Note the international angle for mains answers."
-      ]
-    },
-    {
-      "id": "un-urges-ratification-of-cybercrime-treaty-as-thre-2026-12-24",
-      "title": "UN urges ratification of cybercrime treaty as threat grows",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.&nbsp;",
-      "whyItMatters": "",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-02-2025-UNODC-Cambodia-02.jpg/image560x340cropped.jpg",
-      "imageCredit": "UN News",
-      "readTime": 3,
-      "published": "2026-12-24T12:00:00.000Z",
-      "updated": "2026-12-30T03:18:17.449Z",
-      "importance": 7,
-      "importanceReason": "Signals long term.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "UN urges ratification of cybercrime treaty as threat grows",
-          "publisher": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
-          "type": "primary",
-          "date": "2026-12-24"
-        }
-      ],
-      "sections": {
-        "event": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.&nbsp;",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-24T12:00:00.000Z",
-            "text": "Reported by UN News"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "UN urges ratification of cybercrime treaty as threat grows.",
-        "Frames a long-term policy question for government.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "iran-repression-intensifies-a-year-after-protest-c-2026-12-23",
-      "title": "Iran: Repression intensifies a year after protest crackdown",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN&nbsp;Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
-      "whyItMatters": "",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/26-03-2026-Iran-04.jpg/image560x340cropped.jpg",
-      "imageCredit": "UN News",
-      "readTime": 3,
-      "published": "2026-12-23T12:00:00.000Z",
-      "updated": "2026-12-30T03:18:17.469Z",
-      "importance": 7,
-      "importanceReason": "Signals long term.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Iran: Repression intensifies a year after protest crackdown",
-          "publisher": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
-          "type": "primary",
-          "date": "2026-12-23"
-        }
-      ],
-      "sections": {
-        "event": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN&nbsp;Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-23T12:00:00.000Z",
-            "text": "Reported by UN News"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Iran: Repression intensifies a year after protest crackdown.",
-        "Frames a long-term policy question for government.",
-        "Note the international angle for mains answers."
-      ]
-    },
-    {
-      "id": "tamil-nadu-sc-st-commission-writes-to-state-govern-2026-12-29",
-      "title": "Tamil Nadu SC/ST Commission writes to State Government on seniority for SC/ST candidates",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "In its letter, the Commission pointed out that the Deputy Collectors recruited against 2007-08 against backlog vacancies ought to get seniority over general category candidates",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/yq97w8/article71870157.ece/alternates/LANDSCAPE_1200/TB_Hospital_02.jpg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-29T18:14:56.000Z",
-      "updated": "2026-12-30T03:18:22.480Z",
-      "importance": 7,
-      "importanceReason": "Signals long term.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Tamil Nadu SC/ST Commission writes to State Government on seniority for SC/ST candidates",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-scst-commission-writes-to-state-government-on-seniority-for-scst-candidates/article71870160.ece",
-          "type": "reporting",
-          "date": "2026-12-29"
-        }
-      ],
-      "sections": {
-        "event": "In its letter, the Commission pointed out that the Deputy Collectors recruited against 2007-08 against backlog vacancies ought to get seniority over general category candidates",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-29T18:14:56.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Tamil Nadu SC/ST Commission writes to State Government.",
-        "Frames a long-term policy question for government.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "keralam-govt-approves-new-compressed-biogas-policy-2026-12-29",
-      "title": "Keralam govt. approves new Compressed Biogas policy",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The policy aims to enable local bodies, either individually or through regional clusters, to establish CBG plants on a voluntary basis as a complementary component to existing biodegradable waste management measures",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/5jgmfb/article71869413.ece/alternates/LANDSCAPE_1200/10018_29_11_2025_18_5_56_2_BRHAMAPURAM26.JPG",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-29T17:20:38.000Z",
-      "updated": "2026-12-30T03:18:22.507Z",
-      "importance": 7,
-      "importanceReason": "Signals long term.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Keralam govt. approves new Compressed Biogas policy",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-approves-new-compressed-biogas-policy/article71869079.ece",
-          "type": "reporting",
-          "date": "2026-12-29"
-        }
-      ],
-      "sections": {
-        "event": "The policy aims to enable local bodies, either individually or through regional clusters, to establish CBG plants on a voluntary basis as a complementary component to existing biodegradable waste management measures",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-29T17:20:38.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Keralam govt. approves new Compressed Biogas policy.",
-        "Frames a long-term policy question for government.",
-        "Do not skip this in prelims revision notes."
-      ]
-    },
-    {
-      "id": "neet-pg-may-move-from-percentile-based-qualifying--2026-12-30",
-      "title": "NEET-PG may move from percentile-based qualifying to rank-based merit system",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Expert panel recommends overhaul of admission and counselling processes, academic matters and curriculum",
-      "whyItMatters": "",
-      "image": "https://static.toiimg.com/photo/msid-137156773,imgsize-216516.cms",
-      "imageCredit": "Times of India — India",
-      "readTime": 3,
-      "published": "2026-12-30T02:55:38.000Z",
-      "updated": "2026-12-30T03:18:24.562Z",
-      "importance": 7,
-      "importanceReason": "Signals long term.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "NEET-PG may move from percentile-based qualifying to rank-based merit system",
-          "publisher": "Times of India — India",
-          "url": "https://timesofindia.indiatimes.com/india/neet-pg-may-move-from-percentile-based-qualifying-to-rank-based-merit-system/articleshow/137156737.cms",
-          "type": "reporting",
-          "date": "2026-12-30"
-        }
-      ],
-      "sections": {
-        "event": "Expert panel recommends overhaul of admission and counselling processes, academic matters and curriculum",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-30T02:55:38.000Z",
-            "text": "Reported by Times of India — India"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "NEET-PG may move from percentile-based qualifying.",
-        "Frames a long-term policy question for government.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "telangana-s-new-road-safety-bureau-expected-to-be--2026-12-29",
-      "title": "Telangana’s new road safety bureau expected to be operational in two months, says DGP C.V. Anand",
-      "region": "telangana",
-      "regions": [
-        "telangana"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Telangana-TMARS to address traffic management, highway patrolling, road accident prevention, investigation and rail safety through a common framework. It will cover more than 32,000-km of roads across Telangana, which has over 1.8 crore registered vehicles",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/z8j8q3/article71868798.ece/alternates/LANDSCAPE_1200/_DSC3533.JPG",
-      "imageCredit": "The Hindu — Telangana",
-      "readTime": 3,
-      "published": "2026-12-29T14:06:01.000Z",
-      "updated": "2026-12-30T03:18:25.048Z",
-      "importance": 7,
-      "importanceReason": "Signals long term.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Telangana’s new road safety bureau expected to be operational in two months, says DGP C.V. Anand",
-          "publisher": "The Hindu — Telangana",
-          "url": "https://www.thehindu.com/news/national/telangana/telanganas-new-road-safety-bureau-likely-to-be-operational-in-two-months/article71868235.ece",
-          "type": "reporting",
-          "date": "2026-12-29"
-        }
-      ],
-      "sections": {
-        "event": "Telangana-TMARS to address traffic management, highway patrolling, road accident prevention, investigation and rail safety through a common framework. It will cover more than 32,000-km of roads across Telangana, which has over 1.8 crore registered vehicles",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-29T14:06:01.000Z",
-            "text": "Reported by The Hindu — Telangana"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "Telangana-specific item.",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Telangana’s new road safety bureau expected to be operational.",
-        "Frames a long-term policy question for government.",
-        "Note the state angle for mains answers."
-      ]
-    },
-    {
-      "id": "a-year-in-crime-the-trends-that-shaped-hyderabad-i-2026-12-28",
-      "title": "A year in crime: the trends that shaped Hyderabad in 2026",
-      "region": "telangana",
-      "regions": [
-        "telangana"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Hyderabad’s expanding boundaries show varied crime trends across its four police commissionerates in 2026. While overall crime declined in Cyberabad and Future City, Hyderabad City and Malkajgiri recorded increases, with distinct challenges ranging from cyber fraud to narcotics,…",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/todays-paper/tp-national/tp-telangana/qtn4rs/article71797965.ece/alternates/LANDSCAPE_1200/hy10Virus_GS1GTG5KGTLJ20.3.jpg.jpg",
-      "imageCredit": "The Hindu — Telangana",
-      "readTime": 3,
-      "published": "2026-12-28T17:51:04.000Z",
-      "updated": "2026-12-30T03:18:25.150Z",
-      "importance": 7,
-      "importanceReason": "Signals long term.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "A year in crime: the trends that shaped Hyderabad in 2026",
-          "publisher": "The Hindu — Telangana",
-          "url": "https://www.thehindu.com/news/national/telangana/a-year-in-crime-the-trends-that-shaped-hyderabad-in-2026/article71865295.ece",
-          "type": "reporting",
-          "date": "2026-12-28"
-        }
-      ],
-      "sections": {
-        "event": "Hyderabad’s expanding boundaries show varied crime trends across its four police commissionerates in 2026. While overall crime declined in Cyberabad and Future City, Hyderabad City and Malkajgiri recorded increases, with distinct challenges ranging from cyber fraud to narcotics, thefts and road accidents",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-28T17:51:04.000Z",
-            "text": "Reported by The Hindu — Telangana"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "Telangana-specific item.",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "The trends that shaped Hyderabad in 2026.",
-        "Frames a long-term policy question for government.",
-        "Do not skip this in prelims revision notes."
-      ]
-    },
-    {
-      "id": "un-agencies-assist-240-people-rescued-off-southern-2026-12-30",
-      "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked are receiving support from two UN agencies.",
-      "whyItMatters": "",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/30-12-2026_Adobe_Thailand-01.jpg/image560x340cropped.jpg",
-      "imageCredit": "UN News",
-      "readTime": 3,
-      "published": "2026-12-30T12:00:00.000Z",
-      "updated": "2026-12-31T03:29:20.875Z",
-      "importance": 5,
-      "importanceReason": "Generic coverage with no clear syllabus anchor.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
-          "publisher": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169089",
-          "type": "primary",
-          "date": "2026-12-30"
-        }
-      ],
-      "sections": {
-        "event": "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked are receiving support from two UN agencies.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-30T12:00:00.000Z",
-            "text": "Reported by UN News"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "UN agencies assist 240 people rescued off southern Thailand.",
-        "Shapes India’s foreign policy and global relations calculus.",
-        "Do not skip this in prelims revision notes."
-      ]
-    },
-    {
-      "id": "world-news-in-brief-more-people-displaced-in-yemen-2026-12-29",
-      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).&nbsp;",
-      "whyItMatters": "",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image560x340cropped.jpg",
-      "imageCredit": "UN News",
-      "readTime": 3,
-      "published": "2026-12-29T12:00:00.000Z",
-      "updated": "2026-12-31T03:29:20.884Z",
-      "importance": 5,
-      "importanceReason": "Generic coverage with no clear syllabus anchor.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
-          "publisher": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
-          "type": "primary",
-          "date": "2026-12-29"
-        }
-      ],
-      "sections": {
-        "event": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).&nbsp;",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-29T12:00:00.000Z",
-            "text": "Reported by UN News"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Dire’ conditions in rain-hit Gaza, WHO reports funding crisis.",
-        "Key international development with clear India implications.",
-        "Note the international angle for mains answers."
-      ]
-    },
-    {
-      "id": "second-48-hour-ceasefire-between-ukraine-and-russi-2026-12-30",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-30T21:03:27.000Z",
-      "updated": "2026-12-31T03:29:23.747Z",
-      "importance": 5,
-      "importanceReason": "Generic coverage with no clear syllabus anchor.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-30"
-        }
-      ],
-      "sections": {
-        "event": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-30T21:03:27.000Z",
-            "text": "Reported by BBC News — World"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Second 48-hour ceasefire between Ukraine and Russia takes effect.",
-        "Key international development with clear India implications.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "australian-supermarket-giant-woolworths-says-cyber-2026-12-31",
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-31T01:52:39.000Z",
-      "updated": "2026-12-31T03:29:23.763Z",
-      "importance": 5,
-      "importanceReason": "Generic coverage with no clear syllabus anchor.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-31"
-        }
-      ],
-      "sections": {
-        "event": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-31T01:52:39.000Z",
-            "text": "Reported by BBC News — World"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Australian supermarket giant Woolworths says cyber-attack cost it $647m.",
-        "Shapes India’s foreign policy and global relations calculus.",
-        "Track official statements before the next mains answer."
-      ]
-    },
-    {
-      "id": "boss-of-gucci-owner-apologises-after-saying-they-m-2026-12-30",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-30T16:27:31.000Z",
-      "updated": "2026-12-31T03:29:23.767Z",
-      "importance": 5,
-      "importanceReason": "Generic coverage with no clear syllabus anchor.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-30"
-        }
-      ],
-      "sections": {
-        "event": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-30T16:27:31.000Z",
-            "text": "Reported by BBC News — World"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Boss of Gucci owner apologises after saying they 'milk.",
-        "Key international development with clear India implications.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "snapchat-owner-agrees-to-pay-up-to-500m-in-us-chil-2026-12-30",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-30T18:02:06.000Z",
-      "updated": "2026-12-31T03:29:23.773Z",
-      "importance": 5,
-      "importanceReason": "Generic coverage with no clear syllabus anchor.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-30"
-        }
-      ],
-      "sections": {
-        "event": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-30T18:02:06.000Z",
-            "text": "Reported by BBC News — World"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Snapchat owner agrees to pay up to $500m.",
-        "Key international development with clear India implications.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "bonding-at-bite-club-the-shark-attack-survivor-gro-2026-12-30",
-      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-30T19:17:46.000Z",
-      "updated": "2026-12-31T03:29:23.778Z",
-      "importance": 5,
-      "importanceReason": "Generic coverage with no clear syllabus anchor.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-30"
-        }
-      ],
-      "sections": {
-        "event": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-30T19:17:46.000Z",
-            "text": "Reported by BBC News — World"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "The shark attack survivor group you hope.",
-        "Key international development with clear India implications.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "bishop-says-more-than-30-christians-beheaded-in-mo-2026-12-31",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The latest attacks have drawn condemnation from countries around the world.",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-31T01:16:09.000Z",
-      "updated": "2026-12-31T03:29:23.783Z",
-      "importance": 5,
-      "importanceReason": "Generic coverage with no clear syllabus anchor.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-31"
-        }
-      ],
-      "sections": {
-        "event": "The latest attacks have drawn condemnation from countries around the world.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-31T01:16:09.000Z",
-            "text": "Reported by BBC News — World"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Bishop says more than 30 Christians beheaded in Mozambique.",
-        "Key international development with clear India implications.",
-        "Note the international angle for mains answers."
-      ]
-    },
-    {
-      "id": "california-s-rose-parade-postponed-for-first-time--2026-12-31",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-31T02:19:56.000Z",
-      "updated": "2026-12-31T03:29:23.788Z",
-      "importance": 5,
-      "importanceReason": "Generic coverage with no clear syllabus anchor.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "California's Rose Parade postponed for first time ever over relentless storm",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-31"
-        }
-      ],
-      "sections": {
-        "event": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-31T02:19:56.000Z",
-            "text": "Reported by BBC News — World"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "California's Rose Parade postponed for first time ever.",
-        "Key international development with clear India implications.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "meta-ai-boss-apologises-for-using-slur-and-calling-2026-12-30",
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-30T15:32:19.000Z",
-      "updated": "2026-12-31T03:29:23.793Z",
-      "importance": 5,
-      "importanceReason": "Generic coverage with no clear syllabus anchor.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-30"
-        }
-      ],
-      "sections": {
-        "event": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-30T15:32:19.000Z",
-            "text": "Reported by BBC News — World"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Meta AI boss apologises for using slur.",
-        "Key international development with clear India implications.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "south-korea-set-to-end-year-with-no-foreign-adopti-2026-12-30",
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-30T08:25:19.000Z",
-      "updated": "2026-12-31T03:29:23.798Z",
-      "importance": 5,
-      "importanceReason": "Generic coverage with no clear syllabus anchor.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-30"
-        }
-      ],
-      "sections": {
-        "event": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-30T08:25:19.000Z",
-            "text": "Reported by BBC News — World"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "For first time in 70 years.",
-        "Shapes India’s foreign policy and global relations calculus.",
-        "Track official statements before the next mains answer."
       ]
     }
   ]
