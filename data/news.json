@@ -1,144 +1,144 @@
 {
-  "updated": "2027-01-01T03:35:46.397Z",
+  "updated": "2027-01-01T09:37:14.707Z",
   "health": {
-    "checked": "2027-01-01T03:35:46.397Z",
+    "checked": "2027-01-01T09:37:14.707Z",
     "sources": [
       {
         "id": "un-news",
         "name": "UN News",
         "status": "ok",
         "items": 24,
-        "added": 16,
-        "checked": "2027-01-01T03:35:46.397Z"
+        "added": 14,
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "un-geneva",
         "name": "UN Geneva",
         "status": "not-configured",
-        "checked": "2027-01-01T03:35:46.397Z"
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "who",
         "name": "WHO",
         "status": "not-configured",
-        "checked": "2027-01-01T03:35:46.397Z"
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "world-bank",
         "name": "World Bank",
         "status": "not-configured",
-        "checked": "2027-01-01T03:35:46.397Z"
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "imf",
         "name": "IMF",
         "status": "not-configured",
-        "checked": "2027-01-01T03:35:46.397Z"
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "pib",
         "name": "PIB",
         "status": "no-new-articles",
-        "checked": "2027-01-01T03:35:46.397Z"
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "rbi",
         "name": "RBI",
         "status": "failed",
         "error": "HTTP 404",
-        "checked": "2027-01-01T03:35:46.397Z"
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "bbc-world",
         "name": "BBC News — World",
         "status": "ok",
         "items": 37,
-        "added": 33,
-        "checked": "2027-01-01T03:35:46.397Z"
+        "added": 28,
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "guardian-world",
         "name": "The Guardian — World",
         "status": "not-configured",
-        "checked": "2027-01-01T03:35:46.397Z"
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "ie-world",
         "name": "Indian Express — World",
         "status": "not-configured",
-        "checked": "2027-01-01T03:35:46.397Z"
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "ie-india",
         "name": "Indian Express — India",
         "status": "failed",
         "error": "HTTP 403",
-        "checked": "2027-01-01T03:35:46.397Z"
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "ie-hyderabad",
         "name": "Indian Express — Hyderabad",
         "status": "failed",
         "error": "HTTP 403",
-        "checked": "2027-01-01T03:35:46.397Z"
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "hindu-national",
         "name": "The Hindu — National",
         "status": "ok",
         "items": 50,
-        "added": 49,
-        "checked": "2027-01-01T03:35:46.397Z"
+        "added": 47,
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "hindu-international",
         "name": "The Hindu — International",
         "status": "ok",
         "items": 50,
-        "added": 38,
-        "checked": "2027-01-01T03:35:46.397Z"
+        "added": 28,
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "prs-india",
         "name": "PRS India",
         "status": "failed",
         "error": "HTTP 404",
-        "checked": "2027-01-01T03:35:46.397Z"
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "mea",
         "name": "MEA India",
         "status": "failed",
         "error": "HTTP 403",
-        "checked": "2027-01-01T03:35:46.397Z"
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "toi-india",
         "name": "Times of India — India",
         "status": "ok",
         "items": 20,
-        "added": 20,
-        "checked": "2027-01-01T03:35:46.397Z"
+        "added": 15,
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "hindu-telangana",
         "name": "The Hindu — Telangana",
         "status": "ok",
         "items": 50,
-        "added": 40,
-        "checked": "2027-01-01T03:35:46.397Z"
+        "added": 35,
+        "checked": "2027-01-01T09:37:14.707Z"
       },
       {
         "id": "siasat",
         "name": "The Siasat Daily — Telangana",
         "status": "failed",
         "error": "HTTP 429",
-        "checked": "2027-01-01T03:35:46.397Z"
+        "checked": "2027-01-01T09:37:14.707Z"
       }
     ],
     "succeeded": 7,
     "failed": 6,
-    "newTopics": 196
+    "newTopics": 167
   },
   "topics": [
     {
@@ -948,6 +948,68 @@
       "summaryPoints": [
         "Amritsar court allows jailed MP Amritpal to attend Parliament.",
         "Raises important constitutional and legal questions.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "gst-legislation-gets-presidential-assent-scraps-ar-2027-01-01",
+      "title": "GST legislation gets Presidential assent, scraps arrest powers of tax officers",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Economy",
+      "tags": [
+        "Economy"
+      ],
+      "gsPapers": [
+        "GS III"
+      ],
+      "summary": "These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/r2tzsr/article71879240.ece/alternates/LANDSCAPE_1200/20261229733L.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T06:11:55.000Z",
+      "updated": "2027-01-01T09:37:19.025Z",
+      "importance": 59,
+      "importanceReason": "Maps to GS III. Signals economic consequence. Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "GST legislation gets Presidential assent, scraps arrest powers of tax officers",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T06:11:55.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS III.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Scraps arrest powers of tax officers.",
+        "A recurring UPSC theme across previous year papers.",
         "Do not skip this in prelims revision notes."
       ]
     },
@@ -2566,6 +2628,68 @@
       ]
     },
     {
+      "id": "constitutional-propriety-congress-questions-abrupt-2027-01-01",
+      "title": "'Constitutional propriety': Congress questions abrupt removal of Haryana governor",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Polity",
+      "tags": [
+        "Polity"
+      ],
+      "gsPapers": [
+        "GS II"
+      ],
+      "summary": "Congress MP Manish Tewari questioned the decision to relieve Ashim Kumar Ghosh from the post of Haryana governor. Punjab Governor Gulab Chand Kataria has been given the additional charge as the Haryana governor.",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-137219408,imgsize-60664.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2027-01-01T08:13:21.000Z",
+      "updated": "2027-01-01T09:37:20.834Z",
+      "importance": 47,
+      "importanceReason": "Maps to GS II. Signals constitutional legal. Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "'Constitutional propriety': Congress questions abrupt removal of Haryana governor",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/constitutional-propriety-congress-questions-abrupt-removal-of-haryana-governor/articleshow/137218904.cms",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Congress MP Manish Tewari questioned the decision to relieve Ashim Kumar Ghosh from the post of Haryana governor. Punjab Governor Gulab Chand Kataria has been given the additional charge as the Haryana governor.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T08:13:21.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS II.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Constitutional propriety': Congress questions abrupt removal of Haryana governor.",
+        "A recurring UPSC theme across previous year papers.",
+        "Revise this topic in your daily prelims notes."
+      ]
+    },
+    {
       "id": "do-not-deny-benefits-of-welfare-scheme-to-sir-dele-2026-12-30",
       "title": "Do not deny benefits of welfare scheme to SIR deleted voters: Mamata to West Benga Govt",
       "region": "india",
@@ -3555,6 +3679,130 @@
         "Rajya Sabha clears Bill on protecting GI products.",
         "Raises important constitutional and legal questions.",
         "Revise with GS III prelims and mains notes."
+      ]
+    },
+    {
+      "id": "israeli-strikes-in-gaza-kill-13-including-two-chil-2027-01-01",
+      "title": "Israeli strikes in Gaza kill 13 including two children: rescue services",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "Security",
+      "tags": [
+        "Security"
+      ],
+      "gsPapers": [
+        "GS III"
+      ],
+      "summary": "Seven more people including two children were killed overnight in a strike on a house in the Al-Tuffah neighbourhood of Gaza City, the civil defence reported",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/dhxz24/article71879630.ece/alternates/LANDSCAPE_1200/2027-01-01T084333Z_617856854_RC2JJPAFH1UP_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.JPG",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2027-01-01T08:55:01.000Z",
+      "updated": "2027-01-01T09:37:19.107Z",
+      "importance": 36,
+      "importanceReason": "Maps to GS III. Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Israeli strikes in Gaza kill 13 including two children: rescue services",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/israeli-strikes-in-gaza-kill-13-including-two-children-rescue-services/article71879624.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Seven more people including two children were killed overnight in a strike on a house in the Al-Tuffah neighbourhood of Gaza City, the civil defence reported",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T08:55:01.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS III.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Israeli strikes in Gaza kill 13 including two children.",
+        "A recurring UPSC theme across previous year papers.",
+        "Add to your GS III revision notes for prelims."
+      ]
+    },
+    {
+      "id": "if-sp-wins-in-uttar-pradesh-akhilesh-yadav-promise-2027-01-01",
+      "title": "'If SP wins in Uttar Pradesh': Akhilesh Yadav promises Rs 40,000 for women, jobs and free healthcare",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Governance",
+      "tags": [
+        "Governance"
+      ],
+      "gsPapers": [
+        "GS II"
+      ],
+      "summary": "The SP chief took a swipe at the BJP-led state government's financial assistance scheme for women, saying that it was giving Rs 10,000 \"out of fear.\"",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-137220401,imgsize-38788.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2027-01-01T09:12:43.000Z",
+      "updated": "2027-01-01T09:37:20.812Z",
+      "importance": 36,
+      "importanceReason": "Maps to GS II. Signals environment social.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "'If SP wins in Uttar Pradesh': Akhilesh Yadav promises Rs 40,000 for women, jobs and free healthcare",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/if-sp-wins-in-uttar-pradesh-akhilesh-yadav-promises-rs-40000-for-women-jobs-and-free-healthcare/articleshow/137219923.cms",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "The SP chief took a swipe at the BJP-led state government's financial assistance scheme for women, saying that it was giving Rs 10,000 \"out of fear.\"",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T09:12:43.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS II.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Akhilesh Yadav promises Rs 40,000 for women.",
+        "Has significant social and environmental implications.",
+        "Revise with GS II prelims and mains notes."
       ]
     },
     {
@@ -5757,6 +6005,251 @@
         "A dangerous violation of sovereignty | The Hindu Editorial.",
         "Carries national significance for Parliament and policy.",
         "Track official statements before the next mains answer."
+      ]
+    },
+    {
+      "id": "three-software-engineers-die-as-vehicle-overturns--2027-01-01",
+      "title": "Three software engineers die as vehicle overturns near Tirupati on New Year’s Day",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Geography",
+      "tags": [
+        "Geography"
+      ],
+      "gsPapers": [
+        "GS I"
+      ],
+      "summary": "The six on board had left Tirupati to have dinner for the New Year when the driver reportedly lost control at Panapakam",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/va11o/article71858451.ece/alternates/LANDSCAPE_1200/iStock-926719206.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T09:01:40.000Z",
+      "updated": "2027-01-01T09:37:18.797Z",
+      "importance": 27,
+      "importanceReason": "Maps to GS I.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Three software engineers die as vehicle overturns near Tirupati on New Year’s Day",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/three-software-engineers-die-as-vehicle-overturns-near-tirupati-on-new-years-day/article71879552.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "The six on board had left Tirupati to have dinner for the New Year when the driver reportedly lost control at Panapakam",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T09:01:40.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS I.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Three software engineers die as vehicle overturns near Tirupati.",
+        "Important for geography questions on places and resources.",
+        "Revise with GS I prelims and mains notes."
+      ]
+    },
+    {
+      "id": "suicide-by-woman-in-belagavi-triggers-demand-for-a-2027-01-01",
+      "title": "Suicide by woman in Belagavi triggers demand for action against private finance companies that ‘harass farmers for loan repayment’",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Agriculture",
+      "tags": [
+        "Agriculture"
+      ],
+      "gsPapers": [
+        "GS III"
+      ],
+      "summary": "Shobha Hiremath (52), a resident of Kokatanur village in Belagavi district, was found dead in her home on December 31",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/7dbljy/article71879295.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_U3P6ETVKT_R1568645200_0_fd24eb1c-fd60-4c62-bd3a-9fe8f2494e54.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T07:12:27.000Z",
+      "updated": "2027-01-01T09:37:18.943Z",
+      "importance": 27,
+      "importanceReason": "Maps to GS III.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Suicide by woman in Belagavi triggers demand for action against private finance companies that ‘harass farmers for loan repayment’",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/karnataka/suicide-by-woman-in-belagavi-triggers-demand-for-action-against-private-finance-companies-that-harass-farmers-for-loan-repayment/article71876672.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Shobha Hiremath (52), a resident of Kokatanur village in Belagavi district, was found dead in her home on December 31",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T07:12:27.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS III.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Suicide by woman in Belagavi triggers demand for action.",
+        "Important for agriculture questions on farmers and crop policy.",
+        "Revise this topic in your daily prelims notes."
+      ]
+    },
+    {
+      "id": "tamil-nadu-govt-model-schools-in-10-districts-to-b-2027-01-01",
+      "title": "Tamil Nadu govt. model schools in 10 districts to be upgraded as Perunthalaivar Kamarajar School of Excellence",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Governance",
+      "tags": [
+        "Governance"
+      ],
+      "gsPapers": [
+        "GS II"
+      ],
+      "summary": "This is to be done in the first phase of the scheme; government has given administrative sanction for ₹555 crore",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/l5ofle/article71879314.ece/alternates/LANDSCAPE_1200/DSC_4321.JPG",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T06:37:40.000Z",
+      "updated": "2027-01-01T09:37:18.987Z",
+      "importance": 27,
+      "importanceReason": "Maps to GS II.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Tamil Nadu govt. model schools in 10 districts to be upgraded as Perunthalaivar Kamarajar School of Excellence",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-model-schools-in-10-districts-to-be-upgraded-as-perunthalaivar-kamarajar-school-of-excellence/article71879285.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "This is to be done in the first phase of the scheme; government has given administrative sanction for ₹555 crore",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T06:37:40.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS II.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Model schools in 10 districts to be upgraded.",
+        "Important for governance questions on delivery and accountability.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "indian-presidential-election-to-assembly-polls-maj-2027-01-01",
+      "title": "Indian Presidential election to Assembly polls: Major upcoming events in 2027",
+      "region": "india",
+      "regions": [
+        "india",
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Major national and global events in 2027: While India will witness Presidential election and Assembly polls in seven States, United Nations will see a new Secretary-General at its helm next year",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/k3jny9/article71826521.ece/alternates/LANDSCAPE_1200/murmu-aap-punjab%20polls.jpeg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T06:32:25.000Z",
+      "updated": "2027-01-01T09:37:19.001Z",
+      "importance": 27,
+      "importanceReason": "Signals national significance. Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Indian Presidential election to Assembly polls: Major upcoming events in 2027",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/major-upcoming-events-in-2027-indian-presidential-election-state-assembly-census/article71803819.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Major national and global events in 2027: While India will witness Presidential election and Assembly polls in seven States, United Nations will see a new Secretary-General at its helm next year",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T06:32:25.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Indian Presidential election to Assembly polls.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Add this to today’s current affairs revision list."
       ]
     },
     {
@@ -8318,6 +8811,122 @@
       ]
     },
     {
+      "id": "the-india-bangladesh-dispute-over-sheikh-hasina-s--2027-01-01",
+      "title": "The India-Bangladesh dispute over Sheikh Hasina’s extradition | Explained",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "In November 2025, the International Crimes Tribunal of Bangladesh sentenced Ms. Hasina to death holding her responsible for the killing of nearly 1400 people in the crackdown of July-August 2024",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/eta1ta/article71879578.ece/alternates/LANDSCAPE_1200/PTI12_28_2026_000479B.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T08:41:57.000Z",
+      "updated": "2027-01-01T09:37:18.808Z",
+      "importance": 25,
+      "importanceReason": "Signals constitutional legal. Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "The India-Bangladesh dispute over Sheikh Hasina’s extradition | Explained",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/in-november-2025-the-international-crimes-tribunal-of-bangladesh-sentenced-ms-hasina-to-death-holding-her-responsible-for-the-killing-of-nearly-1400-people-in-the-crackdown-of-july-august-2024/article71879367.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "In November 2025, the International Crimes Tribunal of Bangladesh sentenced Ms. Hasina to death holding her responsible for the killing of nearly 1400 people in the crackdown of July-August 2024",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T08:41:57.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "The India-Bangladesh dispute over Sheikh Hasina’s extradition | Explained.",
+        "Raises important constitutional and legal questions.",
+        "Revise this topic in your daily prelims notes."
+      ]
+    },
+    {
+      "id": "vigilance-summons-cpi-m-leader-p-p-divya-in-corrup-2027-01-01",
+      "title": "Vigilance summons CPI(M) leader P.P. Divya in corruption case",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Notice issued to appear on January 4. In October, Home Minister ordered a probe into Divya’s decision as former Kannur district panchayat president to contract a private firm to construct modular toilets for ₹12 crore, allegedly without inviting open tenders",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/news/national/kerala/9jf0fe/article71879327.ece/alternates/LANDSCAPE_1200/IMG_18tv_PP_Divya_2_1_3ODFH2OM.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T06:48:10.000Z",
+      "updated": "2027-01-01T09:37:18.975Z",
+      "importance": 25,
+      "importanceReason": "Signals constitutional legal. Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Vigilance summons CPI(M) leader P.P. Divya in corruption case",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/kerala/vigilance-summons-cpim-leader-pp-divya-in-corruption-case/article71879287.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Notice issued to appear on January 4. In October, Home Minister ordered a probe into Divya’s decision as former Kannur district panchayat president to contract a private firm to construct modular toilets for ₹12 crore, allegedly without inviting open tenders",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T06:48:10.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Vigilance summons CPI(M) leader P.P. Divya in corruption case.",
+        "Raises important constitutional and legal questions.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
       "id": "two-indian-seafarers-missing-after-oil-tanker-atta-2026-12-31",
       "title": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
       "region": "india",
@@ -8895,6 +9504,64 @@
         "China urges Trump to block U.S. chip Bill.",
         "Raises important constitutional and legal questions.",
         "Track official statements before the next mains answer."
+      ]
+    },
+    {
+      "id": "air-india-made-meaningful-improvements-in-customer-2027-01-01",
+      "title": "Air India made meaningful improvements in customer experience; still much to accomplish: CEO",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Tewolde Gebremariam said the airline would continue to make necessary investments in cabin products and services as well as work to strengthen Mumbai and Bengaluru as important hubs",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/g9a7pc/article71879561.ece/alternates/LANDSCAPE_1200/2026-12-24T080213Z_200498195_RC26GOAR79NF_RTRMADP_3_AIR-INDIA-EXPANSION.JPG",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T08:20:56.000Z",
+      "updated": "2027-01-01T09:37:18.844Z",
+      "importance": 23,
+      "importanceReason": "Signals economic consequence. Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Air India made meaningful improvements in customer experience; still much to accomplish: CEO",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/business/Industry/air-india-made-meaningful-improvements-in-customer-experience-still-much-to-accomplish-ceo/article71879555.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Tewolde Gebremariam said the airline would continue to make necessary investments in cabin products and services as well as work to strengthen Mumbai and Bengaluru as important hubs",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T08:20:56.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Air India made meaningful improvements in customer experience.",
+        "Carries clear economic consequences worth noting.",
+        "Do not skip this in prelims revision notes."
       ]
     },
     {
@@ -11041,6 +11708,586 @@
         "Chennai rings in 2027 with celebrations.",
         "Frames a long-term policy question for government.",
         "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "nothing-imminent-planned-against-iran-trump-says-a-2027-01-01",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "whyItMatters": "",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "imageCredit": "SanjanaIAS category illustration",
+      "readTime": 3,
+      "published": "2027-01-01T06:13:43.000Z",
+      "updated": "2027-01-01T09:37:18.291Z",
+      "importance": 14,
+      "importanceReason": "Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+          "publisher": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T06:13:43.000Z",
+            "text": "Reported by BBC News — World"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Trump says after reports he was weighing strikes.",
+        "Carries national significance for Parliament and policy.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "indian-national-drowns-at-australian-beach-family--2027-01-01",
+      "title": "Indian national drowns at Australian beach, family seeks MEA’s help for emergency visas",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Zakeer Hussain, a native of Hyderabad who had been living and working in Melbourne for the past 20 years, drowned while on a family picnic at Carrum Beach on December 29",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/news/national/chv8nj/article71879617.ece/alternates/LANDSCAPE_1200/Beach.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T09:16:58.000Z",
+      "updated": "2027-01-01T09:37:18.768Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Indian national drowns at Australian beach, family seeks MEA’s help for emergency visas",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/indian-national-drowns-at-australian-beach-family-seeks-meas-help-for-emergency-visas/article71879604.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Zakeer Hussain, a native of Hyderabad who had been living and working in Melbourne for the past 20 years, drowned while on a family picnic at Carrum Beach on December 29",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T09:16:58.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Indian national drowns at Australian beach.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "india-pakistan-exchange-list-of-nuclear-installati-2027-01-01",
+      "title": "India, Pakistan exchange list of nuclear installations",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The exchange of the lists came even as the ties between the two countries remained under a deep freeze following the four-day military hostilities in May 2025",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/news/national/2blyhh/article71879658.ece/alternates/LANDSCAPE_1200/IndiaPak.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T09:11:00.000Z",
+      "updated": "2027-01-01T09:37:18.786Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "India, Pakistan exchange list of nuclear installations",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/india-pakistan-exchange-list-of-nuclear-installations/article71879648.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "The exchange of the lists came even as the ties between the two countries remained under a deep freeze following the four-day military hostilities in May 2025",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T09:11:00.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "India, Pakistan exchange list of nuclear installations.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "families-of-indians-trapped-in-russian-military-se-2027-01-01",
+      "title": "Families of Indians trapped in Russian military service protest at Delhi’s Ramlila Maidan, seek safe return",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The protesters are demanding that all affected Indians be accounted for and their safety ensured, those deployed in combat zones be immediately withdrawn, and families be provided regular and transparent information about their whereabouts",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/u6qyak/article71879544.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202027-01-01%20at%2013.23.29.jpeg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T08:16:29.000Z",
+      "updated": "2027-01-01T09:37:18.855Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Families of Indians trapped in Russian military service protest at Delhi’s Ramlila Maidan, seek safe return",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "The protesters are demanding that all affected Indians be accounted for and their safety ensured, those deployed in combat zones be immediately withdrawn, and families be provided regular and transparent information about their whereabouts",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T08:16:29.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Families of Indians trapped in Russian military service protest.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "will-implement-ucc-in-assam-in-2027-as-president-g-2027-01-01",
+      "title": "Will implement UCC in Assam in 2027 as President gives nod to legislation: Himanta",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Assam will be the third State in the country to implement the Uniform Civil Code",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/un8cg3/article71879475.ece/alternates/LANDSCAPE_1200/20261224464L.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T07:40:07.000Z",
+      "updated": "2027-01-01T09:37:18.888Z",
+      "importance": 14,
+      "importanceReason": "Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Will implement UCC in Assam in 2027 as President gives nod to legislation: Himanta",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/assam/will-implement-ucc-in-assam-in-2027-as-president-gives-nod-to-legislation-himanta/article71879466.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Assam will be the third State in the country to implement the Uniform Civil Code",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T07:40:07.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Will implement UCC in Assam in 2027.",
+        "Carries national significance for Parliament and policy.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "cgds-to-pay-750-penalty-for-every-domestic-piped-g-2027-01-01",
+      "title": "CGDs to pay ₹750 penalty for every domestic piped gas connection short of stipulated target",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "India had about 1.8 crore D-PNG connection households until October 31, 2026",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/lcjfea/article71879239.ece/alternates/LANDSCAPE_1200/HY16-SPOTLIGHT_GF8FS34MD.3.jpg.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T06:15:15.000Z",
+      "updated": "2027-01-01T09:37:19.007Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "CGDs to pay ₹750 penalty for every domestic piped gas connection short of stipulated target",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/business/Industry/cgds-to-pay-750-penalty-for-every-domestic-piped-gas-connection-short-of-stipulated-target/article71879191.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "India had about 1.8 crore D-PNG connection households until October 31, 2026",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T06:15:15.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "CGDs to pay ₹750 penalty for every domestic piped.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "taiwan-made-and-china-made-are-different-must-not--2027-01-01",
+      "title": "Taiwan-made and China-made are different, must not be confused: President Lai Ching-te after Trump’s remark",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The Taiwan President was responding to remarks by U.S. President Trump earlier this week ⁠in a social media post that referred to Taiwan as part of China and said “almost all Chips are made in China (Taiwan!)”",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/fenv0o/article71879165.ece/alternates/LANDSCAPE_1200/2027-01-01T012843Z_1213507520_RC2CJPAOUI63_RTRMADP_3_NEW-YEAR-TAIWAN.JPG",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2027-01-01T05:30:11.000Z",
+      "updated": "2027-01-01T09:37:19.131Z",
+      "importance": 14,
+      "importanceReason": "Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Taiwan-made and China-made are different, must not be confused: President Lai Ching-te after Trump’s remark",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/taiwan-made-and-china-made-are-different-must-not-be-confused-president-lai-ching-te-after-trumps-remark/article71879005.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "The Taiwan President was responding to remarks by U.S. President Trump earlier this week ⁠in a social media post that referred to Taiwan as part of China and said “almost all Chips are made in China (Taiwan!)”",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T05:30:11.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "President Lai Ching-te after Trump’s remark.",
+        "Carries national significance for Parliament and policy.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "china-s-long-road-to-safer-coal-mines-explained-2027-01-01",
+      "title": "China’s long road to safer coal mines | Explained",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "China has strengthened coal mine safety through stricter regulations, greater central oversight, and closure of unsafe mines; its experience shows how mine safety is tied not only to protecting workers but also to economic stability and bureaucratic accountability, offering…",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/8428uj/article71877529.ece/alternates/LANDSCAPE_1200/IMG_FILE_PHOTO__Worker_w_2_1_OICL5778.jpg",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2027-01-01T03:33:01.000Z",
+      "updated": "2027-01-01T09:37:19.160Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "China’s long road to safer coal mines | Explained",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/chinas-long-road-to-safer-coal-mines-explained/article71876500.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "China has strengthened coal mine safety through stricter regulations, greater central oversight, and closure of unsafe mines; its experience shows how mine safety is tied not only to protecting workers but also to economic stability and bureaucratic accountability, offering lessons for India after the Chinakuri disaster",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T03:33:01.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "China’s long road to safer coal mines | Explained.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "beloved-brother-and-relative-family-appeals-to-eam-2027-01-01",
+      "title": "‘Beloved brother and relative’: Family appeals to EAM S Jaishankar after Hyderabad man dies in Australia",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Hyderabad native Zakeer Hussain drowned during a family picnic at Melbourne's Carrum Beach in Australia. His brother asked Jaishankar to expedite visas for relatives to attend funeral rites in Melbourne. Police said CPR failed, the death was not suspicious, and a coroner's…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-137220784,imgsize-127060.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2027-01-01T09:30:42.000Z",
+      "updated": "2027-01-01T09:37:20.804Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "‘Beloved brother and relative’: Family appeals to EAM S Jaishankar after Hyderabad man dies in Australia",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/beloved-brother-and-relative-family-appeals-to-eam-s-jaishankar-after-hyderabad-man-dies-in-australia/articleshow/137220593.cms",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Hyderabad native Zakeer Hussain drowned during a family picnic at Melbourne's Carrum Beach in Australia. His brother asked Jaishankar to expedite visas for relatives to attend funeral rites in Melbourne. Police said CPR failed, the death was not suspicious, and a coroner's report would follow. Two men drowned at Victoria beaches, while friends raised funds for their repatriation to India.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T09:30:42.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Family appeals to EAM S Jaishankar.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "saudi-delegation-to-visit-kuno-to-learn-india-s-mo-2027-01-01",
+      "title": "Saudi delegation to visit Kuno to learn India's model as cheetah population hits 63",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "A planned Saudi visit to Kuno on January 18 will offer a look at India's cheetah reintroduction effort. The national count is 63, following 36 births in 2026; 27 cubs survived. Started in 2022, the initiative brought animals from Namibia, South Africa and Botswana. Kuno hosts 57…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-137218460,imgsize-314510.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2027-01-01T07:14:01.000Z",
+      "updated": "2027-01-01T09:37:20.841Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Saudi delegation to visit Kuno to learn India's model as cheetah population hits 63",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/saudi-delegation-to-visit-kuno-to-learn-indias-model-as-cheetah-population-hits-63/articleshow/137218498.cms",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "A planned Saudi visit to Kuno on January 18 will offer a look at India's cheetah reintroduction effort. The national count is 63, following 36 births in 2026; 27 cubs survived. Started in 2022, the initiative brought animals from Namibia, South Africa and Botswana. Kuno hosts 57 cheetahs, with six more at two reserves. Iran counted 35 Asiatic cheetahs, including 15 cubs, and flagged human activity as a danger.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T07:14:01.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Saudi delegation to visit Kuno to learn India's model.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Add this to today’s current affairs revision list."
       ]
     },
     {
@@ -18120,6 +19367,238 @@
       ]
     },
     {
+      "id": "2027-looking-ahead-what-does-the-youth-aspire-to-a-2027-01-01",
+      "title": "2027: Looking ahead, what does the youth aspire to, and expect of themselves and society",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "2026 was a year when the voice of the youth found resonance. From public protests to powerful social media campaigns, they showed the nation that they are a force to reckon with. We speak to a few youngsters on their aspirations and expectations for 2027",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/jaortg/article71879545.ece/alternates/LANDSCAPE_1200/IMG_MP__Jandar_2_1_7LH0MN7S.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T08:23:59.000Z",
+      "updated": "2027-01-01T09:37:18.838Z",
+      "importance": 9,
+      "importanceReason": "Signals economic consequence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "2027: Looking ahead, what does the youth aspire to, and expect of themselves and society",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/society/2027-looking-ahead-what-does-the-youth-aspire-to-and-expect-of-themselves-and-society/article71872394.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "2026 was a year when the voice of the youth found resonance. From public protests to powerful social media campaigns, they showed the nation that they are a force to reckon with. We speak to a few youngsters on their aspirations and expectations for 2027",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T08:23:59.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Looking ahead, what does the youth aspire.",
+        "Carries clear economic consequences worth noting.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "crimes-in-bapatla-district-fall-29-23-in-2026-whil-2027-01-01",
+      "title": "Crimes in Bapatla district fall 29.23% in 2026 while cybercrime cases rise, says SP",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Crimes against women fell 22.6% and road deaths 13.97%, while the police seized 285.583 kg of ganja and arrested 81 persons in narcotics cases",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/news/national/andhra-pradesh/rylaai/article71879422.ece/alternates/LANDSCAPE_1200/bap.jpeg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T07:19:09.000Z",
+      "updated": "2027-01-01T09:37:18.937Z",
+      "importance": 9,
+      "importanceReason": "Signals environment social.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Crimes in Bapatla district fall 29.23% in 2026 while cybercrime cases rise, says SP",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/crimes-in-bapatla-district-fall-2923-in-2026-while-cybercrime-cases-rise-says-sp/article71876194.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Crimes against women fell 22.6% and road deaths 13.97%, while the police seized 285.583 kg of ganja and arrested 81 persons in narcotics cases",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T07:19:09.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Crimes in Bapatla district fall 29.23% in 2026.",
+        "Has significant social and environmental implications.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "minister-for-scheduled-tribes-welfare-t-raghumurth-2027-01-01",
+      "title": "Minister for Scheduled Tribes Welfare T. Raghumurthy directs officials to complete electrification for 120 borewells by March 2027",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Ensure transparency and quality in SCSP-TSP works, Minister tells officials",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/3qf6hi/article71879384.ece/alternates/LANDSCAPE_1200/10258_31_12_2026_19_39_5_2_T_RAGHUMURTHY_2.JPEG",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T07:10:55.000Z",
+      "updated": "2027-01-01T09:37:18.956Z",
+      "importance": 9,
+      "importanceReason": "Signals environment social.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Minister for Scheduled Tribes Welfare T. Raghumurthy directs officials to complete electrification for 120 borewells by March 2027",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/karnataka/minister-for-scheduled-tribes-welfare-t-raghumurthy-directs-officials-to-complete-electrification-for-120-borewells-by-march-2027/article71877074.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Ensure transparency and quality in SCSP-TSP works, Minister tells officials",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T07:10:55.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Minister for Scheduled Tribes Welfare T. Raghumurthy directs officials.",
+        "Has significant social and environmental implications.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "nishant-kumar-doing-well-as-bihar-health-minister--2027-01-01",
+      "title": "Nishant Kumar doing well as Bihar Health Minister, will lead party in future: JDU chief Sanjay Jha",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The newly appointed JD(U) chief, however, added that the party will hold discussions and subsequently “things will move forward accordingly” in regard to the timing of his elevation and role",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/i49gb8/article71879335.ece/alternates/LANDSCAPE_1200/TH14-Bhelari-JDGC0GUAOTP.4.jpg.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T06:35:43.000Z",
+      "updated": "2027-01-01T09:37:18.994Z",
+      "importance": 9,
+      "importanceReason": "Signals environment social.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Nishant Kumar doing well as Bihar Health Minister, will lead party in future: JDU chief Sanjay Jha",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/bihar/nishant-kumar-doing-well-as-bihar-health-minister-will-lead-party-in-future-jdu-chief-sanjay-jha/article71879297.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "The newly appointed JD(U) chief, however, added that the party will hold discussions and subsequently “things will move forward accordingly” in regard to the timing of his elevation and role",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T06:35:43.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Nishant Kumar doing well as Bihar Health Minister.",
+        "Has significant social and environmental implications.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
       "id": "trump-raises-us-auto-tariffs-on-canada-in-trade-wa-2026-12-31",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "region": "world",
@@ -22349,1456 +23828,6 @@
       "mainsQuestions": [],
       "summaryPoints": [
         "JD(S) leader sees over ₹12 crore funds diversion.",
-        "Has significant social and environmental implications.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "donald-trump-calls-fed-the-biggest-u-s-enemy-over--2026-12-28",
-      "title": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/6afaia/article71863779.ece/alternates/LANDSCAPE_1200/2026-12-21T110104Z_2074198545_RC2TTGABCATV_RTRMADP_3_USA-FED-COMMUNICATIONS.JPG",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-28T00:50:46.000Z",
-      "updated": "2026-12-28T02:43:19.574Z",
-      "importance": 9,
-      "importanceReason": "Signals economic consequence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece",
-          "type": "reporting",
-          "date": "2026-12-28"
-        }
-      ],
-      "sections": {
-        "event": "The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-28T00:50:46.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Donald Trump calls Fed the ‘biggest’ U.S. enemy.",
-        "Carries clear economic consequences worth noting.",
-        "Track official statements before the next mains answer."
-      ]
-    },
-    {
-      "id": "china-completes-u-s-trade-barrier-probes-holds-bac-2026-12-27",
-      "title": "China completes U.S. trade barrier probes, holds back findings",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The announcement ‌comes at a delicate moment for the world's two largest ‌economies; Their six-month extension of ‌the ⁠truce to July 10 has ⁠not removed the risk of fresh conflict over technology and tariffs",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/news/national/5hb3yk/article71862800.ece/alternates/LANDSCAPE_1200/iStock-515912196.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-27T16:54:48.000Z",
-      "updated": "2026-12-28T02:43:19.661Z",
-      "importance": 9,
-      "importanceReason": "Signals economic consequence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "China completes U.S. trade barrier probes, holds back findings",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/china-completes-us-trade-barrier-probes-holds-back-findings/article71862736.ece",
-          "type": "reporting",
-          "date": "2026-12-27"
-        }
-      ],
-      "sections": {
-        "event": "The announcement ‌comes at a delicate moment for the world's two largest ‌economies; Their six-month extension of ‌the ⁠truce to July 10 has ⁠not removed the risk of fresh conflict over technology and tariffs",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-27T16:54:48.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "China completes U.S. trade barrier probes, holds back findings.",
-        "Carries clear economic consequences worth noting.",
-        "Do not skip this in prelims revision notes."
-      ]
-    },
-    {
-      "id": "iraq-appoints-new-military-commanders-amid-rising--2026-12-27",
-      "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The appointments come a day after Iraq raised its ‌security and military readiness to the highest level following threats by the group against Zaidi's business partners and a warning to residents near ‌the U.S. embassy in Baghdad to move away",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/sz4ybq/article71862686.ece/alternates/LANDSCAPE_1200/2026-12-27T153111Z_2014467253_RC2FGPA0GFDX_RTRMADP_3_IRAQ-SECURITY.JPG",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-27T16:01:33.000Z",
-      "updated": "2026-12-28T02:43:19.682Z",
-      "importance": 9,
-      "importanceReason": "Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iran-backed-militia/article71862664.ece",
-          "type": "reporting",
-          "date": "2026-12-27"
-        }
-      ],
-      "sections": {
-        "event": "The appointments come a day after Iraq raised its ‌security and military readiness to the highest level following threats by the group against Zaidi's business partners and a warning to residents near ‌the U.S. embassy in Baghdad to move away",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-27T16:01:33.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Iraq appoints new military commanders amid rising tensions.",
-        "A recurring UPSC theme across previous year papers.",
-        "Do not skip this in prelims revision notes."
-      ]
-    },
-    {
-      "id": "hyderabad-crime-rises-7-in-2026-crimes-against-wom-2026-12-27",
-      "title": "Hyderabad crime rises 7% in 2026; crimes against women up 19%, cybercrime climbs 47%",
-      "region": "telangana",
-      "regions": [
-        "telangana"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Cybercrime cases rise 47% and NDPS cases increase 39%; drug seizures show a shift in the quantities of substances recovered, while road accident deaths fall 16%",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/sci-tech/science/2qiuzs/article71861712.ece/alternates/LANDSCAPE_1200/Hyd%20Police%20update.jpeg",
-      "imageCredit": "The Hindu — Telangana",
-      "readTime": 3,
-      "published": "2026-12-27T15:14:45.000Z",
-      "updated": "2026-12-28T02:43:21.832Z",
-      "importance": 9,
-      "importanceReason": "Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Hyderabad crime rises 7% in 2026; crimes against women up 19%, cybercrime climbs 47%",
-          "publisher": "The Hindu — Telangana",
-          "url": "https://www.thehindu.com/news/national/telangana/cybercrime-cases-rise-47-and-ndps-cases-increase-39-drug-seizures-show-a-shift-in-the-quantities-of-substances-recovered-while-road-accident-deaths-fall-16/article71861511.ece",
-          "type": "reporting",
-          "date": "2026-12-27"
-        }
-      ],
-      "sections": {
-        "event": "Cybercrime cases rise 47% and NDPS cases increase 39%; drug seizures show a shift in the quantities of substances recovered, while road accident deaths fall 16%",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-27T15:14:45.000Z",
-            "text": "Reported by The Hindu — Telangana"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "Telangana-specific item.",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Hyderabad crime rises 7% in 2026.",
-        "Has significant social and environmental implications.",
-        "Note the state angle for mains answers."
-      ]
-    },
-    {
-      "id": "medical-student-arrested-over-ai-based-morphing-of-2026-12-27",
-      "title": "Medical student arrested over AI-based morphing of women’s images",
-      "region": "telangana",
-      "regions": [
-        "telangana"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Police seize laptop, tablet and mobile phone, say photographs of female students were stored in concealed folders and cloud storage",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/651vv6/article71861765.ece/alternates/LANDSCAPE_1200/iStock-1905024012%205.jpg",
-      "imageCredit": "The Hindu — Telangana",
-      "readTime": 3,
-      "published": "2026-12-27T15:05:55.000Z",
-      "updated": "2026-12-28T02:43:21.848Z",
-      "importance": 9,
-      "importanceReason": "Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Medical student arrested over AI-based morphing of women’s images",
-          "publisher": "The Hindu — Telangana",
-          "url": "https://www.thehindu.com/news/national/telangana/kamineni-medical-student-arrested-over-alleged-ai-based-morphing-of-womens-images/article71861530.ece",
-          "type": "reporting",
-          "date": "2026-12-27"
-        }
-      ],
-      "sections": {
-        "event": "Police seize laptop, tablet and mobile phone, say photographs of female students were stored in concealed folders and cloud storage",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-27T15:05:55.000Z",
-            "text": "Reported by The Hindu — Telangana"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "Telangana-specific item.",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Medical student arrested over AI-based morphing of women’s images.",
-        "Has significant social and environmental implications.",
-        "Note the state angle for mains answers."
-      ]
-    },
-    {
-      "id": "unrest-grows-in-bangladesh-border-town-ahead-of-sh-2026-12-26",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-26T16:14:23.000Z",
-      "updated": "2026-12-27T02:20:37.046Z",
-      "importance": 9,
-      "importanceReason": "Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T16:14:23.000Z",
-            "text": "Reported by BBC News — World"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Unrest grows in Bangladesh border town ahead of Sheikh.",
-        "A recurring UPSC theme across previous year papers.",
-        "Do not skip this in prelims revision notes."
-      ]
-    },
-    {
-      "id": "love-is-blind-south-africa-fuels-debate-over-payin-2026-12-26",
-      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-26T00:02:20.000Z",
-      "updated": "2026-12-27T02:20:37.080Z",
-      "importance": 9,
-      "importanceReason": "Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T00:02:20.000Z",
-            "text": "Reported by BBC News — World"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Love Is Blind South Africa fuels debate.",
-        "Has significant social and environmental implications.",
-        "Note the international angle for mains answers."
-      ]
-    },
-    {
-      "id": "al-jazeera-network-banned-from-operating-in-pakist-2026-12-26",
-      "title": "Al Jazeera network banned from operating in Pakistan",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-26T07:05:51.000Z",
-      "updated": "2026-12-27T02:20:37.094Z",
-      "importance": 9,
-      "importanceReason": "Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Al Jazeera network banned from operating in Pakistan",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T07:05:51.000Z",
-            "text": "Reported by BBC News — World"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Al Jazeera network banned from operating in Pakistan.",
-        "Has significant social and environmental implications.",
-        "Track official statements before the next mains answer."
-      ]
-    },
-    {
-      "id": "easy-loans-endless-debt-for-odisha-women-2026-12-27",
-      "title": "Easy loans, endless debt for Odisha women",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Women in Odisha are getting trapped in cycles of debt, borrowing from multiple microfinance institutions and private moneylenders to meet household expenses and repay existing loans. Limited access to formal banking, high interest rates and coercive recovery practices have…",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/mn44aw/article71845122.ece/alternates/LANDSCAPE_1200/90092_22_12_2026_11_34_19_4_SLUM_WOMENS_LOAN_BURDEN_13.JPG",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-27T02:09:10.000Z",
-      "updated": "2026-12-27T02:20:37.396Z",
-      "importance": 9,
-      "importanceReason": "Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Easy loans, endless debt for Odisha women",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/odisha/easy-loans-endless-debt/article71845101.ece",
-          "type": "reporting",
-          "date": "2026-12-27"
-        }
-      ],
-      "sections": {
-        "event": "Women in Odisha are getting trapped in cycles of debt, borrowing from multiple microfinance institutions and private moneylenders to meet household expenses and repay existing loans. Limited access to formal banking, high interest rates and coercive recovery practices have deepened their financial vulnerability, raising questions about the cost of microfinance-led financial inclusion, reports Satyasundar Barik",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-27T02:09:10.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Easy loans, endless debt for Odisha women.",
-        "Has significant social and environmental implications.",
-        "Revise this topic in your daily prelims notes."
-      ]
-    },
-    {
-      "id": "sanjeevani-to-provide-health-cover-to-5-3-crore-pe-2026-12-26",
-      "title": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The Health Minister says that 930 health vehicles will offer 42 medical tests free of cost at the people’s doorstep; 2.45 lakh mothers to receive NTR Baby Kit annually",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23065f46%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EINDIA%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-26T21:42:31.000Z",
-      "updated": "2026-12-27T02:20:37.417Z",
-      "importance": 9,
-      "importanceReason": "Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "The Health Minister says that 930 health vehicles will offer 42 medical tests free of cost at the people’s doorstep; 2.45 lakh mothers to receive NTR Baby Kit annually",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T21:42:31.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Sanjeevani’ to provide health cover to 5.3 crore people.",
-        "Has significant social and environmental implications.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "c-from-a-traditional-learning-centre-to-global-edu-2026-12-26",
-      "title": "c: From a traditional learning centre to global education destination",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Long cherished for its schools and colleges, Vijayawada is now a global education hub in the making, with a vibrant knowledge corridor rising across Guntur, Mangalagiri and Amaravati",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/j4f2n7/article71860071.ece/alternates/LANDSCAPE_1200/9604_19_6_2026_15_14_13_1_IMG_20260619_WA0011.JPG",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-26T21:14:56.000Z",
-      "updated": "2026-12-27T02:20:37.428Z",
-      "importance": 9,
-      "importanceReason": "Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "c: From a traditional learning centre to global education destination",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/cities/Vijayawada/c-from-a-traditional-learning-centre-to-global-education-destination/article71857432.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "Long cherished for its schools and colleges, Vijayawada is now a global education hub in the making, with a vibrant knowledge corridor rising across Guntur, Mangalagiri and Amaravati",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T21:14:56.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "From a traditional learning centre to global education destination.",
-        "Has significant social and environmental implications.",
-        "Revise this topic in your daily prelims notes."
-      ]
-    },
-    {
-      "id": "25-years-of-vijayawada-edition-from-trade-hub-to-g-2026-12-26",
-      "title": "25 years of Vijayawada edition: From trade hub to growth engine, Vijayawada reinvents itself time and again",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Once known primarily as a bustling commercial and political nerve centre in the fertile Krishna Delta, Vijayawada has evolved into the vital urban anchor for Andhra Pradesh’s greenfield capital Amaravati",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/nz5kzo/article71859942.ece/alternates/LANDSCAPE_1200/vjkvg-amaravati%201.JPG",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-26T21:04:38.000Z",
-      "updated": "2026-12-27T02:20:37.433Z",
-      "importance": 9,
-      "importanceReason": "Signals economic consequence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "25 years of Vijayawada edition: From trade hub to growth engine, Vijayawada reinvents itself time and again",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/cities/Vijayawada/25-years-of-vijayawada-edition-from-trade-hub-to-growth-engine-vijayawada-reinvents-itself-time-and-again/article71857400.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "Once known primarily as a bustling commercial and political nerve centre in the fertile Krishna Delta, Vijayawada has evolved into the vital urban anchor for Andhra Pradesh’s greenfield capital Amaravati",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T21:04:38.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "From trade hub to growth engine.",
-        "Carries clear economic consequences worth noting.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "25-years-of-vijayawada-edition-a-newspaper-a-city--2026-12-26",
-      "title": "25 years of Vijayawada edition: A newspaper, a city and generations of readers",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "From a family’s seven-decade association with the newspaper to its engagement with education and public life, readers and well-wishers reflect on The Hindu’s contribution to Andhra Pradesh’s journalistic landscape.",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/m96mgf/article71859752.ece/alternates/LANDSCAPE_1200/VJ02_HINDU-SCHOOL_EDITION-9.jpg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-26T21:01:03.000Z",
-      "updated": "2026-12-27T02:20:37.439Z",
-      "importance": 9,
-      "importanceReason": "Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "25 years of Vijayawada edition: A newspaper, a city and generations of readers",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/cities/Vijayawada/25-years-of-vijayawada-edition-a-newspaper-a-city-and-generations-of-readers/article71857430.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "From a family’s seven-decade association with the newspaper to its engagement with education and public life, readers and well-wishers reflect on The Hindu’s contribution to Andhra Pradesh’s journalistic landscape.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T21:01:03.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "A newspaper, a city and generations of readers.",
-        "Has significant social and environmental implications.",
-        "Revise this topic in your daily prelims notes."
-      ]
-    },
-    {
-      "id": "karnataka-odina-mane-study-home-initiative-launche-2026-12-26",
-      "title": "Karnataka:‘Odina Mane’ (Study Home) initiative launched in Gadag to improve SSLC results",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "More than 15 study centres established to provide SSLC students with a conducive learning environment; teachers to guide students during evening study sessions",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/gxiwr/article71860214.ece/alternates/LANDSCAPE_1200/049e540d-f01e-44e0-ac38-711b7593d8ab.jpeg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-26T18:42:09.000Z",
-      "updated": "2026-12-27T02:20:37.541Z",
-      "importance": 9,
-      "importanceReason": "Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Karnataka:‘Odina Mane’ (Study Home) initiative launched in Gadag to improve SSLC results",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/karnataka/karnatakaodina-mane-study-home-initiative-launched-in-gadag-to-improve-sslc-results/article71859047.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "More than 15 study centres established to provide SSLC students with a conducive learning environment; teachers to guide students during evening study sessions",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T18:42:09.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Odina Mane’ (Study Home) initiative launched in Gadag.",
-        "A recurring UPSC theme across previous year papers.",
-        "Do not skip this in prelims revision notes."
-      ]
-    },
-    {
-      "id": "karnataka-anganwadi-workers-call-off-protest-after-2026-12-26",
-      "title": "Karnataka Anganwadi workers call off protest after govt agrees to consider honorarium hike in Budget",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Union receives written assurance that their demands will be taken up in the upcoming Budget after meeting with Chief Minister’s Principal Adviser",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/c0hdx0/article71860108.ece/alternates/LANDSCAPE_1200/_JAI1811.JPG",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-26T17:17:28.000Z",
-      "updated": "2026-12-27T02:20:37.649Z",
-      "importance": 9,
-      "importanceReason": "Signals economic consequence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Karnataka Anganwadi workers call off protest after govt agrees to consider honorarium hike in Budget",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-anganwadi-workers-call-off-protest-after-govt-agrees-to-consider-honorarium-hike-in-budget/article71860098.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "Union receives written assurance that their demands will be taken up in the upcoming Budget after meeting with Chief Minister’s Principal Adviser",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T17:17:28.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Karnataka Anganwadi workers call off protest after govt agrees.",
-        "Carries clear economic consequences worth noting.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "brazil-s-lula-to-return-to-davos-after-20-years-pu-2026-12-26",
-      "title": "Brazil’s Lula to return to Davos after 20 years, push for multilateralism",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Speaking during a live broadcast, Mr. Lula said he had planned to attend the forum in 2010 but ‌was unable to do so because of health issues. He last attended in 2007",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/ayawgt/article71860204.ece/alternates/LANDSCAPE_1200/G2__Summit_2945_.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-26T18:20:13.000Z",
-      "updated": "2026-12-27T02:20:37.771Z",
-      "importance": 9,
-      "importanceReason": "Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Brazil’s Lula to return to Davos after 20 years, push for multilateralism",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism/article71860184.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "Speaking during a live broadcast, Mr. Lula said he had planned to attend the forum in 2010 but ‌was unable to do so because of health issues. He last attended in 2007",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T18:20:13.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Brazil’s Lula to return to Davos after 20 years.",
-        "Has significant social and environmental implications.",
-        "Note the international angle for mains answers."
-      ]
-    },
-    {
-      "id": "world-in-2026-a-year-of-fire-fury-fall-and-freeze-2026-12-26",
-      "title": "World in 2026: A year of fire, fury, fall and freeze",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "From the U.S.-Israel war on Iran and the continuing conflict in Ukraine to Europe’s protest wave and the rise of the far right, Netanyahu’s fall in Israel and the U.S.-China summits that produced a trade truce, the world saw disruptions deepen even as the great powers maintained…",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/eoiufd/article71860112.ece/alternates/LANDSCAPE_1200/final.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-26T17:51:17.000Z",
-      "updated": "2026-12-27T02:20:37.776Z",
-      "importance": 9,
-      "importanceReason": "Signals economic consequence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "World in 2026: A year of fire, fury, fall and freeze",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/world-in-2026-a-year-of-fire-fury-fall-and-freeze/article71860111.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "From the U.S.-Israel war on Iran and the continuing conflict in Ukraine to Europe’s protest wave and the rise of the far right, Netanyahu’s fall in Israel and the U.S.-China summits that produced a trade truce, the world saw disruptions deepen even as the great powers maintained a fragile stability",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T17:51:17.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "A year of fire, fury, fall and freeze.",
-        "Carries clear economic consequences worth noting.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "israeli-strikes-in-gaza-kill-eight-people-palestin-2026-12-26",
-      "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "At least 57 Palestinians have been killed in attacks since Gadi Eisenkot ​took office, among them ‌at least seven children and four women, according to Palestinian health officials",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/22lj5f/article71859508.ece/alternates/LANDSCAPE_1200/AFP_E3F36T4.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-26T15:40:25.000Z",
-      "updated": "2026-12-27T02:20:37.799Z",
-      "importance": 9,
-      "importanceReason": "Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "At least 57 Palestinians have been killed in attacks since Gadi Eisenkot ​took office, among them ‌at least seven children and four women, according to Palestinian health officials",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T15:40:25.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Israeli strikes in Gaza kill eight people.",
-        "Has significant social and environmental implications.",
-        "Note the international angle for mains answers."
-      ]
-    },
-    {
-      "id": "iraqi-delegation-in-iran-for-talks-on-tanker-attac-2026-12-26",
-      "title": "Iraqi delegation in Iran for talks on tanker attacks, factions: security source",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Successive governments in Baghdad have sought to maintain a delicate balance in their relations with the U.S. and Iran, a task that has become harder than ever since the outbreak of war between them",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/f6fbpk/article71858979.ece/alternates/LANDSCAPE_1200/2026-12-09T060012Z_1475399182_RC2NROAPQ12A_RTRMADP_3_IRAQ-ZAIDI-MILITIA.JPG",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-26T12:16:00.000Z",
-      "updated": "2026-12-27T02:20:37.843Z",
-      "importance": 9,
-      "importanceReason": "Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Iraqi delegation in Iran for talks on tanker attacks, factions: security source",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source/article71858951.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "Successive governments in Baghdad have sought to maintain a delicate balance in their relations with the U.S. and Iran, a task that has become harder than ever since the outbreak of war between them",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T12:16:00.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Iraqi delegation in Iran for talks on tanker attacks.",
-        "A recurring UPSC theme across previous year papers.",
-        "Do not skip this in prelims revision notes."
-      ]
-    },
-    {
-      "id": "bangladesh-witnesses-fresh-unrest-after-hasina-s-p-2026-12-26",
-      "title": "Bangladesh witnesses fresh unrest after Hasina’s party announces December 28 return",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Local media reported attacks on Bangladesh Nationalist Party (BNP) activists, arson targeting vehicles, clashes involving Awami League supporters and security personnel",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/mrbyyg/article71858974.ece/alternates/LANDSCAPE_1200/2026-12-26T105247Z_1860859716_RC2MFPAF798Z_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-26T11:22:11.000Z",
-      "updated": "2026-12-27T02:20:37.855Z",
-      "importance": 9,
-      "importanceReason": "Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Bangladesh witnesses fresh unrest after Hasina’s party announces December 28 return",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/bangladesh-witnesses-fresh-unrest-after-hasinas-party-announces-december-28-return/article71858961.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "Local media reported attacks on Bangladesh Nationalist Party (BNP) activists, arson targeting vehicles, clashes involving Awami League supporters and security personnel",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T11:22:11.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Bangladesh witnesses fresh unrest after Hasina’s party announces December.",
-        "A recurring UPSC theme across previous year papers.",
-        "Note the international angle for mains answers."
-      ]
-    },
-    {
-      "id": "two-militants-killed-in-intelligence-based-operati-2026-12-26",
-      "title": "Two militants killed in intelligence-based operation in northwest Pakistan",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "During the operation, police came under fire from the house of a militant, identified as Hameed alias Maidal, prompting a retaliatory response by police and security forces",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-26T09:45:29.000Z",
-      "updated": "2026-12-27T02:20:37.877Z",
-      "importance": 9,
-      "importanceReason": "Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Two militants killed in intelligence-based operation in northwest Pakistan",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/two-militants-killed-in-intelligence-based-operation-in-northwest-pakistan/article71858733.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "During the operation, police came under fire from the house of a militant, identified as Hameed alias Maidal, prompting a retaliatory response by police and security forces",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T09:45:29.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Two militants killed in intelligence-based operation in northwest Pakistan.",
-        "A recurring UPSC theme across previous year papers.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "sp-aimim-trade-barbs-over-darussalam-bank-2026-12-26",
-      "title": "SP, AIMIM trade barbs over Darussalam Bank",
-      "region": "telangana",
-      "regions": [
-        "telangana"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "SP, AIMIM trade barbs over Darussalam Bank",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%237c2d12%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3ETELANGANA%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-26T14:52:20.000Z",
-      "updated": "2026-12-27T02:20:39.260Z",
-      "importance": 9,
-      "importanceReason": "Signals economic consequence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "SP, AIMIM trade barbs over Darussalam Bank",
-          "publisher": "The Hindu — Telangana",
-          "url": "https://www.thehindu.com/news/national/telangana/sp-aimim-trade-barbs-over-darussalam-bank/article71859510.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "SP, AIMIM trade barbs over Darussalam Bank",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T14:52:20.000Z",
-            "text": "Reported by The Hindu — Telangana"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "Telangana-specific item.",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "SP, AIMIM trade barbs over Darussalam Bank.",
-        "Carries clear economic consequences worth noting.",
-        "Add to Telangana current affairs revision notes."
-      ]
-    },
-    {
-      "id": "security-officer-part-of-zimbabwean-delegation-fou-2026-12-26",
-      "title": "Security officer part of Zimbabwean delegation found dead at Hyderabad hotel",
-      "region": "telangana",
-      "regions": [
-        "telangana"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The deceased, identified as Luckmore, a resident of Harare, had arrived in Hyderabad on December 23 along with the delegation",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/news/national/telangana/6v0ts5/article71858797.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-26%20at%2015.19.27.jpeg",
-      "imageCredit": "The Hindu — Telangana",
-      "readTime": 3,
-      "published": "2026-12-26T14:31:20.000Z",
-      "updated": "2026-12-27T02:20:39.283Z",
-      "importance": 9,
-      "importanceReason": "Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Security officer part of Zimbabwean delegation found dead at Hyderabad hotel",
-          "publisher": "The Hindu — Telangana",
-          "url": "https://www.thehindu.com/news/national/telangana/zimbabwean-security-officer-part-of-mps-delegation-found-dead-at-hyderabad-hotel/article71858751.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "The deceased, identified as Luckmore, a resident of Harare, had arrived in Hyderabad on December 23 along with the delegation",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T14:31:20.000Z",
-            "text": "Reported by The Hindu — Telangana"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "Telangana-specific item.",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Security officer part of Zimbabwean delegation found dead.",
-        "A recurring UPSC theme across previous year papers.",
-        "Note the state angle for mains answers."
-      ]
-    },
-    {
-      "id": "christmas-in-gaza-wishes-of-peace-and-justice-for--2026-12-25",
-      "title": "Christmas in Gaza: Wishes of peace and justice for all",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
-      "whyItMatters": "",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026_UNNews_Gaza_Christmas_Eve_03.jpg/image560x340cropped.jpg",
-      "imageCredit": "UN News",
-      "readTime": 3,
-      "published": "2026-12-25T12:00:00.000Z",
-      "updated": "2026-12-26T02:47:55.370Z",
-      "importance": 9,
-      "importanceReason": "Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Christmas in Gaza: Wishes of peace and justice for all",
-          "publisher": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
-          "type": "primary",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T12:00:00.000Z",
-            "text": "Reported by UN News"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Wishes of peace and justice for all.",
-        "A recurring UPSC theme across previous year papers.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "yemen-women-forced-into-roadside-births-amid-fundi-2026-12-25",
-      "title": "Yemen: Women forced into roadside births amid funding cuts",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
-      "whyItMatters": "",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-01.jpg/image560x340cropped.jpg",
-      "imageCredit": "UN News",
-      "readTime": 3,
-      "published": "2026-12-25T12:00:00.000Z",
-      "updated": "2026-12-26T02:47:55.379Z",
-      "importance": 9,
-      "importanceReason": "Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Yemen: Women forced into roadside births amid funding cuts",
-          "publisher": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
-          "type": "primary",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T12:00:00.000Z",
-            "text": "Reported by UN News"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Yemen: Women forced into roadside births amid funding cuts.",
         "Has significant social and environmental implications.",
         "Add this to today’s current affairs revision list."
       ]
