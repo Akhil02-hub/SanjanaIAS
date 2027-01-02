@@ -1,144 +1,143 @@
 {
-  "updated": "2027-01-01T09:37:14.707Z",
+  "updated": "2027-01-02T03:11:00.190Z",
   "health": {
-    "checked": "2027-01-01T09:37:14.707Z",
+    "checked": "2027-01-02T03:11:00.190Z",
     "sources": [
       {
         "id": "un-news",
         "name": "UN News",
         "status": "ok",
-        "items": 24,
-        "added": 14,
-        "checked": "2027-01-01T09:37:14.707Z"
+        "items": 23,
+        "added": 15,
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "un-geneva",
         "name": "UN Geneva",
         "status": "not-configured",
-        "checked": "2027-01-01T09:37:14.707Z"
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "who",
         "name": "WHO",
         "status": "not-configured",
-        "checked": "2027-01-01T09:37:14.707Z"
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "world-bank",
         "name": "World Bank",
         "status": "not-configured",
-        "checked": "2027-01-01T09:37:14.707Z"
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "imf",
         "name": "IMF",
         "status": "not-configured",
-        "checked": "2027-01-01T09:37:14.707Z"
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "pib",
         "name": "PIB",
         "status": "no-new-articles",
-        "checked": "2027-01-01T09:37:14.707Z"
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "rbi",
         "name": "RBI",
-        "status": "failed",
-        "error": "HTTP 404",
-        "checked": "2027-01-01T09:37:14.707Z"
+        "status": "no-new-articles",
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "bbc-world",
         "name": "BBC News — World",
         "status": "ok",
-        "items": 37,
-        "added": 28,
-        "checked": "2027-01-01T09:37:14.707Z"
+        "items": 41,
+        "added": 33,
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "guardian-world",
         "name": "The Guardian — World",
         "status": "not-configured",
-        "checked": "2027-01-01T09:37:14.707Z"
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "ie-world",
         "name": "Indian Express — World",
         "status": "not-configured",
-        "checked": "2027-01-01T09:37:14.707Z"
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "ie-india",
         "name": "Indian Express — India",
         "status": "failed",
         "error": "HTTP 403",
-        "checked": "2027-01-01T09:37:14.707Z"
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "ie-hyderabad",
         "name": "Indian Express — Hyderabad",
         "status": "failed",
         "error": "HTTP 403",
-        "checked": "2027-01-01T09:37:14.707Z"
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "hindu-national",
         "name": "The Hindu — National",
         "status": "ok",
         "items": 50,
-        "added": 47,
-        "checked": "2027-01-01T09:37:14.707Z"
+        "added": 49,
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "hindu-international",
         "name": "The Hindu — International",
         "status": "ok",
         "items": 50,
-        "added": 28,
-        "checked": "2027-01-01T09:37:14.707Z"
+        "added": 38,
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "prs-india",
         "name": "PRS India",
         "status": "failed",
         "error": "HTTP 404",
-        "checked": "2027-01-01T09:37:14.707Z"
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "mea",
         "name": "MEA India",
         "status": "failed",
         "error": "HTTP 403",
-        "checked": "2027-01-01T09:37:14.707Z"
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "toi-india",
         "name": "Times of India — India",
         "status": "ok",
         "items": 20,
-        "added": 15,
-        "checked": "2027-01-01T09:37:14.707Z"
+        "added": 20,
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "hindu-telangana",
         "name": "The Hindu — Telangana",
         "status": "ok",
         "items": 50,
-        "added": 35,
-        "checked": "2027-01-01T09:37:14.707Z"
+        "added": 39,
+        "checked": "2027-01-02T03:11:00.190Z"
       },
       {
         "id": "siasat",
         "name": "The Siasat Daily — Telangana",
         "status": "failed",
         "error": "HTTP 429",
-        "checked": "2027-01-01T09:37:14.707Z"
+        "checked": "2027-01-02T03:11:00.190Z"
       }
     ],
-    "succeeded": 7,
-    "failed": 6,
-    "newTopics": 167
+    "succeeded": 8,
+    "failed": 5,
+    "newTopics": 194
   },
   "topics": [
     {
@@ -267,68 +266,6 @@
       ]
     },
     {
-      "id": "lok-sabha-to-take-up-jpc-extension-motions-on-simu-2026-12-25",
-      "title": "Lok Sabha to take up JPC extension motions on simultaneous elections, higher education Bills on December 28",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "Polity",
-      "tags": [
-        "Polity"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "These Bills are unlikely to be moved in the Budget Session of Parliament",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/xv1q87/article71857372.ece/alternates/LANDSCAPE_1200/20261224097L.jpg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-25T17:46:07.000Z",
-      "updated": "2026-12-26T02:47:58.937Z",
-      "importance": 79,
-      "importanceReason": "Maps to GS II. Signals constitutional legal. Signals economic consequence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Lok Sabha to take up JPC extension motions on simultaneous elections, higher education Bills on December 28",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/lok-sabha-to-take-up-jpc-extensions-motion-on-simultaneous-elections-higher-education-bills-on-december-28/article71856885.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "These Bills are unlikely to be moved in the Budget Session of Parliament",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T17:46:07.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Higher education Bills on December 28.",
-        "Raises important constitutional and legal questions.",
-        "Revise this topic in your daily prelims notes."
-      ]
-    },
-    {
       "id": "fm-sitharaman-hosts-women-mps-across-party-lines-a-2026-12-28",
       "title": "FM Sitharaman hosts women MPs across party lines at official residence; PM Modi attends gathering",
       "region": "india",
@@ -388,68 +325,6 @@
         "FM Sitharaman hosts women MPs across party lines.",
         "A recurring UPSC theme across previous year papers.",
         "Add to your GS II revision notes for prelims."
-      ]
-    },
-    {
-      "id": "lok-sabha-sets-new-record-with-154-private-members-2026-12-25",
-      "title": "Lok Sabha sets new record with 154 private members' bills introduced in a day",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "Polity",
-      "tags": [
-        "Polity"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "The Lok Sabha introduced 154 private members’ bills Thursday, setting a record for one-day introductions. The proposals addressed minority safety, snakebite prevention, lawyers’ protection, education, drug abuse, and community interests. Officials said 145 bills had been…",
-      "whyItMatters": "",
-      "image": "https://static.toiimg.com/photo/msid-137045790,imgsize-198502.cms",
-      "imageCredit": "Times of India — India",
-      "readTime": 3,
-      "published": "2026-12-25T16:38:19.000Z",
-      "updated": "2026-12-26T02:48:00.644Z",
-      "importance": 70,
-      "importanceReason": "Maps to GS II. Signals constitutional legal. Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Lok Sabha sets new record with 154 private members' bills introduced in a day",
-          "publisher": "Times of India — India",
-          "url": "https://timesofindia.indiatimes.com/india/lok-sabha-sets-new-record-with-154-private-members-bills-introduced-in-a-day/articleshow/137045645.cms",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "The Lok Sabha introduced 154 private members’ bills Thursday, setting a record for one-day introductions. The proposals addressed minority safety, snakebite prevention, lawyers’ protection, education, drug abuse, and community interests. Officials said 145 bills had been introduced in December 2021, during the 17th Lok Sabha. Private members’ bills let MPs raise concerns, though few complete Parliament’s process or become law.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T16:38:19.000Z",
-            "text": "Reported by Times of India — India"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Lok Sabha sets new record with 154 private members.",
-        "Raises important constitutional and legal questions.",
-        "Add this to today’s current affairs revision list."
       ]
     },
     {
@@ -638,69 +513,6 @@
         "Draft framework sets blending targets on alternative fuels.",
         "Frames a long-term policy question for government.",
         "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "cabinet-approves-revamped-model-bilateral-investme-2026-12-25",
-      "title": "Cabinet approves revamped model bilateral investment treaty to boost foreign investment",
-      "region": "india",
-      "regions": [
-        "india",
-        "world"
-      ],
-      "category": "International Relations",
-      "tags": [
-        "International Relations"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "The revamped BIT will replace an older version approved by the Union Cabinet headed by Prime Minister Narendra Modi in 2015",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/opinion/op-ed/e2cwrs/article71429062.ece/alternates/LANDSCAPE_1200/iStock-2194519260.jpg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-25T17:36:19.000Z",
-      "updated": "2026-12-26T02:47:58.956Z",
-      "importance": 66,
-      "importanceReason": "Maps to GS II. Signals economic consequence. Signals long term.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Cabinet approves revamped model bilateral investment treaty to boost foreign investment",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "The revamped BIT will replace an older version approved by the Union Cabinet headed by Prime Minister Narendra Modi in 2015",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T17:36:19.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Cabinet approves revamped model bilateral investment treaty.",
-        "Carries clear economic consequences worth noting.",
-        "Link to India’s foreign policy and neighbourhood themes."
       ]
     },
     {
@@ -1448,68 +1260,6 @@
       ]
     },
     {
-      "id": "financial-distress-could-be-behind-33-5-decline-in-2026-12-25",
-      "title": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "Polity",
-      "tags": [
-        "Polity"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "The Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/r2i7bm/article71857439.ece/alternates/LANDSCAPE_1200/18-KASHMIR%20BELIEF%20RAMADAN-SGR-20-02-2026.JPG",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-25T19:51:22.000Z",
-      "updated": "2026-12-26T02:47:58.844Z",
-      "importance": 59,
-      "importanceReason": "Maps to GS II. Signals environment social. Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "The Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T19:51:22.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Financial distress could be behind 33.5% decline.",
-        "A recurring UPSC theme across previous year papers.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
       "id": "political-parties-criticise-india-for-facilitating-2026-12-28",
       "title": "Political parties criticise India for facilitating Hasina's attempt to enter Bangladesh: BNP",
       "region": "india",
@@ -1573,69 +1323,6 @@
       ]
     },
     {
-      "id": "after-high-court-stay-on-women-assistance-scheme-p-2026-12-25",
-      "title": "After High Court stay on women assistance scheme, Punjab CM Mann says he would pursue legal, constitutional route to restore it",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "Polity",
-      "tags": [
-        "Polity",
-        "Governance"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "Assuring beneficiaries that they need not worry, the Chief Minister said he would pursue every possible legal and constitutional route",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/o92k2s/article71857336.ece/alternates/LANDSCAPE_1200/20261220435L.jpg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-25T17:07:27.000Z",
-      "updated": "2026-12-26T02:47:58.984Z",
-      "importance": 56,
-      "importanceReason": "Maps to GS II. Signals constitutional legal. Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "After High Court stay on women assistance scheme, Punjab CM Mann says he would pursue legal, constitutional route to restore it",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/punjab/after-high-court-stay-on-women-assistance-scheme-punjab-cm-mann-says-he-would-pursue-legal-constitutional-route-to-restore-it/article71856572.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "Assuring beneficiaries that they need not worry, the Chief Minister said he would pursue every possible legal and constitutional route",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T17:07:27.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "After High Court stay on women assistance scheme.",
-        "Has significant social and environmental implications.",
-        "Do not skip this in prelims revision notes."
-      ]
-    },
-    {
       "id": "telangana-to-establish-separate-commissions-for-sc-2026-12-29",
       "title": "Telangana to establish separate commissions for SCs and STs",
       "region": "telangana",
@@ -1695,6 +1382,68 @@
         "Telangana to establish separate commissions for SCs and STs.",
         "Raises important constitutional and legal questions.",
         "Add to your GS II revision notes for prelims."
+      ]
+    },
+    {
+      "id": "cuba-says-drones-built-at-bombed-military-site-wer-2027-01-01",
+      "title": "Cuba says drones built at bombed military site were strictly for defense",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "Security",
+      "tags": [
+        "Security"
+      ],
+      "gsPapers": [
+        "GS III"
+      ],
+      "summary": "U.S. President Donald Trump ‌said the strikes were meant to eliminate ‌Cuba’s “offensive ⁠drone and missile program” and ⁠that the site was building and testing attack drones",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/ytxnqt/article71881480.ece/alternates/LANDSCAPE_1200/Cuba_US_27179.jpg",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2027-01-01T18:58:23.000Z",
+      "updated": "2027-01-02T03:11:06.590Z",
+      "importance": 50,
+      "importanceReason": "Maps to GS III. Signals exam recurrence. Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Cuba says drones built at bombed military site were strictly for defense",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "U.S. President Donald Trump ‌said the strikes were meant to eliminate ‌Cuba’s “offensive ⁠drone and missile program” and ⁠that the site was building and testing attack drones",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T18:58:23.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS III.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Cuba says drones built at bombed military site.",
+        "A recurring UPSC theme across previous year papers.",
+        "Link to internal security and border management themes."
       ]
     },
     {
@@ -2566,65 +2315,65 @@
       ]
     },
     {
-      "id": "read-works-of-indian-thinkers-with-same-seriousnes-2026-12-25",
-      "title": "Read works of Indian thinkers with same seriousness as western philosophers: Rajnath Singh",
-      "region": "india",
+      "id": "iran-to-host-regional-summit-as-u-s-weighs-new-att-2027-01-01",
+      "title": "Iran to host regional summit as U.S. weighs new attacks",
+      "region": "world",
       "regions": [
-        "india"
+        "world"
       ],
-      "category": "Security",
+      "category": "International Relations",
       "tags": [
-        "Security"
+        "International Relations"
       ],
       "gsPapers": [
-        "GS III"
+        "GS II"
       ],
-      "summary": "Claiming that Maoism has come to an end in the country, the Defence Minister said, “the Red corridor has turned into development corridor under NDA government”",
+      "summary": "Mediators Qatar and Pakistan are expected to take part, as well as other countries involved in diplomatic efforts during the war, Iran's Foreign Ministry spokesman said;the exact date of the meeting was not specified",
       "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/stwitw/article71856086.ece/alternates/LANDSCAPE_1200/_DSC0683.JPG",
-      "imageCredit": "The Hindu — Telangana",
+      "image": "https://th-i.thgim.com/public/incoming/9r7lfz/article71879755.ece/alternates/LANDSCAPE_1200/2026-04-05T170243Z_57325735_RC23JKAM7M34_RTRMADP_3_IRAN-CRISIS.JPG",
+      "imageCredit": "The Hindu — International",
       "readTime": 3,
-      "published": "2026-12-25T10:19:41.000Z",
-      "updated": "2026-12-26T02:48:01.126Z",
-      "importance": 50,
-      "importanceReason": "Maps to GS III. Signals exam recurrence. Signals india impact.",
+      "published": "2027-01-01T09:54:04.000Z",
+      "updated": "2027-01-02T03:11:06.675Z",
+      "importance": 47,
+      "importanceReason": "Maps to GS II. Signals constitutional legal. Signals exam recurrence.",
       "curated": false,
       "sources": [
         {
-          "title": "Read works of Indian thinkers with same seriousness as western philosophers: Rajnath Singh",
-          "publisher": "The Hindu — Telangana",
-          "url": "https://www.thehindu.com/news/national/read-works-of-indian-thinkers-with-same-seriousness-as-western-philosophers-rajnath-singh/article71856037.ece",
+          "title": "Iran to host regional summit as U.S. weighs new attacks",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece",
           "type": "reporting",
-          "date": "2026-12-25"
+          "date": "2027-01-01"
         }
       ],
       "sections": {
-        "event": "Claiming that Maoism has come to an end in the country, the Defence Minister said, “the Red corridor has turned into development corridor under NDA government”",
+        "event": "Mediators Qatar and Pakistan are expected to take part, as well as other countries involved in diplomatic efforts during the war, Iran's Foreign Ministry spokesman said;the exact date of the meeting was not specified",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-25T10:19:41.000Z",
-            "text": "Reported by The Hindu — Telangana"
+            "date": "2027-01-01T09:54:04.000Z",
+            "text": "Reported by The Hindu — International"
           }
         ],
         "data": [],
         "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
+        "india": "",
         "telangana": "",
         "challenges": "",
         "solutions": "",
-        "upsc": "Auto-tagged to GS III.",
+        "upsc": "Auto-tagged to GS II.",
         "prelimsNotes": [],
         "mainsNotes": []
       },
       "prelimsQuestions": [],
       "mainsQuestions": [],
       "summaryPoints": [
-        "Read works of Indian thinkers with same seriousness.",
+        "Iran to host regional summit as U.S. weighs new.",
         "A recurring UPSC theme across previous year papers.",
-        "Link to internal security and border management themes."
+        "Revise with GS II prelims and mains notes."
       ]
     },
     {
@@ -2876,47 +2625,47 @@
       ]
     },
     {
-      "id": "railways-amendment-bill-to-be-introduced-on-mon-pr-2026-12-25",
-      "title": "Railways amendment bill to be introduced on Mon proposes Rs 3k spot fine for linen theft, seat damage",
+      "id": "assam-cm-hopes-state-becomes-a-rare-earth-minerals-2027-01-01",
+      "title": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
       "region": "india",
       "regions": [
         "india"
       ],
-      "category": "Polity",
+      "category": "Economy",
       "tags": [
-        "Polity"
+        "Economy"
       ],
       "gsPapers": [
-        "GS II"
+        "GS III"
       ],
-      "summary": "Railways amendment bill to be introduced on Mon proposes Rs 3k spot fine for linen theft, seat damage",
+      "summary": "Chief Minister Himanta Biswa Sarma says the State is exploring rare earth mineral deposits in 16 locations, and Karbi Anglong’s Jashora block has been identified for potential auction",
       "whyItMatters": "",
-      "image": "https://static.toiimg.com/photo/msid-137047420,imgsize-104150.cms",
-      "imageCredit": "Times of India — India",
+      "image": "https://th-i.thgim.com/public/incoming/vf9c1b/article71881522.ece/alternates/LANDSCAPE_1200/20270101186L.jpg",
+      "imageCredit": "The Hindu — National",
       "readTime": 3,
-      "published": "2026-12-25T17:58:49.000Z",
-      "updated": "2026-12-26T02:48:00.632Z",
-      "importance": 47,
-      "importanceReason": "Maps to GS II. Signals constitutional legal. Signals exam recurrence.",
+      "published": "2027-01-01T20:23:28.000Z",
+      "updated": "2027-01-02T03:11:06.159Z",
+      "importance": 45,
+      "importanceReason": "Maps to GS III. Signals economic consequence. Signals exam recurrence.",
       "curated": false,
       "sources": [
         {
-          "title": "Railways amendment bill to be introduced on Mon proposes Rs 3k spot fine for linen theft, seat damage",
-          "publisher": "Times of India — India",
-          "url": "https://timesofindia.indiatimes.com/india/railways-amendment-bill-to-be-introduced-on-mon-proposes-rs-3k-spot-fine-for-linen-theft-seat-damage/articleshow/137047388.cms",
+          "title": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
           "type": "reporting",
-          "date": "2026-12-25"
+          "date": "2027-01-01"
         }
       ],
       "sections": {
-        "event": "Railways amendment bill to be introduced on Mon proposes Rs 3k spot fine for linen theft, seat damage",
+        "event": "Chief Minister Himanta Biswa Sarma says the State is exploring rare earth mineral deposits in 16 locations, and Karbi Anglong’s Jashora block has been identified for potential auction",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-25T17:58:49.000Z",
-            "text": "Reported by Times of India — India"
+            "date": "2027-01-01T20:23:28.000Z",
+            "text": "Reported by The Hindu — National"
           }
         ],
         "data": [],
@@ -2925,16 +2674,16 @@
         "telangana": "",
         "challenges": "",
         "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
+        "upsc": "Auto-tagged to GS III.",
         "prelimsNotes": [],
         "mainsNotes": []
       },
       "prelimsQuestions": [],
       "mainsQuestions": [],
       "summaryPoints": [
-        "Railways amendment bill to be introduced.",
+        "Assam CM hopes State becomes a rare earth minerals.",
         "A recurring UPSC theme across previous year papers.",
-        "Add this to today’s current affairs revision list."
+        "Revise with GS III prelims and mains notes."
       ]
     },
     {
@@ -3186,6 +2935,64 @@
       ]
     },
     {
+      "id": "after-muizzu-s-attack-delhi-says-maldives-remains--2027-01-01",
+      "title": "After Muizzu's attack, Delhi says Maldives remains an important ally",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "India said immigration procedures were followed in denying entry to Maldivian official Mohamed Latheef at Chennai airport, amid tensions over President Mohamed Muizzu's allegations of undue Indian influence. Government sources cited Latheef's alleged anti-India activities and…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-137233213,imgsize-1553679.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2027-01-01T19:08:31.000Z",
+      "updated": "2027-01-02T03:11:08.205Z",
+      "importance": 44,
+      "importanceReason": "Signals economic consequence. Signals long term. Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "After Muizzu's attack, Delhi says Maldives remains an important ally",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/after-muizzus-attack-delhi-says-maldives-remains-an-important-ally/articleshow/137233144.cms",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "India said immigration procedures were followed in denying entry to Maldivian official Mohamed Latheef at Chennai airport, amid tensions over President Mohamed Muizzu's allegations of undue Indian influence. Government sources cited Latheef's alleged anti-India activities and association with the 'India Out' campaign. The MEA reiterated India's commitment to friendly and longstanding ties with Maldives under its Neighbourhood First policy.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T19:08:31.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Delhi says Maldives remains an important ally.",
+        "Carries national significance for Parliament and policy.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
       "id": "turkey-says-offloaded-russian-air-defence-systems--2026-12-30",
       "title": "Turkey says offloaded Russian air defence systems, easing U.S. tensions",
       "region": "world",
@@ -3434,68 +3241,6 @@
       ]
     },
     {
-      "id": "bharat-taxi-india-s-first-cooperative-ride-hailing-2026-12-25",
-      "title": "Bharat Taxi, India’s first cooperative ride hailing app, sees 15,000 driver registrations",
-      "region": "telangana",
-      "regions": [
-        "telangana"
-      ],
-      "category": "Geography",
-      "tags": [
-        "Geography"
-      ],
-      "gsPapers": [
-        "GS I"
-      ],
-      "summary": "Bharat Taxi, India’s first cooperative ride hailing app, sees 15,000 driver registrations",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%237c2d12%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3ETELANGANA%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-25T14:05:23.000Z",
-      "updated": "2026-12-26T02:48:01.082Z",
-      "importance": 41,
-      "importanceReason": "Maps to GS I. Signals india impact.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Bharat Taxi, India’s first cooperative ride hailing app, sees 15,000 driver registrations",
-          "publisher": "The Hindu — Telangana",
-          "url": "https://www.thehindu.com/news/national/telangana/bharat-taxi-indias-first-cooperative-ride-hailing-app-sees-15000-driver-registrations/article71856636.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "Bharat Taxi, India’s first cooperative ride hailing app, sees 15,000 driver registrations",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T14:05:23.000Z",
-            "text": "Reported by The Hindu — Telangana"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "Telangana-specific item.",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS I.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "India’s first cooperative ride hailing app.",
-        "Directly affects India’s domestic policy and governance choices.",
-        "Revise with GS I prelims and mains notes."
-      ]
-    },
-    {
       "id": "matsya-vahini-scheme-fails-to-attract-fish-vendors-2026-12-31",
       "title": "Matsya Vahini scheme fails to attract fish vendors in Karnataka over high costs",
       "region": "india",
@@ -3679,6 +3424,130 @@
         "Rajya Sabha clears Bill on protecting GI products.",
         "Raises important constitutional and legal questions.",
         "Revise with GS III prelims and mains notes."
+      ]
+    },
+    {
+      "id": "the-tour-guides-who-open-the-un-s-doors-to-the-wor-2027-01-01",
+      "title": "The tour guides who open the UN’s doors to the world",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "International Relations",
+      "tags": [
+        "International Relations"
+      ],
+      "gsPapers": [
+        "GS II"
+      ],
+      "summary": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world come together to keep the peace and do good for needy children and other people all…",
+      "whyItMatters": "",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/04-11-2022-UN-Tour%20Guides%20UN7941199.jpg/image560x340cropped.jpg",
+      "imageCredit": "UN News",
+      "readTime": 3,
+      "published": "2027-01-01T12:00:00.000Z",
+      "updated": "2027-01-02T03:11:00.354Z",
+      "importance": 36,
+      "importanceReason": "Maps to GS II. Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "The tour guides who open the UN’s doors to the world",
+          "publisher": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2027/01/1169095",
+          "type": "primary",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world come together to keep the peace and do good for needy children and other people all over the world.”",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T12:00:00.000Z",
+            "text": "Reported by UN News"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS II.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "The tour guides who open the UN’s doors.",
+        "A recurring UPSC theme across previous year papers.",
+        "Track official statements before the next mains answer."
+      ]
+    },
+    {
+      "id": "u-s-israel-strikes-on-iran-live-updates-trump-says-2027-01-02",
+      "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's guards targeting 'U.S., Israeli targets'",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "Security",
+      "tags": [
+        "Security"
+      ],
+      "gsPapers": [
+        "GS III"
+      ],
+      "summary": "Iranian state media reports explosions in Tehran and other cities",
+      "whyItMatters": "",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "imageCredit": "SanjanaIAS category illustration",
+      "readTime": 3,
+      "published": "2027-01-02T02:50:24.000Z",
+      "updated": "2027-01-02T03:11:06.502Z",
+      "importance": 36,
+      "importanceReason": "Maps to GS III. Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's guards targeting 'U.S., Israeli targets'",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+          "type": "reporting",
+          "date": "2027-01-02"
+        }
+      ],
+      "sections": {
+        "event": "Iranian state media reports explosions in Tehran and other cities",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-02T02:50:24.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS III.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Trump says U.S. struck Iran in missile.",
+        "A recurring UPSC theme across previous year papers.",
+        "Note the international angle for mains answers."
       ]
     },
     {
@@ -5420,47 +5289,43 @@
       ]
     },
     {
-      "id": "drdo-successfully-completes-deep-dive-trials-of-in-2026-12-26",
-      "title": "DRDO successfully completes deep-dive trials of indigenous autonomous underwater vehicle in Arabian Sea",
+      "id": "maldives-has-important-place-in-india-s-neighbourh-2027-01-01",
+      "title": "Maldives has important place in India’s Neighbourhood First policy: MEA",
       "region": "india",
       "regions": [
         "india"
       ],
-      "category": "Security",
-      "tags": [
-        "Security"
-      ],
-      "gsPapers": [
-        "GS III"
-      ],
-      "summary": "According to the Ministry of Defence, the three-day trials, conducted in December 2026, saw the HEAUV undertake multiple dives, demonstrating its autonomous navigation, guidance and control systems, along with an indigenously developed autopilot",
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "New Delhi’s response comes a day after Maldivian President Muizzu referred to ‘a neighbour’ that ‘wants to cause us harm of every kind’",
       "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/rl1tty/article71856498.ece/alternates/LANDSCAPE_1200/HaXlUHQbgAAm3GG.jpg",
-      "imageCredit": "The Hindu — National",
+      "image": "https://th-i.thgim.com/public/incoming/44plky/article71881299.ece/alternates/LANDSCAPE_1200/20270101449L.jpg",
+      "imageCredit": "The Hindu — International",
       "readTime": 3,
-      "published": "2026-12-26T02:01:31.000Z",
-      "updated": "2026-12-26T02:47:58.812Z",
-      "importance": 36,
-      "importanceReason": "Maps to GS III. Signals exam recurrence.",
+      "published": "2027-01-01T16:34:20.000Z",
+      "updated": "2027-01-02T03:11:06.623Z",
+      "importance": 35,
+      "importanceReason": "Signals long term. Signals national significance. Signals india impact.",
       "curated": false,
       "sources": [
         {
-          "title": "DRDO successfully completes deep-dive trials of indigenous autonomous underwater vehicle in Arabian Sea",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece",
+          "title": "Maldives has important place in India’s Neighbourhood First policy: MEA",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/national/maldives-has-important-place-in-indias-neighbourhood-first-policy-mea/article71881170.ece",
           "type": "reporting",
-          "date": "2026-12-26"
+          "date": "2027-01-01"
         }
       ],
       "sections": {
-        "event": "According to the Ministry of Defence, the three-day trials, conducted in December 2026, saw the HEAUV undertake multiple dives, demonstrating its autonomous navigation, guidance and control systems, along with an indigenously developed autopilot",
+        "event": "New Delhi’s response comes a day after Maldivian President Muizzu referred to ‘a neighbour’ that ‘wants to cause us harm of every kind’",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-26T02:01:31.000Z",
-            "text": "Reported by The Hindu — National"
+            "date": "2027-01-01T16:34:20.000Z",
+            "text": "Reported by The Hindu — International"
           }
         ],
         "data": [],
@@ -5469,78 +5334,16 @@
         "telangana": "",
         "challenges": "",
         "solutions": "",
-        "upsc": "Auto-tagged to GS III.",
+        "upsc": "Auto-tagged to no paper.",
         "prelimsNotes": [],
         "mainsNotes": []
       },
       "prelimsQuestions": [],
       "mainsQuestions": [],
       "summaryPoints": [
-        "DRDO successfully completes deep-dive trials of indigenous autonomous underwater.",
-        "A recurring UPSC theme across previous year papers.",
+        "Maldives has important place in India’s Neighbourhood First policy.",
+        "Frames a long-term policy question for government.",
         "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "finland-reports-new-suspected-russian-plane-violat-2026-12-26",
-      "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "Security",
-      "tags": [
-        "Security"
-      ],
-      "gsPapers": [
-        "GS III"
-      ],
-      "summary": "The Defence Ministry said the plane was monitored over the Gulf of Finland near the southern city of Porvoo",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/bah24l/article71858328.ece/alternates/LANDSCAPE_1200/Finnish-presideGLGGVUFT2.3.jpg.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-26T02:33:22.000Z",
-      "updated": "2026-12-26T02:47:59.137Z",
-      "importance": 36,
-      "importanceReason": "Maps to GS III. Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "The Defence Ministry said the plane was monitored over the Gulf of Finland near the southern city of Porvoo",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T02:33:22.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS III.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Finland reports new suspected Russian plane violation after protest.",
-        "A recurring UPSC theme across previous year papers.",
-        "Do not skip this in prelims revision notes."
       ]
     },
     {
@@ -5657,64 +5460,6 @@
         "No penalty in trade deal with U.S. if India.",
         "Raises important constitutional and legal questions.",
         "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "japan-approves-a-record-82-8-billion-defense-budge-2026-12-25",
-      "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Japan’s Cabinet has approved a record defense budget of more than $82.8 billion for the coming year, focusing on drones and stealth capabilities",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/ip8ftd/article71856004.ece/alternates/LANDSCAPE_1200/2026-12-21T094456Z_1349271607_RC2AAPAK5943_RTRMADP_3_JAPAN-BOJ-POLITICS.JPG",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-25T09:37:02.000Z",
-      "updated": "2026-12-26T02:47:59.261Z",
-      "importance": 34,
-      "importanceReason": "Signals constitutional legal. Signals economic consequence. Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "Japan’s Cabinet has approved a record defense budget of more than $82.8 billion for the coming year, focusing on drones and stealth capabilities",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T09:37:02.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Japan approves a record $82.8 billion defense budget.",
-        "Carries national significance for Parliament and policy.",
-        "Note the international angle for mains answers."
       ]
     },
     {
@@ -6005,6 +5750,192 @@
         "A dangerous violation of sovereignty | The Hindu Editorial.",
         "Carries national significance for Parliament and policy.",
         "Track official statements before the next mains answer."
+      ]
+    },
+    {
+      "id": "farmers-demand-water-release-from-kuppanatham-dam--2027-01-01",
+      "title": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Agriculture",
+      "tags": [
+        "Agriculture"
+      ],
+      "gsPapers": [
+        "GS III"
+      ],
+      "summary": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/g461xk/article71880864.ece/alternates/LANDSCAPE_1200/dam-15.jpeg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T19:26:00.000Z",
+      "updated": "2027-01-02T03:11:06.176Z",
+      "importance": 27,
+      "importanceReason": "Maps to GS III.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T19:26:00.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS III.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Farmers demand water release from Kuppanatham dam in Tiruvannamalai.",
+        "Important for agriculture questions on farmers and crop policy.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "karnataka-tomato-prices-plunge-farmers-struggle-to-2027-01-01",
+      "title": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "Agriculture",
+      "tags": [
+        "Agriculture"
+      ],
+      "gsPapers": [
+        "GS III"
+      ],
+      "summary": "While the wholesale price at most APMCs is ₹15 per kg, APMCs in Kolar and Bengaluru South district recorded prices as low as ₹6 and ₹8 per kg, respectively, on Friday (January 1, 2027). Bangarpet APMC recorded ₹10 per kg.",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/jvwxeh/article71881490.ece/alternates/LANDSCAPE_1200/IMG-20270101-WA0034.JPG",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T19:24:35.000Z",
+      "updated": "2027-01-02T03:11:06.195Z",
+      "importance": 27,
+      "importanceReason": "Maps to GS III.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "While the wholesale price at most APMCs is ₹15 per kg, APMCs in Kolar and Bengaluru South district recorded prices as low as ₹6 and ₹8 per kg, respectively, on Friday (January 1, 2027). Bangarpet APMC recorded ₹10 per kg.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T19:24:35.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS III.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Farmers struggle to recover money invested for cultivation.",
+        "Important for agriculture questions on farmers and crop policy.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "grmb-asks-a-p-to-submit-dpr-of-chintalapudi-lis-2027-01-01",
+      "title": "GRMB asks A.P. to submit DPR of Chintalapudi LIS",
+      "region": "telangana",
+      "regions": [
+        "telangana"
+      ],
+      "category": "Geography",
+      "tags": [
+        "Geography"
+      ],
+      "gsPapers": [
+        "GS I"
+      ],
+      "summary": "The river board says A.P. did not respond to its three previous letters for the same",
+      "whyItMatters": "",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%237c2d12%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3ETELANGANA%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "imageCredit": "SanjanaIAS category illustration",
+      "readTime": 3,
+      "published": "2027-01-01T16:00:38.000Z",
+      "updated": "2027-01-02T03:11:08.395Z",
+      "importance": 27,
+      "importanceReason": "Maps to GS I.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "GRMB asks A.P. to submit DPR of Chintalapudi LIS",
+          "publisher": "The Hindu — Telangana",
+          "url": "https://www.thehindu.com/news/national/telangana/grmb-asks-ap-to-submit-dpr-of-chintalapudi-lis/article71881098.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "The river board says A.P. did not respond to its three previous letters for the same",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T16:00:38.000Z",
+            "text": "Reported by The Hindu — Telangana"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "Telangana-specific item.",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to GS I.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "GRMB asks A.P. to submit DPR of Chintalapudi LIS.",
+        "Important for geography questions on places and resources.",
+        "Add to your GS I revision notes for prelims."
       ]
     },
     {
@@ -8441,8 +8372,8 @@
       ]
     },
     {
-      "id": "entrepreneurs-innovators-key-to-india-s-transforma-2026-12-25",
-      "title": "Entrepreneurs, innovators key to India’s transformation, says Vice-President C.P. Radhakrishnan",
+      "id": "high-court-revives-1988-case-against-rajasthan-bjp-2027-01-01",
+      "title": "High Court revives 1988 case against Rajasthan BJP president, 28 others",
       "region": "india",
       "regions": [
         "india"
@@ -8450,33 +8381,33 @@
       "category": "General Studies",
       "tags": [],
       "gsPapers": [],
-      "summary": "Youth should aspire to become entrepreneurs rather than merely employees, says Radhakrishnan",
+      "summary": "The 38-year-old case pertained to an alleged incident of forcible entry into a woman’s house in Pali, her assault, damage to the household belongings and setting her scooter on fire",
       "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/drui9i/article71857422.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-25%20at%2018.35.19.JPEG",
+      "image": "https://th-i.thgim.com/public/incoming/213nz8/article71881523.ece/alternates/LANDSCAPE_1200/3col_with_2col_G7MGM561B.3.jpg.jpg",
       "imageCredit": "The Hindu — National",
       "readTime": 3,
-      "published": "2026-12-25T18:59:18.000Z",
-      "updated": "2026-12-26T02:47:58.899Z",
-      "importance": 27,
-      "importanceReason": "Signals national significance. Signals india impact.",
+      "published": "2027-01-01T20:48:17.000Z",
+      "updated": "2027-01-02T03:11:06.152Z",
+      "importance": 25,
+      "importanceReason": "Signals constitutional legal. Signals national significance.",
       "curated": false,
       "sources": [
         {
-          "title": "Entrepreneurs, innovators key to India’s transformation, says Vice-President C.P. Radhakrishnan",
+          "title": "High Court revives 1988 case against Rajasthan BJP president, 28 others",
           "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/karnataka/entrepreneurs-innovators-key-to-indias-transformation-says-vice-president-cp-radhakrishnan/article71856819.ece",
+          "url": "https://www.thehindu.com/news/national/rajasthan/high-court-revives-1988-case-against-rajasthan-bjp-president-28-others/article71880735.ece",
           "type": "reporting",
-          "date": "2026-12-25"
+          "date": "2027-01-01"
         }
       ],
       "sections": {
-        "event": "Youth should aspire to become entrepreneurs rather than merely employees, says Radhakrishnan",
+        "event": "The 38-year-old case pertained to an alleged incident of forcible entry into a woman’s house in Pali, her assault, damage to the household belongings and setting her scooter on fire",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-25T18:59:18.000Z",
+            "date": "2027-01-01T20:48:17.000Z",
             "text": "Reported by The Hindu — National"
           }
         ],
@@ -8493,321 +8424,9 @@
       "prelimsQuestions": [],
       "mainsQuestions": [],
       "summaryPoints": [
-        "Entrepreneurs, innovators key to India’s transformation.",
-        "Directly affects India’s domestic policy and governance choices.",
+        "High Court revives 1988 case against Rajasthan BJP president.",
+        "Carries national significance for Parliament and policy.",
         "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "vijay-invites-southern-states-chief-ministers-to-v-2026-12-25",
-      "title": "Vijay invites southern States’ Chief Ministers to Vettri Tamil Nadu Thiruvizha; Shivakumar confirms participation",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "Agriculture",
-      "tags": [
-        "Agriculture"
-      ],
-      "gsPapers": [
-        "GS III"
-      ],
-      "summary": "The three-day art and cultural festival scheduled to be held in Madurai from January 12 to 14, 2027 will showcase T.N.’s traditional arts and crafts and provide a vibrant platform for artisans, farmers and youth to showcase their talent and enterprise to a wider audience",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/wp1fv2/article71856672.ece/alternates/LANDSCAPE_1200/2085_16_10_2026_16_52_52_2_DSC_2726.JPG",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-25T17:47:04.000Z",
-      "updated": "2026-12-26T02:47:58.932Z",
-      "importance": 27,
-      "importanceReason": "Maps to GS III.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Vijay invites southern States’ Chief Ministers to Vettri Tamil Nadu Thiruvizha; Shivakumar confirms participation",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/vijay-invites-southern-states-chief-ministers-to-vettri-tamil-nadu-thiruvizha-shivakumar-confirms-attendance/article71856613.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "The three-day art and cultural festival scheduled to be held in Madurai from January 12 to 14, 2027 will showcase T.N.’s traditional arts and crafts and provide a vibrant platform for artisans, farmers and youth to showcase their talent and enterprise to a wider audience",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T17:47:04.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS III.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Vijay invites southern States’ Chief Ministers.",
-        "Important for agriculture questions on farmers and crop policy.",
-        "Revise this topic in your daily prelims notes."
-      ]
-    },
-    {
-      "id": "bengal-cm-launches-1-610-crore-agriculture-scheme--2026-12-25",
-      "title": "Bengal CM launches ₹1,610 crore agriculture scheme for 33 lakh farmers",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "Governance",
-      "tags": [
-        "Governance",
-        "Agriculture"
-      ],
-      "gsPapers": [
-        "GS II",
-        "GS III"
-      ],
-      "summary": "Farmers with over 40 decimals of land will get ₹6,000, and those with land below 40 decimals will get ₹4,000 under the Atal Krishak Samman Nidhi scheme",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/pmmoia/article71855962.ece/alternates/LANDSCAPE_1200/Singur-back-on-G38GVH4HA.3.jpg.jpg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-25T17:30:48.000Z",
-      "updated": "2026-12-26T02:47:58.967Z",
-      "importance": 27,
-      "importanceReason": "Maps to GS II, GS III.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Bengal CM launches ₹1,610 crore agriculture scheme for 33 lakh farmers",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/west-bengal/bengal-cm-launches-scheme-for-financial-aid-to-farmers-1610-cr-to-be-transferred-to-33-lakh/article71855956.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "Farmers with over 40 decimals of land will get ₹6,000, and those with land below 40 decimals will get ₹4,000 under the Atal Krishak Samman Nidhi scheme",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T17:30:48.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II, GS III.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Bengal CM launches ₹1,610 crore agriculture scheme.",
-        "Important for governance questions on delivery and accountability.",
-        "Revise this topic in your daily prelims notes."
-      ]
-    },
-    {
-      "id": "farmers-protest-private-lenders-over-evictions-ami-2026-12-25",
-      "title": "Farmers protest private lenders over evictions amid debt crisis in Karnataka",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "Agriculture",
-      "tags": [
-        "Agriculture"
-      ],
-      "gsPapers": [
-        "GS III"
-      ],
-      "summary": "Farmers alleged that finance company staff — who had been exerting constant pressure for repayment — evicted six family members, including an infant, from the house and locked the premises. As a result, the family was left with no choice but to live on the street in the biting…",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/rn4rjj/article71857292.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-25%20at%2017.10.06.JPEG",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-25T16:45:22.000Z",
-      "updated": "2026-12-26T02:47:59.010Z",
-      "importance": 27,
-      "importanceReason": "Maps to GS III.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Farmers protest private lenders over evictions amid debt crisis in Karnataka",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/karnataka/farmers-protest-against-private-lenders-over-evictions-amid-debt-crisis/article71855849.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "Farmers alleged that finance company staff — who had been exerting constant pressure for repayment — evicted six family members, including an infant, from the house and locked the premises. As a result, the family was left with no choice but to live on the street in the biting cold",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T16:45:22.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS III.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Farmers protest private lenders over evictions amid debt crisis.",
-        "Important for agriculture questions on farmers and crop policy.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "dr-congo-s-capital-kinshasa-floods-leave-at-least--2026-12-25",
-      "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "Geography",
-      "tags": [
-        "Geography"
-      ],
-      "gsPapers": [
-        "GS I"
-      ],
-      "summary": "Kinshasa provincial governor Daniel Bumba said clogged rivers had overflowed and buildings collapsed.",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/j2dwmv/article71857446.ece/alternates/LANDSCAPE_1200/AP12_25_2026_000351B.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-25T20:23:39.000Z",
-      "updated": "2026-12-26T02:47:59.163Z",
-      "importance": 27,
-      "importanceReason": "Maps to GS I.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "Kinshasa provincial governor Daniel Bumba said clogged rivers had overflowed and buildings collapsed.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T20:23:39.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS I.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "DR Congo’s capital Kinshasa floods leave.",
-        "Important for geography questions on places and resources.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "43-92-of-jawahar-lift-irrigation-scheme-completed--2026-12-25",
-      "title": "43.92% of Jawahar Lift Irrigation Scheme completed, Deputy CM inspects project works in Khammam district",
-      "region": "telangana",
-      "regions": [
-        "telangana"
-      ],
-      "category": "Governance",
-      "tags": [
-        "Governance"
-      ],
-      "gsPapers": [
-        "GS II"
-      ],
-      "summary": "43.92% of Jawahar Lift Irrigation Scheme completed, Deputy CM inspects project works in Khammam district",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%237c2d12%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3ETELANGANA%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-25T13:31:27.000Z",
-      "updated": "2026-12-26T02:48:01.095Z",
-      "importance": 27,
-      "importanceReason": "Maps to GS II.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "43.92% of Jawahar Lift Irrigation Scheme completed, Deputy CM inspects project works in Khammam district",
-          "publisher": "The Hindu — Telangana",
-          "url": "https://www.thehindu.com/news/national/telangana/4392-of-jawahar-lift-irrigation-scheme-completed-deputy-cm-inspects-project-works-in-khammam-district/article71856346.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "43.92% of Jawahar Lift Irrigation Scheme completed, Deputy CM inspects project works in Khammam district",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T13:31:27.000Z",
-            "text": "Reported by The Hindu — Telangana"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "Telangana-specific item.",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to GS II.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "43.92% of Jawahar Lift Irrigation Scheme completed.",
-        "Important for governance questions on delivery and accountability.",
-        "Revise with GS II prelims and mains notes."
       ]
     },
     {
@@ -9333,66 +8952,8 @@
       ]
     },
     {
-      "id": "rahul-accuses-bjp-of-promoting-agenda-to-dismantle-2026-12-25",
-      "title": "Rahul accuses BJP of promoting agenda to ‘dismantle reservations, weaken constitution’",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The Leader of the Opposition says the BJP keeps dreaming of ‘reservation-free’ India, but the people will remove those who strip them of their rights from power",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/fhka7g/article71857278.ece/alternates/LANDSCAPE_1200/TH24-Sobhana-ThG7VGVSU18.3.jpg.jpg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-25T16:38:48.000Z",
-      "updated": "2026-12-26T02:47:59.024Z",
-      "importance": 25,
-      "importanceReason": "Signals constitutional legal. Signals india impact.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Rahul accuses BJP of promoting agenda to ‘dismantle reservations, weaken constitution’",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/rahul-accuses-bjp-of-promoting-agenda-to-dismantle-reservations-weaken-constitution/article71856583.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "The Leader of the Opposition says the BJP keeps dreaming of ‘reservation-free’ India, but the people will remove those who strip them of their rights from power",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T16:38:48.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Rahul accuses BJP of promoting agenda to ‘dismantle reservations.",
-        "Directly affects India’s domestic policy and governance choices.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "finnish-president-says-downed-object-was-likely-ru-2026-12-25",
-      "title": "Finnish President says downed object was likely Russian cruise missile",
+      "id": "ukraine-says-russian-attacks-kill-6-as-both-sides--2027-01-01",
+      "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
       "region": "world",
       "regions": [
         "world"
@@ -9400,33 +8961,33 @@
       "category": "General Studies",
       "tags": [],
       "gsPapers": [],
-      "summary": "Alexander Stubb said at a news conference that there was “no reason to believe” the incident was a “deliberate directed act against Finland, at least not so far",
+      "summary": "In his New Year's address to the nation, Ukrainian President Volodymyr Zelenskyy spoke of “treachery and injustice,” saying Ukraine had been “blinded during attacks” in 2026",
       "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/ioqkgx/article71856857.ece/alternates/LANDSCAPE_1200/2026-12-25T111132Z_976989630_RC2YEPAR6FY2_RTRMADP_3_UKRAINE-CRISIS-FINLAND-RUSSIA.JPG",
+      "image": "https://th-i.thgim.com/public/incoming/fdwoub/article71879975.ece/alternates/LANDSCAPE_1200/2026-12-31T182517Z_723332585_RC2XIPAYO8RY_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE.JPG",
       "imageCredit": "The Hindu — International",
       "readTime": 3,
-      "published": "2026-12-25T14:34:08.000Z",
-      "updated": "2026-12-26T02:47:59.203Z",
-      "importance": 25,
-      "importanceReason": "Signals constitutional legal. Signals national significance.",
+      "published": "2027-01-01T11:14:25.000Z",
+      "updated": "2027-01-02T03:11:06.656Z",
+      "importance": 23,
+      "importanceReason": "Signals economic consequence. Signals national significance.",
       "curated": false,
       "sources": [
         {
-          "title": "Finnish President says downed object was likely Russian cruise missile",
+          "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
           "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece",
+          "url": "https://www.thehindu.com/news/international/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article71879908.ece",
           "type": "reporting",
-          "date": "2026-12-25"
+          "date": "2027-01-01"
         }
       ],
       "sections": {
-        "event": "Alexander Stubb said at a news conference that there was “no reason to believe” the incident was a “deliberate directed act against Finland, at least not so far",
+        "event": "In his New Year's address to the nation, Ukrainian President Volodymyr Zelenskyy spoke of “treachery and injustice,” saying Ukraine had been “blinded during attacks” in 2026",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-25T14:34:08.000Z",
+            "date": "2027-01-01T11:14:25.000Z",
             "text": "Reported by The Hindu — International"
           }
         ],
@@ -9443,67 +9004,9 @@
       "prelimsQuestions": [],
       "mainsQuestions": [],
       "summaryPoints": [
-        "Finnish President says downed object was likely Russian cruise.",
+        "Ukraine says Russian attacks kill 6.",
         "Carries national significance for Parliament and policy.",
         "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "china-urges-trump-to-block-u-s-chip-bill-warns-of--2026-12-25",
-      "title": "China urges Trump to block U.S. chip Bill, warns of 'resolute' countermeasures",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/sxvrz3/article71856311.ece/alternates/LANDSCAPE_1200/2025-06-19T091036Z_2099902202_RC2V4CAB1L4V_RTRMADP_3_IRAN-NUCLEAR-CHINA-ISRAEL.JPG",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-25T11:48:00.000Z",
-      "updated": "2026-12-26T02:47:59.232Z",
-      "importance": 25,
-      "importanceReason": "Signals constitutional legal. Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "China urges Trump to block U.S. chip Bill, warns of 'resolute' countermeasures",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T11:48:00.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "China urges Trump to block U.S. chip Bill.",
-        "Raises important constitutional and legal questions.",
-        "Track official statements before the next mains answer."
       ]
     },
     {
@@ -10261,64 +9764,6 @@
       ]
     },
     {
-      "id": "israeli-pm-eisenkot-speaks-with-top-democrats-to-r-2026-12-25",
-      "title": "Israeli PM Eisenkot speaks with top Democrats to reset ties",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Eisenkot's office said he expressed appreciation ‌for Schumer and Jeffries' \"longstanding support for Israel\" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be…",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/7thcw5/article71857309.ece/alternates/LANDSCAPE_1200/Trump_49786.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-25T17:00:04.000Z",
-      "updated": "2026-12-26T02:47:59.178Z",
-      "importance": 23,
-      "importanceReason": "Signals economic consequence. Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Israeli PM Eisenkot speaks with top Democrats to reset ties",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/israeli-pm-eisenkot-speaks-with-top-democrats-to-reset-ties/article71857140.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "Eisenkot's office said he expressed appreciation ‌for Schumer and Jeffries' \"longstanding support for Israel\" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T17:00:04.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Israeli PM Eisenkot speaks with top Democrats.",
-        "Carries clear economic consequences worth noting.",
-        "Track official statements before the next mains answer."
-      ]
-    },
-    {
       "id": "bangladesh-anti-india-protest-dhaka-police-halt-is-2027-01-01",
       "title": "Bangladesh anti-India protest: Dhaka Police halt Islamist march toward Indian mission",
       "region": "india",
@@ -10841,6 +10286,122 @@
       ]
     },
     {
+      "id": "tamil-nadu-sees-marginal-dip-in-pe-vc-investment-d-2027-01-01",
+      "title": "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/flcy1s/article71881498.ece/alternates/LANDSCAPE_1200/PO27_BS_Strategy.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T19:18:00.000Z",
+      "updated": "2027-01-02T03:11:06.242Z",
+      "importance": 20,
+      "importanceReason": "Signals constitutional legal. Signals economic consequence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-sees-marginal-dip-in-pe-vc-investment-deals-but-emerging-ventures-attract-funding/article71881094.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T19:18:00.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Tamil Nadu sees marginal dip in PE-VC investment deals.",
+        "Raises important constitutional and legal questions.",
+        "Revise this topic in your daily prelims notes."
+      ]
+    },
+    {
+      "id": "state-government-sanctions-establishment-of-four-r-2027-01-01",
+      "title": "State government sanctions establishment of four Regional Directorates of Medical Education across Tamil Nadu",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "According to an order, the government has given the nod for creation of 44 posts, comprising 28 regular and 16 contract posts, by surrendering 74 non-essential posts of equivalent financial value",
+      "whyItMatters": "",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23065f46%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EINDIA%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "imageCredit": "SanjanaIAS category illustration",
+      "readTime": 3,
+      "published": "2027-01-01T17:43:47.000Z",
+      "updated": "2027-01-02T03:11:06.335Z",
+      "importance": 20,
+      "importanceReason": "Signals constitutional legal. Signals environment social.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "State government sanctions establishment of four Regional Directorates of Medical Education across Tamil Nadu",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/cities/chennai/state-government-sanctions-establishment-of-four-regional-directorates-of-medical-education-across-tamil-nadu/article71880383.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "According to an order, the government has given the nod for creation of 44 posts, comprising 28 regular and 16 contract posts, by surrendering 74 non-essential posts of equivalent financial value",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T17:43:47.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "State government sanctions establishment of four Regional Directorates.",
+        "Raises important constitutional and legal questions.",
+        "Revise this topic in your daily prelims notes."
+      ]
+    },
+    {
       "id": "trump-boosts-tariff-on-autos-from-canada-to-35-fro-2027-01-01",
       "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
       "region": "world",
@@ -11244,6 +10805,64 @@
         "Identify those responsible for coal mine blast: Meghalaya CM.",
         "Carries clear economic consequences worth noting.",
         "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "telangana-govt-s-praja-balam-aimed-at-mitigating-d-2027-01-01",
+      "title": "Telangana govt’s Praja Balam aimed at mitigating drought impact; drive across all villages from January 17 to June 12",
+      "region": "telangana",
+      "regions": [
+        "telangana"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Ensuring water security and agriculture, health and veterinary camps, housing assistance and livelihood support are some of the activities planned under two-phase Praja Balam programme",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/j5jrnu/article71879914.ece/alternates/LANDSCAPE_1200/Telanganas-watGU7H0DRNQ.4.jpg.jpg",
+      "imageCredit": "The Hindu — Telangana",
+      "readTime": 3,
+      "published": "2027-01-01T10:56:50.000Z",
+      "updated": "2027-01-02T03:11:08.523Z",
+      "importance": 18,
+      "importanceReason": "Signals environment social. Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Telangana govt’s Praja Balam aimed at mitigating drought impact; drive across all villages from January 17 to June 12",
+          "publisher": "The Hindu — Telangana",
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-govts-praja-balam-aimed-to-mitigate-drought-impact-drive-across-all-villages-from-january-17-to-june-12/article71879907.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Ensuring water security and agriculture, health and veterinary camps, housing assistance and livelihood support are some of the activities planned under two-phase Praja Balam programme",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T10:56:50.000Z",
+            "text": "Reported by The Hindu — Telangana"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "Telangana-specific item.",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Telangana govt’s Praja Balam aimed at mitigating drought impact.",
+        "A recurring UPSC theme across previous year papers.",
+        "Add to Telangana current affairs revision notes."
       ]
     },
     {
@@ -11653,6 +11272,64 @@
       ]
     },
     {
+      "id": "un-force-begins-orderly-withdrawal-from-lebanon-2027-01-01",
+      "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Its withdrawal was sought by Israel and the United States, but France campaigned for an extension of some of its missions until 2027, which was approved in December by the UN Security Council",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/ky8o5n/article71881426.ece/alternates/LANDSCAPE_1200/2026-12-22T135251Z_95836050_RC2Y8PAIQKAI_RTRMADP_3_IRAN-CRISIS-LEBANON-PEACEKEEPING.JPG",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2027-01-01T17:34:40.000Z",
+      "updated": "2027-01-02T03:11:06.602Z",
+      "importance": 16,
+      "importanceReason": "Signals long term. Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Its withdrawal was sought by Israel and the United States, but France campaigned for an extension of some of its missions until 2027, which was approved in December by the UN Security Council",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T17:34:40.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "UN force begins ‘orderly’ withdrawal from Lebanon.",
+        "A recurring UPSC theme across previous year papers.",
+        "Note the international angle for mains answers."
+      ]
+    },
+    {
       "id": "chennai-rings-in-2027-with-celebrations-elaborate--2027-01-01",
       "title": "Chennai rings in 2027 with celebrations; elaborate police security in place",
       "region": "india",
@@ -11708,6 +11385,644 @@
         "Chennai rings in 2027 with celebrations.",
         "Frames a long-term policy question for government.",
         "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "israeli-attacks-kill-20-palestinians-in-gaza-medic-2027-01-01",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "whyItMatters": "",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "imageCredit": "SanjanaIAS category illustration",
+      "readTime": 3,
+      "published": "2027-01-01T22:20:53.000Z",
+      "updated": "2027-01-02T03:11:05.661Z",
+      "importance": 14,
+      "importanceReason": "Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "publisher": "BBC News — World",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T22:20:53.000Z",
+            "text": "Reported by BBC News — World"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Israeli attacks kill 20 Palestinians in Gaza.",
+        "Carries national significance for Parliament and policy.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "eisenkot-says-iran-strikes-target-nuclear-capacity-2027-01-02",
+      "title": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Eisenkot, less than a month into the job, said he agreed on the strikes with U.S. President Donald Trump after Washington concluded that diplomacy had “run its course” on Iran",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/3kmiuw/article71882531.ece/alternates/LANDSCAPE_1200/2026-12-28T100017Z_1843953234_HP1EMCM1R9B0K_RTRMADP_3_USA-TRUMP.JPG",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2027-01-02T01:53:51.000Z",
+      "updated": "2027-01-02T03:11:06.528Z",
+      "importance": 14,
+      "importanceReason": "Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/eisenkot-says-iran-strikes-target-nuclear-capacity-seek-long-term-change/article71882530.ece",
+          "type": "reporting",
+          "date": "2027-01-02"
+        }
+      ],
+      "sections": {
+        "event": "Eisenkot, less than a month into the job, said he agreed on the strikes with U.S. President Donald Trump after Washington concluded that diplomacy had “run its course” on Iran",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-02T01:53:51.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Eisenkot says Iran strikes target nuclear capacity.",
+        "Carries national significance for Parliament and policy.",
+        "Note the international angle for mains answers."
+      ]
+    },
+    {
+      "id": "u-s-allies-including-saudi-arabia-urged-restraint--2027-01-02",
+      "title": "U.S. allies, including Saudi Arabia, urged restraint before renewed strikes on Iran",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "British Prime Minister Andy Burnham spoke to Mr. Trump on Friday (January 1, 2027) evening to discuss the conflict in the West Asia and urged restraint on all sides, his office said in a statement.",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/zao4m1/article71882520.ece/alternates/LANDSCAPE_1200/Trump_MBS_54183.jpg",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2027-01-02T01:25:44.000Z",
+      "updated": "2027-01-02T03:11:06.546Z",
+      "importance": 14,
+      "importanceReason": "Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "U.S. allies, including Saudi Arabia, urged restraint before renewed strikes on Iran",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/us-allies-urged-restraint-before-strikes-on-iran/article71882521.ece",
+          "type": "reporting",
+          "date": "2027-01-02"
+        }
+      ],
+      "sections": {
+        "event": "British Prime Minister Andy Burnham spoke to Mr. Trump on Friday (January 1, 2027) evening to discuss the conflict in the West Asia and urged restraint on all sides, his office said in a statement.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-02T01:25:44.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Urged restraint before renewed strikes on Iran.",
+        "Carries national significance for Parliament and policy.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "u-s-prepares-for-possible-second-round-of-strikes--2027-01-01",
+      "title": "U.S. prepares for possible second round of strikes in Cuba, WSJ reports",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The Pentagon ‌is moving ​offensive military equipment ⁠into place for potential strikes ‌in Cuba should President Donald Trump order them",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/h4w9wl/article71881673.ece/alternates/LANDSCAPE_1200/2026-01-09T194013Z_769710825_RC2VXIAXZJH9_RTRMADP_3_USA-TRUMP-CUBA.JPG",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2027-01-01T22:49:22.000Z",
+      "updated": "2027-01-02T03:11:06.565Z",
+      "importance": 14,
+      "importanceReason": "Signals national significance.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "U.S. prepares for possible second round of strikes in Cuba, WSJ reports",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/us-prepares-for-possible-second-round-of-strikes-in-cuba-wsj-reports/article71881530.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "The Pentagon ‌is moving ​offensive military equipment ⁠into place for potential strikes ‌in Cuba should President Donald Trump order them",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T22:49:22.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "U.S. prepares for possible second round of strikes.",
+        "Carries national significance for Parliament and policy.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "victim-of-malicious-paid-news-campaign-indian-orig-2027-01-01",
+      "title": "Victim of ‘malicious paid news campaign’: Indian-origin businessman associated with U.S.-Iran talks",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Mr. Srivastava came under the spotlight after a section of the media reported how the U.S.-based businessman became an intermediary in the U.S.-Iran talks, claiming ties with senior government functionaries in Tehran",
+      "whyItMatters": "",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23065f46%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EINDIA%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "imageCredit": "SanjanaIAS category illustration",
+      "readTime": 3,
+      "published": "2027-01-01T22:37:04.000Z",
+      "updated": "2027-01-02T03:11:06.578Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Victim of ‘malicious paid news campaign’: Indian-origin businessman associated with U.S.-Iran talks",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/victim-of-malicious-paid-news-campaign-indian-origin-businessman-associated-with-us-iran-talks/article71881517.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Mr. Srivastava came under the spotlight after a section of the media reported how the U.S.-based businessman became an intermediary in the U.S.-Iran talks, claiming ties with senior government functionaries in Tehran",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T22:37:04.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Indian-origin businessman associated with U.S.-Iran talks.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "cbi-arrests-three-union-bank-of-india-officials-in-2027-01-01",
+      "title": "CBI arrests three Union Bank of India officials in bribery case",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "According to the complainant, the accused manager and credit officer had allegedly demanded a bribe of ₹1 crore from her to secure the closure of a vigilance matter and prevent disciplinary action, a CBI spokesperson said in a statement",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/1es8nx/article71881483.ece/alternates/LANDSCAPE_1200/2026-12-29T033031Z_996587038_RC2FHPAT4FOU_RTRMADP_3_INDIA-DEBT-UNION-BANK-OF-INDIA.JPG",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2027-01-01T19:03:53.000Z",
+      "updated": "2027-01-02T03:11:06.584Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "CBI arrests three Union Bank of India officials in bribery case",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/cbi-arrests-three-union-bank-of-india-officials-in-bribery-case/article71881457.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "According to the complainant, the accused manager and credit officer had allegedly demanded a bribe of ₹1 crore from her to secure the closure of a vigilance matter and prevent disciplinary action, a CBI spokesperson said in a statement",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T19:03:53.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "CBI arrests three Union Bank of India officials.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "ties-with-india-will-be-reset-this-year-says-bangl-2027-01-01",
+      "title": "Ties with India will be reset this year, says Bangladesh PM in New Year wish to PM Modi",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Tarique Rahman, Modi exchange greetings, days after row over Sheikh Hasina’s bid to return to her home country",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/5fdtwn/article71871471.ece/alternates/LANDSCAPE_1200/2026-09-24T223258Z_1451524112_RC2YPNA24WM6_RTRMADP_3_UN-ASSEMBLY.JPG",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2027-01-01T16:53:02.000Z",
+      "updated": "2027-01-02T03:11:06.616Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Ties with India will be reset this year, says Bangladesh PM in New Year wish to PM Modi",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Tarique Rahman, Modi exchange greetings, days after row over Sheikh Hasina’s bid to return to her home country",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T16:53:02.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Ties with India will be reset this year.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "air-india-issues-travel-advisory-amid-fresh-escala-2027-01-02",
+      "title": "Air India issues travel advisory amid fresh escalations in Middle East, warns of delays & cancellations",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Air India issues travel advisory amid fresh escalations in Middle East, warns of delays & cancellations",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-137237555,imgsize-85816.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2027-01-02T02:30:27.000Z",
+      "updated": "2027-01-02T03:11:08.138Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Air India issues travel advisory amid fresh escalations in Middle East, warns of delays & cancellations",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/air-india-issues-travel-advisory-amid-fresh-escalations-in-middle-east-warns-of-delays-cancellations/articleshow/137237473.cms",
+          "type": "reporting",
+          "date": "2027-01-02"
+        }
+      ],
+      "sections": {
+        "event": "Air India issues travel advisory amid fresh escalations in Middle East, warns of delays & cancellations",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-02T02:30:27.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Air India issues travel advisory amid fresh escalations.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Revise this topic in your daily prelims notes."
+      ]
+    },
+    {
+      "id": "aiims-led-indian-trial-helps-stroke-device-secure--2027-01-02",
+      "title": "AIIMS-led Indian trial helps stroke device secure European certification",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "A multicentre Indian trial led by AIIMS explored the Supernova stent retriever as a treatment option for ischaemic stroke. Among 32 adults treated at eight hospitals, blood flow was restored in 93.8 per cent of cases. At the 90-day mark, 50 per cent could live independently;…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-137237094,imgsize-150454.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2027-01-02T01:36:23.000Z",
+      "updated": "2027-01-02T03:11:08.155Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "AIIMS-led Indian trial helps stroke device secure European certification",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/aiims-led-indian-trial-helps-stroke-device-secure-european-certification/articleshow/137237081.cms",
+          "type": "reporting",
+          "date": "2027-01-02"
+        }
+      ],
+      "sections": {
+        "event": "A multicentre Indian trial led by AIIMS explored the Supernova stent retriever as a treatment option for ischaemic stroke. Among 32 adults treated at eight hospitals, blood flow was restored in 93.8 per cent of cases. At the 90-day mark, 50 per cent could live independently; bleeding affected 3.1 per cent, and mortality was 9.4 per cent.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-02T01:36:23.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "AIIMS-led Indian trial helps stroke device secure European certification.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "hormuz-crisis-turns-indian-ports-into-transshipmen-2027-01-01",
+      "title": "Hormuz crisis turns Indian ports into transshipment hubs",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Indian ports, particularly government-owned major ports, are emerging as safe havens for vessels amid attacks on ships around the Strait of Hormuz. Container transshipment surged over 270% during April-November year-on-year. Kandla port handled 35.8 million tonnes of…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-137233624,imgsize-1257157.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2027-01-01T20:03:44.000Z",
+      "updated": "2027-01-02T03:11:08.185Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Hormuz crisis turns Indian ports into transshipment hubs",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/hormuz-crisis-turns-indian-ports-into-transshipment-hubs/articleshow/137233605.cms",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Indian ports, particularly government-owned major ports, are emerging as safe havens for vessels amid attacks on ships around the Strait of Hormuz. Container transshipment surged over 270% during April-November year-on-year. Kandla port handled 35.8 million tonnes of transshipment cargo till December 26, compared with 1.2 million tonnes last year, as shipowners increasingly shift cargo transfers to India's west coast.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T20:03:44.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Hormuz crisis turns Indian ports into transshipment hubs.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "7-burnt-alive-in-andhra-pradesh-as-india-sees-30-r-2027-01-01",
+      "title": "7 burnt alive in Andhra Pradesh as India sees 30 road deaths on 1st day of year",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "At least 30 people were killed and 20 injured in multiple road accidents across India since December 31. Andhra Pradesh reported the deadliest crash, with seven people burnt alive after a container truck collided with vehicles on NH-44. Other fatal accidents were reported in…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-137233287,imgsize-1305291.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2027-01-01T19:16:47.000Z",
+      "updated": "2027-01-02T03:11:08.198Z",
+      "importance": 14,
+      "importanceReason": "Signals india impact.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "7 burnt alive in Andhra Pradesh as India sees 30 road deaths on 1st day of year",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/7-burnt-alive-in-andhra-pradesh-as-india-sees-30-road-deaths-on-1st-day-of-year/articleshow/137233264.cms",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "At least 30 people were killed and 20 injured in multiple road accidents across India since December 31. Andhra Pradesh reported the deadliest crash, with seven people burnt alive after a container truck collided with vehicles on NH-44. Other fatal accidents were reported in Tirupati, Haryana, West Bengal, Kolkata, Uttar Pradesh, Maharashtra and Odisha, with fog, speeding and suspected drunk driving among the factors.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T19:16:47.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "7 burnt alive in Andhra Pradesh.",
+        "Directly affects India’s domestic policy and governance choices.",
+        "Add this to today’s current affairs revision list."
       ]
     },
     {
@@ -17047,8 +17362,8 @@
       ]
     },
     {
-      "id": "congress-takes-organisation-beyond-block-level-in--2026-12-26",
-      "title": "Congress takes organisation beyond block level in Haryana for the first time",
+      "id": "karnataka-gets-new-chief-justice-2027-01-01",
+      "title": "Karnataka gets new Chief Justice",
       "region": "india",
       "regions": [
         "india"
@@ -17056,33 +17371,33 @@
       "category": "General Studies",
       "tags": [],
       "gsPapers": [],
-      "summary": "Explaining the new organisational arrangement, Rao Narender Singh told The Hindu that a “mandal” would comprise around 10 to 15 booths, with a “mandal” president appointed for each such unit",
+      "summary": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
       "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/oa93yh/article71858311.ece/alternates/LANDSCAPE_1200/Screenshot%202026-03-13%20230500.png",
-      "imageCredit": "The Hindu — National",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23065f46%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EINDIA%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "imageCredit": "SanjanaIAS category illustration",
       "readTime": 3,
-      "published": "2026-12-26T00:11:02.000Z",
-      "updated": "2026-12-26T02:47:58.839Z",
-      "importance": 14,
-      "importanceReason": "Signals national significance.",
+      "published": "2027-01-01T22:02:19.000Z",
+      "updated": "2027-01-02T03:11:06.117Z",
+      "importance": 11,
+      "importanceReason": "Signals constitutional legal.",
       "curated": false,
       "sources": [
         {
-          "title": "Congress takes organisation beyond block level in Haryana for the first time",
+          "title": "Karnataka gets new Chief Justice",
           "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/haryana/congress-takes-organisation-beyond-block-level-in-haryana-for-the-first-time/article71856768.ece",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
           "type": "reporting",
-          "date": "2026-12-26"
+          "date": "2027-01-01"
         }
       ],
       "sections": {
-        "event": "Explaining the new organisational arrangement, Rao Narender Singh told The Hindu that a “mandal” would comprise around 10 to 15 booths, with a “mandal” president appointed for each such unit",
+        "event": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-26T00:11:02.000Z",
+            "date": "2027-01-01T22:02:19.000Z",
             "text": "Reported by The Hindu — National"
           }
         ],
@@ -17099,130 +17414,14 @@
       "prelimsQuestions": [],
       "mainsQuestions": [],
       "summaryPoints": [
-        "Congress takes organisation beyond block level in Haryana.",
-        "Carries national significance for Parliament and policy.",
-        "Do not skip this in prelims revision notes."
-      ]
-    },
-    {
-      "id": "union-minister-j-p-nadda-recalls-former-prime-mini-2026-12-25",
-      "title": "Union Minister J.P. Nadda recalls former Prime Minister Atal Bihari Vajpayee’s close association with Bengaluru",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The veteran leader had written several poems inside the prison, he noted.",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/6ykz16/article71857429.ece/alternates/LANDSCAPE_1200/Vajpayee.jpg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-25T19:10:48.000Z",
-      "updated": "2026-12-26T02:47:58.878Z",
-      "importance": 14,
-      "importanceReason": "Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Union Minister J.P. Nadda recalls former Prime Minister Atal Bihari Vajpayee’s close association with Bengaluru",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/karnataka/union-minister-jp-nadda-recalls-former-prime-minister-atal-bihari-vajpayees-close-association-with-bengaluru/article71857215.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "The veteran leader had written several poems inside the prison, he noted.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T19:10:48.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Union Minister J.P. Nadda recalls former Prime Minister Atal.",
-        "Carries national significance for Parliament and policy.",
-        "Do not skip this in prelims revision notes."
-      ]
-    },
-    {
-      "id": "congress-releases-first-list-of-51-candidates-for--2026-12-25",
-      "title": "Congress releases first list of 51 candidates for Punjab Assembly polls",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The list retains several sitting MLAs, but Punjab Congress president Pargat Singh does not figure in it",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/y7opd5/article71857277.ece/alternates/LANDSCAPE_1200/20261217254L.jpg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-25T17:40:25.000Z",
-      "updated": "2026-12-26T02:47:58.947Z",
-      "importance": 14,
-      "importanceReason": "Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Congress releases first list of 51 candidates for Punjab Assembly polls",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/punjab/congress-releases-first-list-of-51-candidates-for-punjab-assembly-polls/article71857206.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "The list retains several sitting MLAs, but Punjab Congress president Pargat Singh does not figure in it",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T17:40:25.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Congress releases first list of 51 candidates.",
-        "Carries national significance for Parliament and policy.",
+        "Karnataka gets new Chief Justice: key update.",
+        "Raises important constitutional and legal questions.",
         "Add this to today’s current affairs revision list."
       ]
     },
     {
-      "id": "add-three-new-votes-daily-in-poll-bound-states-pm--2026-12-25",
-      "title": "Add three new votes daily in poll-bound States, PM Modi tells BJP workers",
+      "id": "telangana-high-court-sets-norms-for-ai-usage-in-ad-2027-01-01",
+      "title": "Telangana High Court sets norms for AI usage in administration",
       "region": "india",
       "regions": [
         "india"
@@ -17230,33 +17429,33 @@
       "category": "General Studies",
       "tags": [],
       "gsPapers": [],
-      "summary": "The Prime Minister also advised the BJP workers to practice “positive politics” to deepen engagement with the people",
+      "summary": "Justice N.V. Shravan Kumar makes it clear that permitting AI to digitally sign or issue official proceedings on behalf of a competent authority and without independent verification and application of mind cannot be permitted; lays down protocols to be followed by the authorities…",
       "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/xc1exa/article71856996.ece/alternates/LANDSCAPE_1200/PTI12_25_2026_000334B.jpg",
+      "image": "https://th-i.thgim.com/public/incoming/34os73/article71881331.ece/alternates/LANDSCAPE_1200/Election-petitiGUAGV43TT.3.jpg.jpg",
       "imageCredit": "The Hindu — National",
       "readTime": 3,
-      "published": "2026-12-25T17:27:44.000Z",
-      "updated": "2026-12-26T02:47:58.975Z",
-      "importance": 14,
-      "importanceReason": "Signals national significance.",
+      "published": "2027-01-01T19:22:55.000Z",
+      "updated": "2027-01-02T03:11:06.224Z",
+      "importance": 11,
+      "importanceReason": "Signals constitutional legal.",
       "curated": false,
       "sources": [
         {
-          "title": "Add three new votes daily in poll-bound States, PM Modi tells BJP workers",
+          "title": "Telangana High Court sets norms for AI usage in administration",
           "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/pm-modi-bjp-seva-doot-abhiyan-december-25-2026/article71856980.ece",
+          "url": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
           "type": "reporting",
-          "date": "2026-12-25"
+          "date": "2027-01-01"
         }
       ],
       "sections": {
-        "event": "The Prime Minister also advised the BJP workers to practice “positive politics” to deepen engagement with the people",
+        "event": "Justice N.V. Shravan Kumar makes it clear that permitting AI to digitally sign or issue official proceedings on behalf of a competent authority and without independent verification and application of mind cannot be permitted; lays down protocols to be followed by the authorities in the use of AI",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-25T17:27:44.000Z",
+            "date": "2027-01-01T19:22:55.000Z",
             "text": "Reported by The Hindu — National"
           }
         ],
@@ -17273,304 +17472,14 @@
       "prelimsQuestions": [],
       "mainsQuestions": [],
       "summaryPoints": [
-        "Add three new votes daily in poll-bound States.",
-        "Carries national significance for Parliament and policy.",
+        "Telangana High Court sets norms for AI usage.",
+        "Raises important constitutional and legal questions.",
         "Add this to today’s current affairs revision list."
       ]
     },
     {
-      "id": "stampede-at-christmas-charity-event-in-nigeria-lea-2026-12-26",
-      "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "City Boy Movement is a youth-led group seeking the reelection of President Bola Tinubu in January's election. The group said that although its premises were used for the event, it did not organise it",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/itt4u3/article71858330.ece/alternates/LANDSCAPE_1200/2026-12-25T202707Z_1781159866_RC28FPARV4W8_RTRMADP_3_NIGERIA-ACCIDENT.JPG",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-26T02:29:53.000Z",
-      "updated": "2026-12-26T02:47:59.142Z",
-      "importance": 14,
-      "importanceReason": "Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "City Boy Movement is a youth-led group seeking the reelection of President Bola Tinubu in January's election. The group said that although its premises were used for the event, it did not organise it",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T02:29:53.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Stampede at Christmas charity event in Nigeria leaves.",
-        "Carries national significance for Parliament and policy.",
-        "Note the international angle for mains answers."
-      ]
-    },
-    {
-      "id": "brazil-busts-plot-inspired-by-nepal-protests-to-at-2026-12-26",
-      "title": "Brazil busts plot inspired by Nepal protests to attack capital ahead of Lula’s inauguration",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Federal police and local law enforcement officials have arrested at least three individuals; suspects were ‘very well organised’ and had been planning the attacks on govt. buildings, the Brasília metro, and courts through Telegram app, investigators say; Lula set to take oath as…",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/kh43hk/article71857142.ece/alternates/LANDSCAPE_1200/2026-12-23T193759Z_1167755996_RC2UDPAWXHLT_RTRMADP_3_BRAZIL-POLITICS.JPG",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-26T01:09:43.000Z",
-      "updated": "2026-12-26T02:47:59.147Z",
-      "importance": 14,
-      "importanceReason": "Signals national significance.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Brazil busts plot inspired by Nepal protests to attack capital ahead of Lula’s inauguration",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/brazil-busts-plot-inspired-by-nepal-protests-to-attack-capital-ahead-of-lulas-inauguration/article71857141.ece",
-          "type": "reporting",
-          "date": "2026-12-26"
-        }
-      ],
-      "sections": {
-        "event": "Federal police and local law enforcement officials have arrested at least three individuals; suspects were ‘very well organised’ and had been planning the attacks on govt. buildings, the Brasília metro, and courts through Telegram app, investigators say; Lula set to take oath as President on Jan. 5, 2027",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-26T01:09:43.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Brazil busts plot inspired by Nepal protests.",
-        "Carries national significance for Parliament and policy.",
-        "Note the international angle for mains answers."
-      ]
-    },
-    {
-      "id": "british-sikh-killer-s-mother-loses-appeal-against--2026-12-25",
-      "title": "British Sikh killer’s mother loses appeal against deportation to India",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Kaur’s lawyers had challenged the deportation on human rights grounds and argued that she would never see Digwa again as he is serving a life sentence",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/8l7q4k/article71857353.ece/alternates/LANDSCAPE_1200/AFP_B4UW3RR.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-25T17:16:05.000Z",
-      "updated": "2026-12-26T02:47:59.168Z",
-      "importance": 14,
-      "importanceReason": "Signals india impact.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "British Sikh killer’s mother loses appeal against deportation to India",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/british-sikh-killers-mother-loses-appeal-against-deportation-to-india/article71857159.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "Kaur’s lawyers had challenged the deportation on human rights grounds and argued that she would never see Digwa again as he is serving a life sentence",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T17:16:05.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "British Sikh killer’s mother loses appeal against deportation.",
-        "Directly affects India’s domestic policy and governance choices.",
-        "Do not skip this in prelims revision notes."
-      ]
-    },
-    {
-      "id": "mahinda-rajapaksa-s-party-urges-bangladesh-to-ensu-2026-12-25",
-      "title": "Mahinda Rajapaksa's party urges Bangladesh to ensure Sheikh Hasina's safety; praises India for providing her protection",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "In a statement, the SLPP said it was closely following developments related to the return of the 79-year-old former premier Sheikh Hasina to Bangladesh",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/s8fedh/article71837930.ece/alternates/LANDSCAPE_1200/2026-12-01T024714Z_1756933990_RC2MD5A3G7KN_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-25T11:44:01.000Z",
-      "updated": "2026-12-26T02:47:59.239Z",
-      "importance": 14,
-      "importanceReason": "Signals india impact.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Mahinda Rajapaksa's party urges Bangladesh to ensure Sheikh Hasina's safety; praises India for providing her protection",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/mahinda-rajapaksas-party-urges-bangladesh-to-ensure-sheikh-hasinas-safety-praises-india-for-providing-her-protection/article71856253.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "In a statement, the SLPP said it was closely following developments related to the return of the 79-year-old former premier Sheikh Hasina to Bangladesh",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T11:44:01.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Mahinda Rajapaksa's party urges Bangladesh to ensure Sheikh Hasina's.",
-        "Directly affects India’s domestic policy and governance choices.",
-        "Track official statements before the next mains answer."
-      ]
-    },
-    {
-      "id": "canada-warns-citizens-oci-cardholders-against-part-2026-12-25",
-      "title": "Canada warns citizens, OCI cardholders against participating in anti-government protests in India",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Travel advisory says participation could be treated as a visa or immigration violation and lead to deportation",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/3z0yew/article71855893.ece/alternates/LANDSCAPE_1200/iStock-1089930284.jpg",
-      "imageCredit": "The Hindu — International",
-      "readTime": 3,
-      "published": "2026-12-25T11:20:25.000Z",
-      "updated": "2026-12-26T02:47:59.245Z",
-      "importance": 14,
-      "importanceReason": "Signals india impact.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Canada warns citizens, OCI cardholders against participating in anti-government protests in India",
-          "publisher": "The Hindu — International",
-          "url": "https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece",
-          "type": "reporting",
-          "date": "2026-12-25"
-        }
-      ],
-      "sections": {
-        "event": "Travel advisory says participation could be treated as a visa or immigration violation and lead to deportation",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-25T11:20:25.000Z",
-            "text": "Reported by The Hindu — International"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "OCI cardholders against participating in anti-government protests in India.",
-        "Directly affects India’s domestic policy and governance choices.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "rahul-arrogance-destroying-india-bloc-says-bjp-2026-12-25",
-      "title": "Rahul arrogance destroying INDIA bloc, says BJP",
+      "id": "row-over-trinamool-congress-foundation-day-rival-f-2027-01-01",
+      "title": "Row over Trinamool Congress’ foundation day, rival factions observe celebration at different venues",
       "region": "india",
       "regions": [
         "india"
@@ -17578,34 +17487,34 @@
       "category": "General Studies",
       "tags": [],
       "gsPapers": [],
-      "summary": "Rahul arrogance destroying INDIA bloc, says BJP",
+      "summary": "The police administration did not allow Mamata loyalist and Beleghata MLA Kunal Ghosh to hold an event on the foundation day at Rammohan Hall in the city. The MLA approached the Calcutta High Court, which allowed the MLA to hold the event the next day",
       "whyItMatters": "",
-      "image": "https://static.toiimg.com/photo/msid-137049234,imgsize-1621786.cms",
-      "imageCredit": "Times of India — India",
+      "image": "https://th-i.thgim.com/public/incoming/tjd1jw/article71881417.ece/alternates/LANDSCAPE_1200/PTI01_01_2027_000207B.jpg",
+      "imageCredit": "The Hindu — National",
       "readTime": 3,
-      "published": "2026-12-25T21:31:45.000Z",
-      "updated": "2026-12-26T02:48:00.599Z",
-      "importance": 14,
-      "importanceReason": "Signals india impact.",
+      "published": "2027-01-01T17:25:40.000Z",
+      "updated": "2027-01-02T03:11:06.359Z",
+      "importance": 11,
+      "importanceReason": "Signals constitutional legal.",
       "curated": false,
       "sources": [
         {
-          "title": "Rahul arrogance destroying INDIA bloc, says BJP",
-          "publisher": "Times of India — India",
-          "url": "https://timesofindia.indiatimes.com/india/rahul-arrogance-destroying-india-bloc-says-bjp/articleshow/137049073.cms",
+          "title": "Row over Trinamool Congress’ foundation day, rival factions observe celebration at different venues",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/west-bengal/row-over-trinamool-congress-foundation-day-rival-factions-observe-celebration-at-different-venues/article71881085.ece",
           "type": "reporting",
-          "date": "2026-12-25"
+          "date": "2027-01-01"
         }
       ],
       "sections": {
-        "event": "Rahul arrogance destroying INDIA bloc, says BJP",
+        "event": "The police administration did not allow Mamata loyalist and Beleghata MLA Kunal Ghosh to hold an event on the foundation day at Rammohan Hall in the city. The MLA approached the Calcutta High Court, which allowed the MLA to hold the event the next day",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-25T21:31:45.000Z",
-            "text": "Reported by Times of India — India"
+            "date": "2027-01-01T17:25:40.000Z",
+            "text": "Reported by The Hindu — National"
           }
         ],
         "data": [],
@@ -17621,14 +17530,14 @@
       "prelimsQuestions": [],
       "mainsQuestions": [],
       "summaryPoints": [
-        "Rahul arrogance destroying INDIA bloc, says BJP.",
-        "Directly affects India’s domestic policy and governance choices.",
-        "Do not skip this in prelims revision notes."
+        "Row over Trinamool Congress’ foundation day.",
+        "Raises important constitutional and legal questions.",
+        "Add this to today’s current affairs revision list."
       ]
     },
     {
-      "id": "india-seeks-bangladesh-nod-to-move-8-stranded-frei-2026-12-25",
-      "title": "India seeks Bangladesh nod to move 8 stranded freight trains; further loading suspended",
+      "id": "centre-proposes-discounts-on-motor-insurance-premi-2027-01-01",
+      "title": "Centre proposes discounts on motor insurance premiums for safe driving",
       "region": "india",
       "regions": [
         "india"
@@ -17636,34 +17545,34 @@
       "category": "General Studies",
       "tags": [],
       "gsPapers": [],
-      "summary": "India seeks Bangladesh nod to move 8 stranded freight trains; further loading suspended",
+      "summary": "Under the draft amendments, vehicles with no recorded traffic violations in the preceding year will be eligible for a 1% discount on the base third-party insurance premium, while repeat offenders will pay more",
       "whyItMatters": "",
-      "image": "https://static.toiimg.com/photo/msid-137048377,imgsize-224970.cms",
-      "imageCredit": "Times of India — India",
+      "image": "https://th-i.thgim.com/public/incoming/xip6qw/article71881335.ece/alternates/LANDSCAPE_1200/iStock-1289221226.jpg",
+      "imageCredit": "The Hindu — National",
       "readTime": 3,
-      "published": "2026-12-25T18:48:23.000Z",
-      "updated": "2026-12-26T02:48:00.626Z",
-      "importance": 14,
-      "importanceReason": "Signals india impact.",
+      "published": "2027-01-01T16:54:37.000Z",
+      "updated": "2027-01-02T03:11:06.411Z",
+      "importance": 11,
+      "importanceReason": "Signals constitutional legal.",
       "curated": false,
       "sources": [
         {
-          "title": "India seeks Bangladesh nod to move 8 stranded freight trains; further loading suspended",
-          "publisher": "Times of India — India",
-          "url": "https://timesofindia.indiatimes.com/india/india-seeks-bangladesh-nod-to-move-8-stranded-freight-trains-further-loading-suspended/articleshow/137048342.cms",
+          "title": "Centre proposes discounts on motor insurance premiums for safe driving",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/centre-proposes-discounts-on-motor-insurance-premiums-for-safe-driving/article71880947.ece",
           "type": "reporting",
-          "date": "2026-12-25"
+          "date": "2027-01-01"
         }
       ],
       "sections": {
-        "event": "India seeks Bangladesh nod to move 8 stranded freight trains; further loading suspended",
+        "event": "Under the draft amendments, vehicles with no recorded traffic violations in the preceding year will be eligible for a 1% discount on the base third-party insurance premium, while repeat offenders will pay more",
         "background": "",
         "causes": "",
         "stakeholders": "",
         "timeline": [
           {
-            "date": "2026-12-25T18:48:23.000Z",
-            "text": "Reported by Times of India — India"
+            "date": "2027-01-01T16:54:37.000Z",
+            "text": "Reported by The Hindu — National"
           }
         ],
         "data": [],
@@ -17679,9 +17588,9 @@
       "prelimsQuestions": [],
       "mainsQuestions": [],
       "summaryPoints": [
-        "India seeks Bangladesh nod to move 8 stranded freight.",
-        "Directly affects India’s domestic policy and governance choices.",
-        "Do not skip this in prelims revision notes."
+        "Centre proposes discounts on motor insurance premiums.",
+        "Raises important constitutional and legal questions.",
+        "Add this to today’s current affairs revision list."
       ]
     },
     {
@@ -19364,6 +19273,412 @@
         "RJD trio backed delimitation Bill, Chandra Shekhar Azad ‘stayed.",
         "Raises important constitutional and legal questions.",
         "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "no-candles-to-light-gurez-avalanche-survivors-fear-2027-01-01",
+      "title": "No candles to light, Gurez avalanche survivors fear nights and more snow slides, say kin",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Relatives recount the horror faced by survivors after multiple avalanches hit the region; people working outside Gurez learn of deaths in their families through official lists; villagers flag shortage of medicines as J&K Health Minister Sakeena Itoo says doctors have been…",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/r2sihq/article71881421.ece/alternates/LANDSCAPE_1200/20270101668L.jpg",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T17:30:41.000Z",
+      "updated": "2027-01-02T03:11:06.341Z",
+      "importance": 9,
+      "importanceReason": "Signals environment social.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "No candles to light, Gurez avalanche survivors fear nights and more snow slides, say kin",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/no-candles-to-light-gurez-avalanche-survivors-fear-nights-and-more-snow-slides-say-kin/article71881372.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Relatives recount the horror faced by survivors after multiple avalanches hit the region; people working outside Gurez learn of deaths in their families through official lists; villagers flag shortage of medicines as J&K Health Minister Sakeena Itoo says doctors have been deployed to treat evacuated survivors",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T17:30:41.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Gurez avalanche survivors fear nights and more snow slides.",
+        "Has significant social and environmental implications.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "partnership-scales-up-volunteer-network-for-youth--2027-01-01",
+      "title": "Partnership scales up volunteer network for youth mental health",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Mind and Matter expands preventive mental well-being programmes across Karnataka, Tamil Nadu, and Sikkim, reaching nearly 99,000 people in 2026.",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/23fcgi/article71881395.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-29%20at%2014.03.36.JPEG",
+      "imageCredit": "The Hindu — National",
+      "readTime": 3,
+      "published": "2027-01-01T17:10:38.000Z",
+      "updated": "2027-01-02T03:11:06.384Z",
+      "importance": 9,
+      "importanceReason": "Signals environment social.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Partnership scales up volunteer network for youth mental health",
+          "publisher": "The Hindu — National",
+          "url": "https://www.thehindu.com/news/national/karnataka/partnership-scales-up-volunteer-network-for-youth-mental-health/article71881038.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Mind and Matter expands preventive mental well-being programmes across Karnataka, Tamil Nadu, and Sikkim, reaching nearly 99,000 people in 2026.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T17:10:38.000Z",
+            "text": "Reported by The Hindu — National"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Partnership scales up volunteer network for youth mental health.",
+        "Has significant social and environmental implications.",
+        "Add this to today’s current affairs revision list."
+      ]
+    },
+    {
+      "id": "six-killed-20-injured-in-clashes-between-awami-lea-2027-01-01",
+      "title": "Six killed, 20 injured in clashes between Awami League activists, security forces in Bangladesh",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Authorities have intensified the crackdown on the Awami League, whose activities remain banned in the country",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/5no15h/article71881675.ece/alternates/LANDSCAPE_1200/AP12_28_2026_000519A.jpg",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2027-01-01T22:59:17.000Z",
+      "updated": "2027-01-02T03:11:06.559Z",
+      "importance": 9,
+      "importanceReason": "Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Six killed, 20 injured in clashes between Awami League activists, security forces in Bangladesh",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/six-killed-20-injured-in-clashes-between-awami-league-activists-security-forces-in-bangladesh/article71881671.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Authorities have intensified the crackdown on the Awami League, whose activities remain banned in the country",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T22:59:17.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "20 injured in clashes between Awami League activists.",
+        "A recurring UPSC theme across previous year papers.",
+        "Note the international angle for mains answers."
+      ]
+    },
+    {
+      "id": "eu-ban-on-russian-lng-imports-comes-into-effect-2027-01-01",
+      "title": "EU ban on Russian LNG imports comes into effect",
+      "region": "world",
+      "regions": [
+        "world"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "The EU has taken significant steps to reduce its longstanding dependence on Russian pipeline gas and sap Moscow's war chest since it invaded Ukraine in February 2022",
+      "whyItMatters": "",
+      "image": "https://th-i.thgim.com/public/incoming/ym5jtq/article71880783.ece/alternates/LANDSCAPE_1200/iStock-823514072.jpg",
+      "imageCredit": "The Hindu — International",
+      "readTime": 3,
+      "published": "2027-01-01T14:31:38.000Z",
+      "updated": "2027-01-02T03:11:06.629Z",
+      "importance": 9,
+      "importanceReason": "Signals economic consequence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "EU ban on Russian LNG imports comes into effect",
+          "publisher": "The Hindu — International",
+          "url": "https://www.thehindu.com/news/international/eu-ban-on-russian-lng-imports-comes-into-effect/article71880752.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "The EU has taken significant steps to reduce its longstanding dependence on Russian pipeline gas and sap Moscow's war chest since it invaded Ukraine in February 2022",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T14:31:38.000Z",
+            "text": "Reported by The Hindu — International"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "EU ban on Russian LNG imports comes into effect.",
+        "Carries clear economic consequences worth noting.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "tmc-factions-fly-twin-flower-flags-at-separate-eve-2027-01-01",
+      "title": "TMC factions fly twin-flower flags at separate events, trade accusations on foundation day",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "Two TMC factions held programmes on Friday to mark the party's foundation day after losing power in Bengal. Rebel leaders alleged misuse of funds, challenged Mamata Banerjee's leadership, and defended their use of the party name and symbol. The Mamata-led faction held its event…",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-137228368,imgsize-1456336.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2027-01-01T15:34:42.000Z",
+      "updated": "2027-01-02T03:11:08.255Z",
+      "importance": 9,
+      "importanceReason": "Signals economic consequence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "TMC factions fly twin-flower flags at separate events, trade accusations on foundation day",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/tmc-factions-fly-twin-flower-flags-at-separate-events-trade-accusations-on-foundation-day/articleshow/137228086.cms",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "Two TMC factions held programmes on Friday to mark the party's foundation day after losing power in Bengal. Rebel leaders alleged misuse of funds, challenged Mamata Banerjee's leadership, and defended their use of the party name and symbol. The Mamata-led faction held its event at Kalighat while Mamata and Abhishek Banerjee sent greetings through messages.",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T15:34:42.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "TMC factions fly twin-flower flags at separate events.",
+        "Carries clear economic consequences worth noting.",
+        "Do not skip this in prelims revision notes."
+      ]
+    },
+    {
+      "id": "pm-modi-to-distribute-over-71-000-appointment-lett-2027-01-01",
+      "title": "PM Modi to distribute over 71,000 appointment letters to new recruits on Saturday; Rs 3,900 crore employment incentives also lined up",
+      "region": "india",
+      "regions": [
+        "india"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "PM Modi to distribute over 71,000 appointment letters to new recruits on Saturday; Rs 3,900 crore employment incentives also lined up",
+      "whyItMatters": "",
+      "image": "https://static.toiimg.com/photo/msid-137227886,imgsize-43753.cms",
+      "imageCredit": "Times of India — India",
+      "readTime": 3,
+      "published": "2027-01-01T15:25:36.000Z",
+      "updated": "2027-01-02T03:11:08.262Z",
+      "importance": 9,
+      "importanceReason": "Signals economic consequence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "PM Modi to distribute over 71,000 appointment letters to new recruits on Saturday; Rs 3,900 crore employment incentives also lined up",
+          "publisher": "Times of India — India",
+          "url": "https://timesofindia.indiatimes.com/india/pm-modi-to-distribute-over-71000-appointment-letters-to-new-recruits-on-saturday-rs-3900-crore-employment-incentives-also-lined-up/articleshow/137227732.cms",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "PM Modi to distribute over 71,000 appointment letters to new recruits on Saturday; Rs 3,900 crore employment incentives also lined up",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T15:25:36.000Z",
+            "text": "Reported by Times of India — India"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "PM Modi to distribute over 71,000 appointment letters.",
+        "Carries clear economic consequences worth noting.",
+        "Revise this topic in your daily prelims notes."
+      ]
+    },
+    {
+      "id": "telangana-s-new-pattadar-passbooks-to-have-land-pa-2027-01-01",
+      "title": "Telangana’s new Pattadar passbooks to have Land Parcel Map, Bhu-Dhar number along with host of security features",
+      "region": "telangana",
+      "regions": [
+        "telangana"
+      ],
+      "category": "General Studies",
+      "tags": [],
+      "gsPapers": [],
+      "summary": "New additions include UV fibres and anti-counterfeiting/copying mechanism",
+      "whyItMatters": "",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%237c2d12%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3ETELANGANA%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "imageCredit": "SanjanaIAS category illustration",
+      "readTime": 3,
+      "published": "2027-01-01T12:01:19.000Z",
+      "updated": "2027-01-02T03:11:08.501Z",
+      "importance": 9,
+      "importanceReason": "Signals exam recurrence.",
+      "curated": false,
+      "sources": [
+        {
+          "title": "Telangana’s new Pattadar passbooks to have Land Parcel Map, Bhu-Dhar number along with host of security features",
+          "publisher": "The Hindu — Telangana",
+          "url": "https://www.thehindu.com/news/national/telangana/telanganas-new-pattadar-passbooks-to-have-land-parcel-map-bhu-dhar-number-along-with-host-of-security-features/article71879665.ece",
+          "type": "reporting",
+          "date": "2027-01-01"
+        }
+      ],
+      "sections": {
+        "event": "New additions include UV fibres and anti-counterfeiting/copying mechanism",
+        "background": "",
+        "causes": "",
+        "stakeholders": "",
+        "timeline": [
+          {
+            "date": "2027-01-01T12:01:19.000Z",
+            "text": "Reported by The Hindu — Telangana"
+          }
+        ],
+        "data": [],
+        "geography": "",
+        "india": "Flagged as India-relevant by the classifier.",
+        "telangana": "Telangana-specific item.",
+        "challenges": "",
+        "solutions": "",
+        "upsc": "Auto-tagged to no paper.",
+        "prelimsNotes": [],
+        "mainsNotes": []
+      },
+      "prelimsQuestions": [],
+      "mainsQuestions": [],
+      "summaryPoints": [
+        "Telangana’s new Pattadar passbooks to have Land Parcel Map.",
+        "A recurring UPSC theme across previous year papers.",
+        "Add this to today’s current affairs revision list."
       ]
     },
     {
@@ -23480,354 +23795,6 @@
       "mainsQuestions": [],
       "summaryPoints": [
         "Mothers go hungry as famine threatens South Sudan.",
-        "Has significant social and environmental implications.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "two-women-killed-by-intercepted-houthi-missile-deb-2026-12-27",
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "region": "world",
-      "regions": [
-        "world"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-      "whyItMatters": "",
-      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231e3a8a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2234%22%20letter-spacing%3D%2210%22%3EWORLD%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageCredit": "SanjanaIAS category illustration",
-      "readTime": 3,
-      "published": "2026-12-27T12:01:12.000Z",
-      "updated": "2026-12-28T02:43:18.558Z",
-      "importance": 9,
-      "importanceReason": "Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-          "publisher": "BBC News — World",
-          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-          "type": "reporting",
-          "date": "2026-12-27"
-        }
-      ],
-      "sections": {
-        "event": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-27T12:01:12.000Z",
-            "text": "Reported by BBC News — World"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Two women killed by intercepted Houthi missile debris.",
-        "Has significant social and environmental implications.",
-        "Add this to today’s current affairs revision list."
-      ]
-    },
-    {
-      "id": "nature-enthusiasts-explore-biodiversity-at-narsing-2026-12-28",
-      "title": "Nature enthusiasts explore biodiversity at Narsingi",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Nature enthusiasts explore biodiversity at Narsingi",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/wjcm0w/article71862013.ece/alternates/LANDSCAPE_1200/Green%20bee-eaters.jpg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-28T00:27:50.000Z",
-      "updated": "2026-12-28T02:43:18.865Z",
-      "importance": 9,
-      "importanceReason": "Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Nature enthusiasts explore biodiversity at Narsingi",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/telangana/nature-enthusiasts-explore-biodiversity-at-narsingi/article71862046.ece",
-          "type": "reporting",
-          "date": "2026-12-28"
-        }
-      ],
-      "sections": {
-        "event": "Nature enthusiasts explore biodiversity at Narsingi",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-28T00:27:50.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Nature enthusiasts explore biodiversity at Narsingi.",
-        "Has significant social and environmental implications.",
-        "Revise this topic in your daily prelims notes."
-      ]
-    },
-    {
-      "id": "hockey-s-home-turf-in-haryana-turns-into-a-drug-ba-2026-12-27",
-      "title": "Hockey’s home turf in Haryana turns into a drug battleground",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Sant Nagar, a Haryana village celebrated for producing international hockey players, is grappling with a deepening drug crisis that is devastating families, particularly those from Scheduled Caste and economically disadvantaged communities. As bereaved women and local activists…",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/7iort1/article71861897.ece/alternates/LANDSCAPE_1200/SPOTLIGHT%20SIRSA%20DRUG%20WITH%20ASHOK%2033.JPG",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-27T18:47:54.000Z",
-      "updated": "2026-12-28T02:43:18.952Z",
-      "importance": 9,
-      "importanceReason": "Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Hockey’s home turf in Haryana turns into a drug battleground",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/haryana/hockeys-home-turf-in-haryana-turns-into-a-drug-battleground/article71861891.ece",
-          "type": "reporting",
-          "date": "2026-12-27"
-        }
-      ],
-      "sections": {
-        "event": "Sant Nagar, a Haryana village celebrated for producing international hockey players, is grappling with a deepening drug crisis that is devastating families, particularly those from Scheduled Caste and economically disadvantaged communities. As bereaved women and local activists allege that drug networks are preying on vulnerable young people and demand action, the police maintain that sustained enforcement efforts are under way to curb the menace, reports Ashok Kumar",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-27T18:47:54.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Hockey’s home turf in Haryana turns.",
-        "Has significant social and environmental implications.",
-        "Revise this topic in your daily prelims notes."
-      ]
-    },
-    {
-      "id": "women-led-enterprises-tribal-art-draw-crowds-to-ku-2026-12-27",
-      "title": "Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "The fair attracted an average of 1.5 lakh visitors a day and recorded a total turnover of ₹3.97 crore up to December 25, say organisers",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/news/national/kerala/67nbun/article71862388.ece/alternates/LANDSCAPE_1200/Talk.jpeg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-27T18:47:05.000Z",
-      "updated": "2026-12-28T02:43:18.959Z",
-      "importance": 9,
-      "importanceReason": "Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Women-led enterprises, tribal art draw crowds to Kudumbashree Saras Mela",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/kerala/women-led-enterprises-tribal-art-draw-crowds-to-kudumbashree-saras-mela/article71862436.ece",
-          "type": "reporting",
-          "date": "2026-12-27"
-        }
-      ],
-      "sections": {
-        "event": "The fair attracted an average of 1.5 lakh visitors a day and recorded a total turnover of ₹3.97 crore up to December 25, say organisers",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-27T18:47:05.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Tribal art draw crowds to Kudumbashree Saras Mela.",
-        "Has significant social and environmental implications.",
-        "Revise this topic in your daily prelims notes."
-      ]
-    },
-    {
-      "id": "awami-league-leaders-reach-petrapole-as-hasina-pla-2026-12-27",
-      "title": "Awami League leaders reach Petrapole as Hasina plans to enter Bangladesh",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "Security tightened on both sides; responsibility of the State Government ‘to provide full security and respect’ to Ms. Hasina, says West Bengal CM Suvendu Adhikari",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/4kf0ir/article71862790.ece/alternates/LANDSCAPE_1200/AFP__20261227__E3G66ZY__v2__HighRes__TopshotIndiaBangladeshPoliticsUnrestHasina.jpg",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-27T17:00:53.000Z",
-      "updated": "2026-12-28T02:43:19.089Z",
-      "importance": 9,
-      "importanceReason": "Signals exam recurrence.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "Awami League leaders reach Petrapole as Hasina plans to enter Bangladesh",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-government-to-provide-security-to-sheikh-hasina-till-border-says-cm-adhikari/article71861582.ece",
-          "type": "reporting",
-          "date": "2026-12-27"
-        }
-      ],
-      "sections": {
-        "event": "Security tightened on both sides; responsibility of the State Government ‘to provide full security and respect’ to Ms. Hasina, says West Bengal CM Suvendu Adhikari",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-27T17:00:53.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "Awami League leaders reach Petrapole as Hasina plans.",
-        "A recurring UPSC theme across previous year papers.",
-        "Revise this topic in your daily prelims notes."
-      ]
-    },
-    {
-      "id": "jd-s-leader-sees-over-12-crore-funds-diversion-in--2026-12-27",
-      "title": "JD(S) leader sees over ₹12 crore funds diversion in Health Department in Kalaburagi",
-      "region": "india",
-      "regions": [
-        "india"
-      ],
-      "category": "General Studies",
-      "tags": [],
-      "gsPapers": [],
-      "summary": "As many as 63 private bank accounts used to route funds, he says and demands action against District Health Officer Siddu Patil, two others",
-      "whyItMatters": "",
-      "image": "https://th-i.thgim.com/public/incoming/l8y4ue/article71862735.ece/alternates/LANDSCAPE_1200/10258_27_12_2026_20_28_57_1_KLB_SHIVUKUMAR_NATIKAR_1.JPG",
-      "imageCredit": "The Hindu — National",
-      "readTime": 3,
-      "published": "2026-12-27T16:16:58.000Z",
-      "updated": "2026-12-28T02:43:19.164Z",
-      "importance": 9,
-      "importanceReason": "Signals environment social.",
-      "curated": false,
-      "sources": [
-        {
-          "title": "JD(S) leader sees over ₹12 crore funds diversion in Health Department in Kalaburagi",
-          "publisher": "The Hindu — National",
-          "url": "https://www.thehindu.com/news/national/karnataka/jds-leader-sees-over-12-crore-funds-diversion-in-health-department-in-kalaburagi/article71862551.ece",
-          "type": "reporting",
-          "date": "2026-12-27"
-        }
-      ],
-      "sections": {
-        "event": "As many as 63 private bank accounts used to route funds, he says and demands action against District Health Officer Siddu Patil, two others",
-        "background": "",
-        "causes": "",
-        "stakeholders": "",
-        "timeline": [
-          {
-            "date": "2026-12-27T16:16:58.000Z",
-            "text": "Reported by The Hindu — National"
-          }
-        ],
-        "data": [],
-        "geography": "",
-        "india": "Flagged as India-relevant by the classifier.",
-        "telangana": "",
-        "challenges": "",
-        "solutions": "",
-        "upsc": "Auto-tagged to no paper.",
-        "prelimsNotes": [],
-        "mainsNotes": []
-      },
-      "prelimsQuestions": [],
-      "mainsQuestions": [],
-      "summaryPoints": [
-        "JD(S) leader sees over ₹12 crore funds diversion.",
         "Has significant social and environmental implications.",
         "Add this to today’s current affairs revision list."
       ]
